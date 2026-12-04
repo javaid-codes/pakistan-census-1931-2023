@@ -1,0 +1,170 @@
+﻿area,province,status,census_area,overall_pct,male_pct,female_pct,source_id,reason
+Bagh,Azad Jammu and Kashmir,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Bhimber,Azad Jammu and Kashmir,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Haveli,Azad Jammu and Kashmir,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Jhelum Valley,Azad Jammu and Kashmir,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Kotli,Azad Jammu and Kashmir,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Mirpur,Azad Jammu and Kashmir,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Muzaffarabad,Azad Jammu and Kashmir,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Neelum,Azad Jammu and Kashmir,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Poonch,Azad Jammu and Kashmir,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Sudhnoti,Azad Jammu and Kashmir,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Awaran,Balochistan,Available,Awaran,36.34,44.28,27.95,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Barkhan,Balochistan,Available,Barkhan,33.62,41.63,24.93,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Chagai,Balochistan,Available,Chagai,33.15,41.9,23.57,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Chaman,Balochistan,Available,Chaman,39.97,47.73,30.6,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Dera Bugti,Balochistan,Available,Dera Bugti,24.07,34.4,11.88,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Duki,Balochistan,Available,Duki,44.18,53.91,33.43,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Gwadar,Balochistan,Available,Gwadar,50.3,57.62,42.19,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Harnai,Balochistan,Available,Harnai,39.83,48.91,29.71,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Hub,Balochistan,Available,Hub,39.368343468,48.781826322,29.556950592,balochistan_2023,"Calculated from 2023 census units: Dureji, Gaddani, Hub, Sonmiani/Winder."
+Jaffarabad,Balochistan,Available,Jaffarabad,36.699093908,46.247189148,26.720244349,balochistan_2023,Calculated from 2023 census units: Jhat Pat.
+Jhal Magsi,Balochistan,Available,Jhal Magsi,30.14,37.89,22.09,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kachhi,Balochistan,Available,Kachhi,30.2,36.47,23.29,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kalat,Balochistan,Available,Kalat,39.7,49.54,29.41,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kech,Balochistan,Available,Kech,49.65,55.23,43.46,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kharan,Balochistan,Available,Kharan,41.07,51.78,29.36,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Khuzdar,Balochistan,Available,Khuzdar,38.59,44.91,31.42,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Killa Abdullah,Balochistan,Available,Killa Abdullah,36.4,47.28,24.7,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Killa Saifullah,Balochistan,Available,Killa Saifullah,32.96,43.93,21.24,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kohlu,Balochistan,Available,Kohlu,28.53,32.65,23.93,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Lasbela,Balochistan,Available,Lasbela,32.543357216,42.001166248,22.217815168,balochistan_2023,"Calculated from 2023 census units: Bela, Kanraj, Lakhra, Liari, Uthal. The 2026 map also notes two union councils transferred from Khuzdar; those later transfers are not allocated by this calculation."
+Loralai,Balochistan,Available,Loralai,43.16,54.27,30.81,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Mastung,Balochistan,Available,Mastung,45.97,57.26,33.27,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Musakhel,Balochistan,Available,Musakhel,36.6,47.5,24.72,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Nasirabad,Balochistan,Available,Nasirabad,28.96,36.43,21.18,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Nushki,Balochistan,Available,Nushki,57.12,69.24,44.16,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Panjgur,Balochistan,Available,Panjgur,42.07,45.8,37.8,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Pishin,Balochistan,Available,Pishin,51.07,65.85,36.05,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Quetta,Balochistan,Available,Quetta,56.29,65.06,46.96,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Sherani,Balochistan,Available,Sherani,23.86,31.53,15.02,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Sibi,Balochistan,Available,Sibi,47.41,55.72,38.63,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Sohbatpur,Balochistan,Available,Sohbatpur,41.02,53.26,28.42,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Surab,Balochistan,Available,Surab,37.44,45.16,29.58,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Usta Muhammad,Balochistan,Available,Usta Muhammad,34.299335228,42.494472738,26.011457812,balochistan_2023,"Calculated from 2023 census units: Gandakha, Usta Muhammad."
+Washuk,Balochistan,Available,Washuk,21.58,26.76,15.76,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Zhob,Balochistan,Available,Zhob,36.62,45.24,26.81,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Ziarat,Balochistan,Available,Ziarat,43.37,53.06,33.49,balochistan_2023,2023 census reporting unit; current map boundary match remains unverified.
+Astore,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Darel,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Diamir,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Ghanche,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Ghizer,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Gilgit,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Gupis-Yasin,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Hunza,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Kharmang,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Nagar,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Rondu,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Shigar,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Skardu,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Tangir,Gilgit-Baltistan,Outside 2023 table coverage,,,,,,The PBS 2023 detailed district tables used here cover the four provinces and Islamabad. They do not include this region. A figure from another year has not been substituted.
+Islamabad,Islamabad Capital Territory,Available,Islamabad,83.97,88.23,79.13,islamabad_2023,2023 census reporting unit; current map boundary match remains unverified.
+Abbottabad,Khyber Pakhtunkhwa,Available,Abbottabad,77.34,86.2,68.42,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Bajaur,Khyber Pakhtunkhwa,Available,Bajaur,26.26,39.89,12.29,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Bannu,Khyber Pakhtunkhwa,Available,Bannu,41.75,58.47,23.84,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Bar Swat,Khyber Pakhtunkhwa,Available,Bar Swat,41.780805195,56.360869432,27.109292618,kp_2023,"Calculated from 2023 census units: Behrain, Khawazakhela, Matta."
+Batagram,Khyber Pakhtunkhwa,Available,Batagram,39.09,54.69,23.34,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Buner,Khyber Pakhtunkhwa,Available,Buner,43.75,60.61,27.4,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Charsadda,Khyber Pakhtunkhwa,Available,Charsadda,53.94,66.55,40.36,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Chitral Lower,Khyber Pakhtunkhwa,Available,Lower Chitral,66.1,76.81,54.77,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Chitral Upper,Khyber Pakhtunkhwa,Available,Upper Chitral,73.83,84.87,62.11,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Dera Ismail Khan,Khyber Pakhtunkhwa,Available,Dera Ismail Khan,46.58,58.14,33.71,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Dir Lower,Khyber Pakhtunkhwa,Available,Lower Dir,57.36,72.57,43.16,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Dir Upper,Khyber Pakhtunkhwa,Available,Upper Dir,46.77,62.76,31.67,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Hangu,Khyber Pakhtunkhwa,Available,Hangu,43.15,66.04,22.02,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Haripur,Khyber Pakhtunkhwa,Available,Haripur,74.88,84.13,65.61,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Karak,Khyber Pakhtunkhwa,Available,Karak,65.36,84.12,45.6,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Khyber,Khyber Pakhtunkhwa,Available,Khyber,38.45,58.08,17.16,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kohat,Khyber Pakhtunkhwa,Available,Kohat,58.55,76.38,40.28,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kohistan Lower,Khyber Pakhtunkhwa,Available,Lower Kohistan,22.05,33.32,10.32,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kohistan Upper,Khyber Pakhtunkhwa,Available,Upper Kohistan,19.05,27.46,10.28,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kolai Palas Kohistan,Khyber Pakhtunkhwa,Available,Kolai Palas Kohistan,18.8,24.24,13.14,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kurram,Khyber Pakhtunkhwa,Available,Kurram,35.22,49.39,20.65,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Lakki Marwat,Khyber Pakhtunkhwa,Available,Lakki Marwat,48.47,67.36,28.95,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Malakand,Khyber Pakhtunkhwa,Available,Malakand Protected Area,61.66,71.91,51.05,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Mansehra,Khyber Pakhtunkhwa,Available,Mansehra,63.79,75.33,52.02,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Mardan,Khyber Pakhtunkhwa,Available,Mardan,55.79,68.31,42.66,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Mohmand,Khyber Pakhtunkhwa,Available,Mohmand,31.28,46.85,15.1,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+North Waziristan,Khyber Pakhtunkhwa,Available,North Waziristan,32.82,46.94,18.03,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Nowshera,Khyber Pakhtunkhwa,Available,Nowshera,56.78,68.53,44.49,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Orakzai,Khyber Pakhtunkhwa,Available,Orakzai,33.57,50.7,14.97,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Peshawar,Khyber Pakhtunkhwa,Available,Peshawar,53.28,64.91,41.09,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Shangla,Khyber Pakhtunkhwa,Available,Shangla,33.74,48.82,17.82,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+South Waziristan Lower,Khyber Pakhtunkhwa,Available,South Waziristan Lower,22.98912012,31.403072444,14.204046083,kp_2023,"Calculated from 2023 census units: Birmil, Toi Khulla, Wana. Uses the nine units actually enumerated in Table 12. Shawal is not a separate Table 12 row and is not added again."
+South Waziristan Upper,Khyber Pakhtunkhwa,Available,South Waziristan Upper,38.884260379,51.005353216,25.310501994,kp_2023,"Calculated from 2023 census units: Ladha, Makin, Sararogha, Serwekai, Shaktoi, Tiarza. Uses the nine units actually enumerated in Table 12. Shawal is not a separate Table 12 row and is not added again."
+Swabi,Khyber Pakhtunkhwa,Available,Swabi,58.48,72.34,44.5,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Swat,Khyber Pakhtunkhwa,Available,Swat,52.625511048,65.608173115,38.918250478,kp_2023,"Calculated from 2023 census units: Babuzai, Barikot, Charbagh, Kabal."
+Tank,Khyber Pakhtunkhwa,Available,Tank,40.67,56.89,23.18,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Tor Ghar,Khyber Pakhtunkhwa,Available,Torghar,29.74,46.58,12.46,kp_2023,2023 census reporting unit; current map boundary match remains unverified.
+Attock,Punjab,Available,Attock,70.22,79.69,60.66,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Bahawalnagar,Punjab,Available,Bahawalnagar,57.01,63.55,49.95,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Bahawalpur,Punjab,Available,Bahawalpur,53.35,59.4,47.09,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Bhakkar,Punjab,Available,Bhakkar,55.68,66.81,43.87,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Chakwal,Punjab,Available,Chakwal,79.507186668,86.000139684,73.070128239,punjab_2023,"Calculated from 2023 census units: Chakwal, Choa Saidan Shah, Kallar Kahar."
+Chiniot,Punjab,Available,Chiniot,55.05,64.64,45.19,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Dera Ghazi Khan,Punjab,Available,Dera Ghazi Khan,43.976116642,52.293602906,35.635911292,punjab_2023,"Calculated from 2023 census units: Dera Ghazi Khan, Kot Chhutta. Vehova is not a separate census row; it is covered by the census Taunsa area."
+Faisalabad,Punjab,Available,Faisalabad,73.41,77.34,69.11,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Gujranwala,Punjab,Available,Gujranwala,76.652528975,77.941010826,75.306982625,punjab_2023,"Calculated from 2023 census units: Gujranwala City, Gujranwala Saddar, Kamoke, Nowshera Virkan. Alipur Chattha is not a separate census row; it is covered by the census Wazirabad area."
+Gujrat,Punjab,Available,Gujrat,81.37,84.81,77.95,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Hafizabad,Punjab,Available,Hafizabad,65.77,70.7,60.65,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Jhang,Punjab,Available,Jhang,59.45,69.09,49.14,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Jhelum,Punjab,Available,Jhelum,80.65,86.55,74.53,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kasur,Punjab,Available,Kasur,62.85,67.97,57.44,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Khanewal,Punjab,Available,Khanewal,60.97,69.26,52.18,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Khushab,Punjab,Available,Khushab,62.52,75.59,49.03,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kot Addu,Punjab,Available,Kot Addu,57.437567552,66.226831039,48.473331504,punjab_2023,"Calculated from 2023 census units: Chowk Sarwar Shaheed, Kot Addu."
+Lahore,Punjab,Available,Lahore,79.62,81.41,77.59,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Layyah,Punjab,Available,Layyah,61.83,70.91,52.21,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Lodhran,Punjab,Available,Lodhran,51.68,60.63,42.12,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Mandi Bahauddin,Punjab,Available,Mandi Bahauddin,70.27,74.89,65.7,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Mianwali,Punjab,Available,Mianwali,62.87,77.58,47.63,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Multan,Punjab,Available,Multan,61.41,67.28,55.27,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Murree,Punjab,Available,Murree,85.895582553,92.126514594,79.522865618,punjab_2023,"Calculated from 2023 census units: Kotli Sattian, Murree."
+Muzaffargarh,Punjab,Available,Muzaffargarh,43.739051187,51.384729976,35.736414863,punjab_2023,"Calculated from 2023 census units: Alipur, Jatoi, Muzaffargarh."
+Nankana Sahib,Punjab,Available,Nankana Sahib,63.12,68.38,57.63,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Narowal,Punjab,Available,Narowal,75.28,79.89,70.49,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Okara,Punjab,Available,Okara,60.25,66.52,53.71,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Pakpattan,Punjab,Available,Pakpattan,57.13,64.7,49.27,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Rahim Yar Khan,Punjab,Available,Rahim Yar Khan,47.94,55.14,40.15,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Rajanpur,Punjab,Available,Rajanpur,36.09,43.68,28.18,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Rawalpindi,Punjab,Available,Rawalpindi,83.050200117,87.627653693,78.278183999,punjab_2023,"Calculated from 2023 census units: Gujar Khan, Kahuta, Kallar Sayaddan, Rawalpindi, Taxila."
+Sahiwal,Punjab,Available,Sahiwal,64.77,71.06,58.29,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Sargodha,Punjab,Available,Sargodha,66.73,73.63,59.62,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Sheikhupura,Punjab,Available,Sheikhupura,68.88,72.09,65.46,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Sialkot,Punjab,Available,Sialkot,78.37,80.24,76.5,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Talagang,Punjab,Available,Talagang,74.634387835,86.340098448,63.019051651,punjab_2023,"Calculated from 2023 census units: Lawa, Tala Gang."
+Taunsa,Punjab,Available,Taunsa,53.051056549,64.58892238,40.809792395,punjab_2023,"Calculated from 2023 census units: Koh-E-Suleman, Taunsa. Vehova is not a separate census row; it is covered by the census Taunsa area."
+Toba Tek Singh,Punjab,Available,Toba Tek Singh,71.38,76.37,66.13,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Vehari,Punjab,Available,Vehari,59.1,66.43,51.57,punjab_2023,2023 census reporting unit; current map boundary match remains unverified.
+Wazirabad,Punjab,Available,Wazirabad,77.388489129,79.176630888,75.621433942,punjab_2023,Calculated from 2023 census units: Wazirabad. Alipur Chattha is not a separate census row; it is covered by the census Wazirabad area.
+Badin,Sindh,Available,Badin,36.65,46.46,26.0,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Dadu,Sindh,Available,Dadu,47.13,55.26,38.7,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Ghotki,Sindh,Available,Ghotki,41.38,55.32,26.27,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Hyderabad,Sindh,Available,Hyderabad,67.21,70.86,63.08,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Jacobabad,Sindh,Available,Jacobabad,42.34,51.77,32.65,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Jamshoro,Sindh,Available,Jamshoro,49.63,57.01,41.63,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kambar Shahdad Kot,Sindh,Available,Kambar Shahdad Kot,40.02,48.94,30.35,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Karachi Central,Sindh,Available,Karachi Central,83.55,83.82,83.27,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Karachi East,Sindh,Available,Karachi East,80.07,81.31,78.65,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Karachi South,Sindh,Available,Karachi South,78.57,80.76,76.05,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Karachi West,Sindh,Available,Karachi West,67.43,69.75,64.79,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Kashmore,Sindh,Available,Kashmore,35.59,45.08,25.72,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Keamari,Sindh,Available,Keamari,62.07,66.86,56.51,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Khairpur,Sindh,Available,Khairpur,50.14,61.84,38.1,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Korangi,Sindh,Available,Korangi,79.86,81.27,78.29,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Larkana,Sindh,Available,Larkana,55.58,65.34,44.96,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Malir,Sindh,Available,Malir,63.14,67.74,57.84,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Matiari,Sindh,Available,Matiari,45.88,56.34,35.12,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Mirpur Khas,Sindh,Available,Mirpur Khas,45.37,55.04,34.75,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Naushahro Feroze,Sindh,Available,Naushahro Feroze,57.15,67.58,46.36,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Sanghar,Sindh,Available,Sanghar,43.66,53.11,33.85,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Shaheed Benazirabad,Sindh,Available,Shaheed Benazirabad,50.86,61.07,40.29,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Shikarpur,Sindh,Available,Shikarpur,43.7,52.59,34.65,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Sujawal,Sindh,Available,Sujawal,27.02,33.7,19.66,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Sukkur,Sindh,Available,Sukkur,58.26,68.1,47.2,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Tando Allahyar,Sindh,Available,Tando Allahyar,39.8,47.82,31.48,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Tando Muhammad Khan,Sindh,Available,Tando Muhammad Khan,34.02,42.34,25.02,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Tharparkar,Sindh,Available,Tharparkar,36.39,48.5,23.49,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Thatta,Sindh,Available,Thatta,26.88,33.23,20.12,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.
+Umer Kot,Sindh,Available,Umer Kot,38.69,51.17,25.11,sindh_2023,2023 census reporting unit; current map boundary match remains unverified.

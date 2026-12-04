@@ -1,0 +1,5966 @@
+{
+  "sources": {
+    "punjab_1931": {
+      "title": "Census of India 1931, Volume XVII, Punjab, Part II, Table XIII",
+      "url": "https://raw.githubusercontent.com/javaid-codes/saaradata/118a0fbcf248dfe118d686d22b46e238a84a9c30/Census%20931/Punjab.pdf",
+      "pdf_path": "../../Punjab.pdf",
+      "method": "Age 10+ from the saved, visually verified Table XIII transcription. Age, sex and literacy identities rerun in the coverage audit. Simla Hill States is a population-weighted sum of the six published state groups."
+    },
+    "baluchistan_1931": {
+      "title": "Census of India 1931, Volume IV, Baluchistan, Part II, Table XIII",
+      "url": "https://raw.githubusercontent.com/javaid-codes/saaradata/118a0fbcf248dfe118d686d22b46e238a84a9c30/Census%20931/outputs/literacy_1931_2023/sources/Baluchistan_1931.pdf",
+      "pdf_path": "sources/Baluchistan_1931.pdf",
+      "method": "All-religions age rows read visually from printed pp.73\u201377. All-age rates are used because unspecified ages prevent a complete age-10+ denominator. All eight district/state totals reconcile to the provincial summary on printed p.72."
+    },
+    "punjab_2023": {
+      "title": "Pakistan Census 2023, Punjab, Table 12: Literacy rate and out of school population",
+      "pdf_path": "sources/Punjab_2023_Table_12.pdf",
+      "text_path": "sources/Punjab_2023_Table_12.txt",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_12_punjab_districts.pdf",
+      "verification": "District-level total-localities row extracted from the official PDF; reported percentages checked against counts."
+    },
+    "balochistan_2023": {
+      "title": "Pakistan Census 2023, Balochistan, Table 12: Literacy rate and out of school population",
+      "pdf_path": "sources/Balochistan_2023_Table_12.pdf",
+      "text_path": "sources/Balochistan_2023_Table_12.txt",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_12_balochistan_districts.pdf",
+      "verification": "District-level total-localities row extracted from the official PDF; reported percentages checked against counts."
+    },
+    "nwfp_1931": {
+      "title": "Census of India 1931, Volume XV, NWFP, Part II, Table XIII and Provincial Tables I\u2013II",
+      "url": "https://raw.githubusercontent.com/javaid-codes/saaradata/118a0fbcf248dfe118d686d22b46e238a84a9c30/Census%20931/outputs/literacy_1931_2023/sources/NWFP_1931_Literacy_source_pages.pdf",
+      "pdf_path": "sources/NWFP_1931_Literacy_source_pages.pdf",
+      "original_pdf": "NWFP.pdf",
+      "extract_original_pages": [
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        393,
+        395,
+        396,
+        397
+      ],
+      "method": "Five settled-district rates use ages 10+. Feudal Tanawal combines Amb and Phulra using Provincial Tables I\u2013II, all ages. Table XIII reports Trans-Frontier Posts collectively, not the entire populations of the seven mapped tribal areas."
+    },
+    "sindh_1931": {
+      "title": "Census of India 1931, Bombay Presidency, Part II, Table XIII (Sindh districts and Khairpur State)",
+      "url": "https://raw.githubusercontent.com/javaid-codes/saaradata/118a0fbcf248dfe118d686d22b46e238a84a9c30/Census%20931/outputs/literacy_1931_2023/sources/Sindh_1931_Literacy_source_pages.pdf",
+      "pdf_path": "sources/Sindh_1931_Literacy_source_pages.pdf",
+      "original_pdf": "Sindh.pdf",
+      "extract_original_pages": [
+        326,
+        332,
+        333,
+        338
+      ],
+      "method": "Age 10+ calculated from the saved, visually verified transcription of Table XIII. Age, sex and literacy totals reconciled for all eight mapped units."
+    },
+    "kp_2023": {
+      "title": "Pakistan Census 2023, Khyber Pakhtunkhwa, Table 12: Literacy rate, enrolment and out of school population",
+      "pdf_path": "sources/KP_2023_Table_12.pdf",
+      "text_path": "sources/KP_2023_Table_12.txt",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_12_kp_districts.pdf",
+      "verification": "District total-localities row extracted from the official PDF. All four sex counts reconcile; reported percentages checked against counts."
+    },
+    "sindh_2023": {
+      "title": "Pakistan Census 2023, Sindh, Table 12: Literacy rate, enrolment and out of school population",
+      "pdf_path": "sources/Sindh_2023_Table_12.pdf",
+      "text_path": "sources/Sindh_2023_Table_12.txt",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_12_sindh_districts.pdf",
+      "verification": "District total-localities row extracted from the official PDF. All four sex counts reconcile; reported percentages checked against counts."
+    },
+    "islamabad_2023": {
+      "title": "Pakistan Census 2023, Islamabad Capital Territory, Table 12: Literacy rate, enrolment and out of school population",
+      "pdf_path": "sources/Islamabad_2023_Table_12.pdf",
+      "text_path": "sources/Islamabad_2023_Table_12.txt",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_12_islamabad.pdf",
+      "verification": "District total-localities row extracted from the official PDF. All four sex counts reconcile; reported percentages checked against counts."
+    },
+    "punjab_administration_2024": {
+      "title": "Government of Punjab, Revenue Department: division, district and tehsil notification, 18 December 2024",
+      "url": "https://azaadurdu.pk/wp-content/uploads/2024/12/Notification-of-Divisions-Districts-Tehsils-in-the-Punjab.pdf",
+      "pdf_path": "sources/Punjab_District_Tehsil_Notification_2024.pdf",
+      "verification": "Government notification, hosted by Azaad Urdu. Pages 1-3 visually checked. Wazirabad includes Alipur Chattha; Taunsa includes Vehova. Those newer tehsils are not separate rows in the 2023 Table 12 and must not be counted again."
+    },
+    "ecp_reorganization_2022": {
+      "title": "Election Commission of Pakistan: administrative re-description notification, 29 December 2022",
+      "url": "https://ecp.gov.pk/storage/uploads/lZppU4ptUErOqJB2C2PPVeLGmQ7oVXEWpzybs57u.pdf",
+      "pdf_path": "sources/ECP_District_Reorganization_2022.pdf",
+      "verification": "Scanned pages 4, 11 and 12 visually checked: South Waziristan split and Tiarza in Upper; creation of Usta Muhammad; Hub including Sonmiani/Winder."
+    },
+    "usta_muhammad_tehsils": {
+      "title": "Balochistan School Education Department: Gandakha school and district profile",
+      "url": "https://sed.gob.pk/school-profile.html?bemis=5419",
+      "verification": "Official district/tehsil hierarchy places Gandakha in Usta Muhammad. Usta Muhammad and Gandakha exhaust the former Jaffarabad area outside Jhat Pat."
+    },
+    "south_waziristan_split": {
+      "title": "South Waziristan divided into two districts, Dawn, 15 October 2022",
+      "url": "https://www.dawn.com/news/1714876",
+      "verification": "Reports the KP Board of Revenue notification. Read with the ECP re-description and the nine census subdistrict rows."
+    },
+    "swat_split_2026": {
+      "title": "Swat officially bifurcated into two districts, Dawn, 28 January 2026",
+      "url": "https://www.dawn.com/news/1969386",
+      "verification": "Reports the 27 January 2026 notification: Bar Swat comprises Matta, Bahrain and Khwazakhela."
+    }
+  },
+  "records": [
+    {
+      "id": "2023|Punjab|Attock",
+      "area": "Attock",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 1,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1659542,
+          "literate": 1165399,
+          "rate_pct": 70.22,
+          "published_rate_pct": 70.22,
+          "rate_pct_from_counts": 70.224134129
+        },
+        "male": {
+          "population": 834144,
+          "literate": 664721,
+          "rate_pct": 79.69,
+          "published_rate_pct": 79.69,
+          "rate_pct_from_counts": 79.688998542
+        },
+        "female": {
+          "population": 825317,
+          "literate": 500631,
+          "rate_pct": 60.66,
+          "published_rate_pct": 60.66,
+          "rate_pct_from_counts": 60.659237602
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 81,
+        "literate": 47
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Attock"
+    },
+    {
+      "id": "2023|Punjab|Bahawalnagar",
+      "area": "Bahawalnagar",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 2,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2572990,
+          "literate": 1466956,
+          "rate_pct": 57.01,
+          "published_rate_pct": 57.01,
+          "rate_pct_from_counts": 57.013668922
+        },
+        "male": {
+          "population": 1336838,
+          "literate": 849522,
+          "rate_pct": 63.55,
+          "published_rate_pct": 63.55,
+          "rate_pct_from_counts": 63.547116405
+        },
+        "female": {
+          "population": 1235782,
+          "literate": 617265,
+          "rate_pct": 49.95,
+          "published_rate_pct": 49.95,
+          "rate_pct_from_counts": 49.949343816
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 370,
+        "literate": 169
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Bahawalnagar"
+    },
+    {
+      "id": "2023|Punjab|Bahawalpur",
+      "area": "Bahawalpur",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 4,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 3033056,
+          "literate": 1618280,
+          "rate_pct": 53.35,
+          "published_rate_pct": 53.35,
+          "rate_pct_from_counts": 53.35476826
+        },
+        "male": {
+          "population": 1544062,
+          "literate": 917138,
+          "rate_pct": 59.4,
+          "published_rate_pct": 59.4,
+          "rate_pct_from_counts": 59.397744391
+        },
+        "female": {
+          "population": 1488525,
+          "literate": 700943,
+          "rate_pct": 47.09,
+          "published_rate_pct": 47.09,
+          "rate_pct_from_counts": 47.089770074
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 469,
+        "literate": 199
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Bahawalpur"
+    },
+    {
+      "id": "2023|Punjab|Bhakkar",
+      "area": "Bhakkar",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 6,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1363047,
+          "literate": 758886,
+          "rate_pct": 55.68,
+          "published_rate_pct": 55.68,
+          "rate_pct_from_counts": 55.675703039
+        },
+        "male": {
+          "population": 701466,
+          "literate": 468657,
+          "rate_pct": 66.81,
+          "published_rate_pct": 66.81,
+          "rate_pct_from_counts": 66.811078513
+        },
+        "female": {
+          "population": 661504,
+          "literate": 290207,
+          "rate_pct": 43.87,
+          "published_rate_pct": 43.87,
+          "rate_pct_from_counts": 43.870785362
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 77,
+        "literate": 22
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Bhakkar"
+    },
+    {
+      "id": "2023|Punjab|Chakwal",
+      "area": "Chakwal",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 7,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1333288,
+          "literate": 1037126,
+          "rate_pct": 77.79,
+          "published_rate_pct": 77.79,
+          "rate_pct_from_counts": 77.787094761
+        },
+        "male": {
+          "population": 663978,
+          "literate": 571819,
+          "rate_pct": 86.12,
+          "published_rate_pct": 86.12,
+          "rate_pct_from_counts": 86.120172656
+        },
+        "female": {
+          "population": 669221,
+          "literate": 465260,
+          "rate_pct": 69.52,
+          "published_rate_pct": 69.52,
+          "rate_pct_from_counts": 69.522624066
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 89,
+        "literate": 47
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Chakwal"
+    },
+    {
+      "id": "2023|Punjab|Chiniot",
+      "area": "Chiniot",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 9,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1145954,
+          "literate": 630806,
+          "rate_pct": 55.05,
+          "published_rate_pct": 55.05,
+          "rate_pct_from_counts": 55.046363118
+        },
+        "male": {
+          "population": 580797,
+          "literate": 375451,
+          "rate_pct": 64.64,
+          "published_rate_pct": 64.64,
+          "rate_pct_from_counts": 64.644101123
+        },
+        "female": {
+          "population": 564990,
+          "literate": 255302,
+          "rate_pct": 45.19,
+          "published_rate_pct": 45.19,
+          "rate_pct_from_counts": 45.18699446
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 167,
+        "literate": 53
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Chiniot"
+    },
+    {
+      "id": "2023|Punjab|Dera Ghazi Khan",
+      "area": "Dera Ghazi Khan",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 10,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2235453,
+          "literate": 1045814,
+          "rate_pct": 46.78,
+          "published_rate_pct": 46.78,
+          "rate_pct_from_counts": 46.783090497
+        },
+        "male": {
+          "population": 1128955,
+          "literate": 634140,
+          "rate_pct": 56.17,
+          "published_rate_pct": 56.17,
+          "rate_pct_from_counts": 56.170529383
+        },
+        "female": {
+          "population": 1106377,
+          "literate": 411623,
+          "rate_pct": 37.2,
+          "published_rate_pct": 37.2,
+          "rate_pct_from_counts": 37.204587586
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 121,
+        "literate": 51
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Dera Ghazi Khan"
+    },
+    {
+      "id": "2023|Punjab|Faisalabad",
+      "area": "Faisalabad",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 11,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 6865192,
+          "literate": 5040010,
+          "rate_pct": 73.41,
+          "published_rate_pct": 73.41,
+          "rate_pct_from_counts": 73.413970068
+        },
+        "male": {
+          "population": 3592376,
+          "literate": 2778247,
+          "rate_pct": 77.34,
+          "published_rate_pct": 77.34,
+          "rate_pct_from_counts": 77.337311016
+        },
+        "female": {
+          "population": 3271854,
+          "literate": 2261339,
+          "rate_pct": 69.11,
+          "published_rate_pct": 69.11,
+          "rate_pct_from_counts": 69.114911607
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 962,
+        "literate": 424
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Faisalabad"
+    },
+    {
+      "id": "2023|Punjab|Gujranwala",
+      "area": "Gujranwala",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 13,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 4345898,
+          "literate": 3336551,
+          "rate_pct": 76.77,
+          "published_rate_pct": 76.77,
+          "rate_pct_from_counts": 76.774719517
+        },
+        "male": {
+          "population": 2215113,
+          "literate": 1730925,
+          "rate_pct": 78.14,
+          "published_rate_pct": 78.14,
+          "rate_pct_from_counts": 78.141611737
+        },
+        "female": {
+          "population": 2130248,
+          "literate": 1605363,
+          "rate_pct": 75.36,
+          "published_rate_pct": 75.36,
+          "rate_pct_from_counts": 75.360380575
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 537,
+        "literate": 263
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Gujranwala"
+    },
+    {
+      "id": "2023|Punjab|Gujrat",
+      "area": "Gujrat",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 15,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2498174,
+          "literate": 2032866,
+          "rate_pct": 81.37,
+          "published_rate_pct": 81.37,
+          "rate_pct_from_counts": 81.374075625
+        },
+        "male": {
+          "population": 1248477,
+          "literate": 1058814,
+          "rate_pct": 84.81,
+          "published_rate_pct": 84.81,
+          "rate_pct_from_counts": 84.808450616
+        },
+        "female": {
+          "population": 1249507,
+          "literate": 973963,
+          "rate_pct": 77.95,
+          "published_rate_pct": 77.95,
+          "rate_pct_from_counts": 77.947782605
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 190,
+        "literate": 89
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Gujrat"
+    },
+    {
+      "id": "2023|Punjab|Hafizabad",
+      "area": "Hafizabad",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 16,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 988643,
+          "literate": 650199,
+          "rate_pct": 65.77,
+          "published_rate_pct": 65.77,
+          "rate_pct_from_counts": 65.766813703
+        },
+        "male": {
+          "population": 503732,
+          "literate": 356143,
+          "rate_pct": 70.7,
+          "published_rate_pct": 70.7,
+          "rate_pct_from_counts": 70.700888568
+        },
+        "female": {
+          "population": 484851,
+          "literate": 294039,
+          "rate_pct": 60.65,
+          "published_rate_pct": 60.65,
+          "rate_pct_from_counts": 60.645229153
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 60,
+        "literate": 17
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Hafizabad"
+    },
+    {
+      "id": "2023|Punjab|Jhang",
+      "area": "Jhang",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 17,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2228470,
+          "literate": 1324823,
+          "rate_pct": 59.45,
+          "published_rate_pct": 59.45,
+          "rate_pct_from_counts": 59.44989163
+        },
+        "male": {
+          "population": 1151782,
+          "literate": 795729,
+          "rate_pct": 69.09,
+          "published_rate_pct": 69.09,
+          "rate_pct_from_counts": 69.086771629
+        },
+        "female": {
+          "population": 1076436,
+          "literate": 529005,
+          "rate_pct": 49.14,
+          "published_rate_pct": 49.14,
+          "rate_pct_from_counts": 49.144120041
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 252,
+        "literate": 89
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Jhang"
+    },
+    {
+      "id": "2023|Punjab|Jhelum",
+      "area": "Jhelum",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 18,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1081370,
+          "literate": 872137,
+          "rate_pct": 80.65,
+          "published_rate_pct": 80.65,
+          "rate_pct_from_counts": 80.651118489
+        },
+        "male": {
+          "population": 550952,
+          "literate": 476870,
+          "rate_pct": 86.55,
+          "published_rate_pct": 86.55,
+          "rate_pct_from_counts": 86.55381957
+        },
+        "female": {
+          "population": 530320,
+          "literate": 395224,
+          "rate_pct": 74.53,
+          "published_rate_pct": 74.53,
+          "rate_pct_from_counts": 74.525569467
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 98,
+        "literate": 43
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Jhelum"
+    },
+    {
+      "id": "2023|Punjab|Kasur",
+      "area": "Kasur",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 19,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2934580,
+          "literate": 1844344,
+          "rate_pct": 62.85,
+          "published_rate_pct": 62.85,
+          "rate_pct_from_counts": 62.848652959
+        },
+        "male": {
+          "population": 1508373,
+          "literate": 1025251,
+          "rate_pct": 67.97,
+          "published_rate_pct": 67.97,
+          "rate_pct_from_counts": 67.970654473
+        },
+        "female": {
+          "population": 1425808,
+          "literate": 818963,
+          "rate_pct": 57.44,
+          "published_rate_pct": 57.44,
+          "rate_pct_from_counts": 57.438519071
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 399,
+        "literate": 130
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kasur"
+    },
+    {
+      "id": "2023|Punjab|Khanewal",
+      "area": "Khanewal",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 21,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2456148,
+          "literate": 1497449,
+          "rate_pct": 60.97,
+          "published_rate_pct": 60.97,
+          "rate_pct_from_counts": 60.967376559
+        },
+        "male": {
+          "population": 1263736,
+          "literate": 875310,
+          "rate_pct": 69.26,
+          "published_rate_pct": 69.26,
+          "rate_pct_from_counts": 69.263675325
+        },
+        "female": {
+          "population": 1192026,
+          "literate": 621982,
+          "rate_pct": 52.18,
+          "published_rate_pct": 52.18,
+          "rate_pct_from_counts": 52.178559864
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 386,
+        "literate": 157
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Khanewal"
+    },
+    {
+      "id": "2023|Punjab|Khushab",
+      "area": "Khushab",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 22,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1129307,
+          "literate": 706088,
+          "rate_pct": 62.52,
+          "published_rate_pct": 62.52,
+          "rate_pct_from_counts": 62.524008086
+        },
+        "male": {
+          "population": 573693,
+          "literate": 433665,
+          "rate_pct": 75.59,
+          "published_rate_pct": 75.59,
+          "rate_pct_from_counts": 75.591823501
+        },
+        "female": {
+          "population": 555565,
+          "literate": 272402,
+          "rate_pct": 49.03,
+          "published_rate_pct": 49.03,
+          "rate_pct_from_counts": 49.031526464
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 49,
+        "literate": 21
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Khushab"
+    },
+    {
+      "id": "2023|Punjab|Lahore",
+      "area": "Lahore",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 23,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 9746671,
+          "literate": 7760203,
+          "rate_pct": 79.62,
+          "published_rate_pct": 79.62,
+          "rate_pct_from_counts": 79.619010429
+        },
+        "male": {
+          "population": 5199226,
+          "literate": 4232823,
+          "rate_pct": 81.41,
+          "published_rate_pct": 81.41,
+          "rate_pct_from_counts": 81.412560254
+        },
+        "female": {
+          "population": 4544069,
+          "literate": 3525779,
+          "rate_pct": 77.59,
+          "published_rate_pct": 77.59,
+          "rate_pct_from_counts": 77.590789224
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 3376,
+        "literate": 1601
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Lahore"
+    },
+    {
+      "id": "2023|Punjab|Layyah",
+      "area": "Layyah",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 25,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1497639,
+          "literate": 926057,
+          "rate_pct": 61.83,
+          "published_rate_pct": 61.83,
+          "rate_pct_from_counts": 61.834460775
+        },
+        "male": {
+          "population": 770830,
+          "literate": 546629,
+          "rate_pct": 70.91,
+          "published_rate_pct": 70.91,
+          "rate_pct_from_counts": 70.914339089
+        },
+        "female": {
+          "population": 726720,
+          "literate": 379393,
+          "rate_pct": 52.21,
+          "published_rate_pct": 52.21,
+          "rate_pct_from_counts": 52.206214223
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 89,
+        "literate": 35
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Layyah"
+    },
+    {
+      "id": "2023|Punjab|Lodhran",
+      "area": "Lodhran",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 26,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1385693,
+          "literate": 716142,
+          "rate_pct": 51.68,
+          "published_rate_pct": 51.68,
+          "rate_pct_from_counts": 51.68114438
+        },
+        "male": {
+          "population": 715964,
+          "literate": 434093,
+          "rate_pct": 60.63,
+          "published_rate_pct": 60.63,
+          "rate_pct_from_counts": 60.630562431
+        },
+        "female": {
+          "population": 669612,
+          "literate": 282014,
+          "rate_pct": 42.12,
+          "published_rate_pct": 42.12,
+          "rate_pct_from_counts": 42.116031373
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 117,
+        "literate": 35
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Lodhran"
+    },
+    {
+      "id": "2023|Punjab|Mandi Bahauddin",
+      "area": "Mandi Bahauddin",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 27,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1371605,
+          "literate": 963813,
+          "rate_pct": 70.27,
+          "published_rate_pct": 70.27,
+          "rate_pct_from_counts": 70.268991437
+        },
+        "male": {
+          "population": 681607,
+          "literate": 510487,
+          "rate_pct": 74.89,
+          "published_rate_pct": 74.89,
+          "rate_pct_from_counts": 74.894624028
+        },
+        "female": {
+          "population": 689859,
+          "literate": 453262,
+          "rate_pct": 65.7,
+          "published_rate_pct": 65.7,
+          "rate_pct_from_counts": 65.703571309
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 139,
+        "literate": 64
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Mandi Bahauddin"
+    },
+    {
+      "id": "2023|Punjab|Mianwali",
+      "area": "Mianwali",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 28,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1341380,
+          "literate": 843309,
+          "rate_pct": 62.87,
+          "published_rate_pct": 62.87,
+          "rate_pct_from_counts": 62.868762021
+        },
+        "male": {
+          "population": 682386,
+          "literate": 529419,
+          "rate_pct": 77.58,
+          "published_rate_pct": 77.58,
+          "rate_pct_from_counts": 77.583508454
+        },
+        "female": {
+          "population": 658929,
+          "literate": 313855,
+          "rate_pct": 47.63,
+          "published_rate_pct": 47.63,
+          "rate_pct_from_counts": 47.631080132
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 65,
+        "literate": 35
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Mianwali"
+    },
+    {
+      "id": "2023|Punjab|Multan",
+      "area": "Multan",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 29,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 3942603,
+          "literate": 2421172,
+          "rate_pct": 61.41,
+          "published_rate_pct": 61.41,
+          "rate_pct_from_counts": 61.410494539
+        },
+        "male": {
+          "population": 2016663,
+          "literate": 1356823,
+          "rate_pct": 67.28,
+          "published_rate_pct": 67.28,
+          "rate_pct_from_counts": 67.280601667
+        },
+        "female": {
+          "population": 1925533,
+          "literate": 1064216,
+          "rate_pct": 55.27,
+          "published_rate_pct": 55.27,
+          "rate_pct_from_counts": 55.268645097
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 407,
+        "literate": 133
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Multan"
+    },
+    {
+      "id": "2023|Punjab|Muzaffargarh",
+      "area": "Muzaffargarh",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 30,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 3394476,
+          "literate": 1628943,
+          "rate_pct": 47.99,
+          "published_rate_pct": 47.99,
+          "rate_pct_from_counts": 47.98805471
+        },
+        "male": {
+          "population": 1729200,
+          "literate": 967451,
+          "rate_pct": 55.95,
+          "published_rate_pct": 55.95,
+          "rate_pct_from_counts": 55.94789498
+        },
+        "female": {
+          "population": 1665167,
+          "literate": 661460,
+          "rate_pct": 39.72,
+          "published_rate_pct": 39.72,
+          "rate_pct_from_counts": 39.723343064
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 109,
+        "literate": 32
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Muzaffargarh"
+    },
+    {
+      "id": "2023|Punjab|Nankana Sahib",
+      "area": "Nankana Sahib",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 32,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1206271,
+          "literate": 761403,
+          "rate_pct": 63.12,
+          "published_rate_pct": 63.12,
+          "rate_pct_from_counts": 63.120393344
+        },
+        "male": {
+          "population": 616244,
+          "literate": 421385,
+          "rate_pct": 68.38,
+          "published_rate_pct": 68.38,
+          "rate_pct_from_counts": 68.37957043
+        },
+        "female": {
+          "population": 589946,
+          "literate": 339988,
+          "rate_pct": 57.63,
+          "published_rate_pct": 57.63,
+          "rate_pct_from_counts": 57.630359389
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 81,
+        "literate": 30
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Nankana Sahib"
+    },
+    {
+      "id": "2023|Punjab|Narowal",
+      "area": "Narowal",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 33,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1455970,
+          "literate": 1096110,
+          "rate_pct": 75.28,
+          "published_rate_pct": 75.28,
+          "rate_pct_from_counts": 75.283831398
+        },
+        "male": {
+          "population": 742754,
+          "literate": 593368,
+          "rate_pct": 79.89,
+          "published_rate_pct": 79.89,
+          "rate_pct_from_counts": 79.887553618
+        },
+        "female": {
+          "population": 713131,
+          "literate": 502706,
+          "rate_pct": 70.49,
+          "published_rate_pct": 70.49,
+          "rate_pct_from_counts": 70.492798658
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 85,
+        "literate": 36
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Narowal"
+    },
+    {
+      "id": "2023|Punjab|Okara",
+      "area": "Okara",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 34,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2544906,
+          "literate": 1533378,
+          "rate_pct": 60.25,
+          "published_rate_pct": 60.25,
+          "rate_pct_from_counts": 60.252834486
+        },
+        "male": {
+          "population": 1301286,
+          "literate": 865568,
+          "rate_pct": 66.52,
+          "published_rate_pct": 66.52,
+          "rate_pct_from_counts": 66.516353822
+        },
+        "female": {
+          "population": 1243285,
+          "literate": 667714,
+          "rate_pct": 53.71,
+          "published_rate_pct": 53.71,
+          "rate_pct_from_counts": 53.705626626
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 335,
+        "literate": 96
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Okara"
+    },
+    {
+      "id": "2023|Punjab|Pakpattan",
+      "area": "Pakpattan",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 35,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1521954,
+          "literate": 869422,
+          "rate_pct": 57.13,
+          "published_rate_pct": 57.13,
+          "rate_pct_from_counts": 57.125379611
+        },
+        "male": {
+          "population": 775423,
+          "literate": 501669,
+          "rate_pct": 64.7,
+          "published_rate_pct": 64.7,
+          "rate_pct_from_counts": 64.696172283
+        },
+        "female": {
+          "population": 746371,
+          "literate": 367701,
+          "rate_pct": 49.27,
+          "published_rate_pct": 49.27,
+          "rate_pct_from_counts": 49.265177774
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 160,
+        "literate": 52
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Pakpattan"
+    },
+    {
+      "id": "2023|Punjab|Rahim Yar Khan",
+      "area": "Rahim Yar Khan",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 36,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 3877479,
+          "literate": 1858774,
+          "rate_pct": 47.94,
+          "published_rate_pct": 47.94,
+          "rate_pct_from_counts": 47.937693537
+        },
+        "male": {
+          "population": 2014718,
+          "literate": 1110952,
+          "rate_pct": 55.14,
+          "published_rate_pct": 55.14,
+          "rate_pct_from_counts": 55.14181141
+        },
+        "female": {
+          "population": 1862210,
+          "literate": 747667,
+          "rate_pct": 40.15,
+          "published_rate_pct": 40.15,
+          "rate_pct_from_counts": 40.149446088
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 551,
+        "literate": 155
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Rahim Yar Khan"
+    },
+    {
+      "id": "2023|Punjab|Rajanpur",
+      "area": "Rajanpur",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 37,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1507085,
+          "literate": 543915,
+          "rate_pct": 36.09,
+          "published_rate_pct": 36.09,
+          "rate_pct_from_counts": 36.090532385
+        },
+        "male": {
+          "population": 768805,
+          "literate": 335833,
+          "rate_pct": 43.68,
+          "published_rate_pct": 43.68,
+          "rate_pct_from_counts": 43.682468246
+        },
+        "female": {
+          "population": 738162,
+          "literate": 208040,
+          "rate_pct": 28.18,
+          "published_rate_pct": 28.18,
+          "rate_pct_from_counts": 28.183515272
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 118,
+        "literate": 42
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Rajanpur"
+    },
+    {
+      "id": "2023|Punjab|Rawalpindi",
+      "area": "Rawalpindi",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 39,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 4696941,
+          "literate": 3909007,
+          "rate_pct": 83.22,
+          "published_rate_pct": 83.22,
+          "rate_pct_from_counts": 83.224528475
+        },
+        "male": {
+          "population": 2399059,
+          "literate": 2108785,
+          "rate_pct": 87.9,
+          "published_rate_pct": 87.9,
+          "rate_pct_from_counts": 87.90050599
+        },
+        "female": {
+          "population": 2296538,
+          "literate": 1799459,
+          "rate_pct": 78.36,
+          "published_rate_pct": 78.36,
+          "rate_pct_from_counts": 78.355289571
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 1344,
+        "literate": 763
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Rawalpindi"
+    },
+    {
+      "id": "2023|Punjab|Sahiwal",
+      "area": "Sahiwal",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 41,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2105939,
+          "literate": 1364032,
+          "rate_pct": 64.77,
+          "published_rate_pct": 64.77,
+          "rate_pct_from_counts": 64.770726977
+        },
+        "male": {
+          "population": 1069760,
+          "literate": 760123,
+          "rate_pct": 71.06,
+          "published_rate_pct": 71.06,
+          "rate_pct_from_counts": 71.055470386
+        },
+        "female": {
+          "population": 1036026,
+          "literate": 603862,
+          "rate_pct": 58.29,
+          "published_rate_pct": 58.29,
+          "rate_pct_from_counts": 58.286375052
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 153,
+        "literate": 47
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Sahiwal"
+    },
+    {
+      "id": "2023|Punjab|Sargodha",
+      "area": "Sargodha",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 42,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 3237620,
+          "literate": 2160405,
+          "rate_pct": 66.73,
+          "published_rate_pct": 66.73,
+          "rate_pct_from_counts": 66.728183048
+        },
+        "male": {
+          "population": 1643269,
+          "literate": 1209928,
+          "rate_pct": 73.63,
+          "published_rate_pct": 73.63,
+          "rate_pct_from_counts": 73.629332751
+        },
+        "female": {
+          "population": 1593970,
+          "literate": 950372,
+          "rate_pct": 59.62,
+          "published_rate_pct": 59.62,
+          "rate_pct_from_counts": 59.622954008
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 381,
+        "literate": 105
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Sargodha"
+    },
+    {
+      "id": "2023|Punjab|Sheikhupura",
+      "area": "Sheikhupura",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 44,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2962186,
+          "literate": 2040443,
+          "rate_pct": 68.88,
+          "published_rate_pct": 68.88,
+          "rate_pct_from_counts": 68.883014098
+        },
+        "male": {
+          "population": 1531281,
+          "literate": 1103909,
+          "rate_pct": 72.09,
+          "published_rate_pct": 72.09,
+          "rate_pct_from_counts": 72.090556861
+        },
+        "female": {
+          "population": 1430299,
+          "literate": 936282,
+          "rate_pct": 65.46,
+          "published_rate_pct": 65.46,
+          "rate_pct_from_counts": 65.460578522
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 606,
+        "literate": 252
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Sheikhupura"
+    },
+    {
+      "id": "2023|Punjab|Sialkot",
+      "area": "Sialkot",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 45,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 3356203,
+          "literate": 2630257,
+          "rate_pct": 78.37,
+          "published_rate_pct": 78.37,
+          "rate_pct_from_counts": 78.370021122
+        },
+        "male": {
+          "population": 1690244,
+          "literate": 1356195,
+          "rate_pct": 80.24,
+          "published_rate_pct": 80.24,
+          "rate_pct_from_counts": 80.23664039
+        },
+        "female": {
+          "population": 1665100,
+          "literate": 1273863,
+          "rate_pct": 76.5,
+          "published_rate_pct": 76.5,
+          "rate_pct_from_counts": 76.503693472
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 859,
+        "literate": 199
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Sialkot"
+    },
+    {
+      "id": "2023|Punjab|Toba Tek Singh",
+      "area": "Toba Tek Singh",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 47,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1902553,
+          "literate": 1358123,
+          "rate_pct": 71.38,
+          "published_rate_pct": 71.38,
+          "rate_pct_from_counts": 71.384240019
+        },
+        "male": {
+          "population": 976155,
+          "literate": 745527,
+          "rate_pct": 76.37,
+          "published_rate_pct": 76.37,
+          "rate_pct_from_counts": 76.373834073
+        },
+        "female": {
+          "population": 926162,
+          "literate": 612486,
+          "rate_pct": 66.13,
+          "published_rate_pct": 66.13,
+          "rate_pct_from_counts": 66.13162708
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 236,
+        "literate": 110
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Toba Tek Singh"
+    },
+    {
+      "id": "2023|Punjab|Vehari",
+      "area": "Vehari",
+      "province": "Punjab",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "punjab_2023",
+      "source_pdf_page_1based": 48,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2487435,
+          "literate": 1470060,
+          "rate_pct": 59.1,
+          "published_rate_pct": 59.1,
+          "rate_pct_from_counts": 59.099433754
+        },
+        "male": {
+          "population": 1261062,
+          "literate": 837763,
+          "rate_pct": 66.43,
+          "published_rate_pct": 66.43,
+          "rate_pct_from_counts": 66.433133343
+        },
+        "female": {
+          "population": 1225934,
+          "literate": 632176,
+          "rate_pct": 51.57,
+          "published_rate_pct": 51.57,
+          "rate_pct_from_counts": 51.566886961
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 439,
+        "literate": 121
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Vehari"
+    },
+    {
+      "id": "2023|Balochistan|Awaran",
+      "area": "Awaran",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 1,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 116409,
+          "literate": 42298,
+          "rate_pct": 36.34,
+          "published_rate_pct": 36.34,
+          "rate_pct_from_counts": 36.335678513
+        },
+        "male": {
+          "population": 59799,
+          "literate": 26477,
+          "rate_pct": 44.28,
+          "published_rate_pct": 44.28,
+          "rate_pct_from_counts": 44.276660145
+        },
+        "female": {
+          "population": 56593,
+          "literate": 15816,
+          "rate_pct": 27.95,
+          "published_rate_pct": 27.95,
+          "rate_pct_from_counts": 27.94691923
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 17,
+        "literate": 5
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Awaran"
+    },
+    {
+      "id": "2023|Balochistan|Barkhan",
+      "area": "Barkhan",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 2,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 125459,
+          "literate": 42185,
+          "rate_pct": 33.62,
+          "published_rate_pct": 33.62,
+          "rate_pct_from_counts": 33.624530723
+        },
+        "male": {
+          "population": 65355,
+          "literate": 27205,
+          "rate_pct": 41.63,
+          "published_rate_pct": 41.63,
+          "rate_pct_from_counts": 41.626501415
+        },
+        "female": {
+          "population": 60096,
+          "literate": 14979,
+          "rate_pct": 24.93,
+          "published_rate_pct": 24.93,
+          "rate_pct_from_counts": 24.925119808
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 8,
+        "literate": 1
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Barkhan"
+    },
+    {
+      "id": "2023|Balochistan|Chagai",
+      "area": "Chagai",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 3,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 167188,
+          "literate": 55416,
+          "rate_pct": 33.15,
+          "published_rate_pct": 33.15,
+          "rate_pct_from_counts": 33.145919564
+        },
+        "male": {
+          "population": 87326,
+          "literate": 36590,
+          "rate_pct": 41.9,
+          "published_rate_pct": 41.9,
+          "rate_pct_from_counts": 41.900464925
+        },
+        "female": {
+          "population": 79857,
+          "literate": 18824,
+          "rate_pct": 23.57,
+          "published_rate_pct": 23.57,
+          "rate_pct_from_counts": 23.572135192
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 5,
+        "literate": 2
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Chagai"
+    },
+    {
+      "id": "2023|Balochistan|Chaman",
+      "area": "Chaman",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 5,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 284174,
+          "literate": 113577,
+          "rate_pct": 39.97,
+          "published_rate_pct": 39.97,
+          "rate_pct_from_counts": 39.967414331
+        },
+        "male": {
+          "population": 155350,
+          "literate": 74154,
+          "rate_pct": 47.73,
+          "published_rate_pct": 47.73,
+          "rate_pct_from_counts": 47.733504989
+        },
+        "female": {
+          "population": 128811,
+          "literate": 39420,
+          "rate_pct": 30.6,
+          "published_rate_pct": 30.6,
+          "rate_pct_from_counts": 30.602976454
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 13,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Chaman"
+    },
+    {
+      "id": "2023|Balochistan|Dera Bugti",
+      "area": "Dera Bugti",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 6,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 202817,
+          "literate": 48816,
+          "rate_pct": 24.07,
+          "published_rate_pct": 24.07,
+          "rate_pct_from_counts": 24.0689883
+        },
+        "male": {
+          "population": 109771,
+          "literate": 37762,
+          "rate_pct": 34.4,
+          "published_rate_pct": 34.4,
+          "rate_pct_from_counts": 34.400706926
+        },
+        "female": {
+          "population": 93042,
+          "literate": 11054,
+          "rate_pct": 11.88,
+          "published_rate_pct": 11.88,
+          "rate_pct_from_counts": 11.880656048
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 4,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Dera Bugti"
+    },
+    {
+      "id": "2023|Balochistan|Duki",
+      "area": "Duki",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 8,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 137711,
+          "literate": 60847,
+          "rate_pct": 44.18,
+          "published_rate_pct": 44.18,
+          "rate_pct_from_counts": 44.18456042
+        },
+        "male": {
+          "population": 72354,
+          "literate": 39003,
+          "rate_pct": 53.91,
+          "published_rate_pct": 53.91,
+          "rate_pct_from_counts": 53.905796501
+        },
+        "female": {
+          "population": 65309,
+          "literate": 21834,
+          "rate_pct": 33.43,
+          "published_rate_pct": 33.43,
+          "rate_pct_from_counts": 33.43183941
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 48,
+        "literate": 10
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Duki"
+    },
+    {
+      "id": "2023|Balochistan|Gwadar",
+      "area": "Gwadar",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 10,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 214036,
+          "literate": 107650,
+          "rate_pct": 50.3,
+          "published_rate_pct": 50.3,
+          "rate_pct_from_counts": 50.29527743
+        },
+        "male": {
+          "population": 112437,
+          "literate": 64788,
+          "rate_pct": 57.62,
+          "published_rate_pct": 57.62,
+          "rate_pct_from_counts": 57.62160143
+        },
+        "female": {
+          "population": 101568,
+          "literate": 42850,
+          "rate_pct": 42.19,
+          "published_rate_pct": 42.19,
+          "rate_pct_from_counts": 42.188484562
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 31,
+        "literate": 12
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Gwadar"
+    },
+    {
+      "id": "2023|Balochistan|Harnai",
+      "area": "Harnai",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 12,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 72572,
+          "literate": 28904,
+          "rate_pct": 39.83,
+          "published_rate_pct": 39.83,
+          "rate_pct_from_counts": 39.82803285
+        },
+        "male": {
+          "population": 38240,
+          "literate": 18705,
+          "rate_pct": 48.91,
+          "published_rate_pct": 48.91,
+          "rate_pct_from_counts": 48.914748954
+        },
+        "female": {
+          "population": 34328,
+          "literate": 10198,
+          "rate_pct": 29.71,
+          "published_rate_pct": 29.71,
+          "rate_pct_from_counts": 29.707527383
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 4,
+        "literate": 1
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Harnai"
+    },
+    {
+      "id": "2023|Balochistan|Jaffarabad",
+      "area": "Jaffarabad",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 13,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 369647,
+          "literate": 131318,
+          "rate_pct": 35.53,
+          "published_rate_pct": 35.53,
+          "rate_pct_from_counts": 35.525244355
+        },
+        "male": {
+          "population": 187414,
+          "literate": 83262,
+          "rate_pct": 44.43,
+          "published_rate_pct": 44.43,
+          "rate_pct_from_counts": 44.426777082
+        },
+        "female": {
+          "population": 182222,
+          "literate": 48053,
+          "rate_pct": 26.37,
+          "published_rate_pct": 26.37,
+          "rate_pct_from_counts": 26.37058094
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 11,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Jaffarabad"
+    },
+    {
+      "id": "2023|Balochistan|Jhal Magsi",
+      "area": "Jhal Magsi",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 14,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 129692,
+          "literate": 39087,
+          "rate_pct": 30.14,
+          "published_rate_pct": 30.14,
+          "rate_pct_from_counts": 30.13832773
+        },
+        "male": {
+          "population": 66052,
+          "literate": 25028,
+          "rate_pct": 37.89,
+          "published_rate_pct": 37.89,
+          "rate_pct_from_counts": 37.891358324
+        },
+        "female": {
+          "population": 63627,
+          "literate": 14056,
+          "rate_pct": 22.09,
+          "published_rate_pct": 22.09,
+          "rate_pct_from_counts": 22.09125057
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 13,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Jhal Magsi"
+    },
+    {
+      "id": "2023|Balochistan|Kachhi",
+      "area": "Kachhi",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 15,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 277258,
+          "literate": 83731,
+          "rate_pct": 30.2,
+          "published_rate_pct": 30.2,
+          "rate_pct_from_counts": 30.199669622
+        },
+        "male": {
+          "population": 145421,
+          "literate": 53036,
+          "rate_pct": 36.47,
+          "published_rate_pct": 36.47,
+          "rate_pct_from_counts": 36.470661046
+        },
+        "female": {
+          "population": 131803,
+          "literate": 30692,
+          "rate_pct": 23.29,
+          "published_rate_pct": 23.29,
+          "rate_pct_from_counts": 23.286268143
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 34,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kachhi"
+    },
+    {
+      "id": "2023|Balochistan|Kalat",
+      "area": "Kalat",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 17,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 170917,
+          "literate": 67857,
+          "rate_pct": 39.7,
+          "published_rate_pct": 39.7,
+          "rate_pct_from_counts": 39.701726569
+        },
+        "male": {
+          "population": 87397,
+          "literate": 43296,
+          "rate_pct": 49.54,
+          "published_rate_pct": 49.54,
+          "rate_pct_from_counts": 49.539457876
+        },
+        "female": {
+          "population": 83513,
+          "literate": 24561,
+          "rate_pct": 29.41,
+          "published_rate_pct": 29.41,
+          "rate_pct_from_counts": 29.409792487
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 7,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kalat"
+    },
+    {
+      "id": "2023|Balochistan|Kech",
+      "area": "Kech",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 19,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 732240,
+          "literate": 363534,
+          "rate_pct": 49.65,
+          "published_rate_pct": 49.65,
+          "rate_pct_from_counts": 49.646837103
+        },
+        "male": {
+          "population": 385298,
+          "literate": 212787,
+          "rate_pct": 55.23,
+          "published_rate_pct": 55.23,
+          "rate_pct_from_counts": 55.226603824
+        },
+        "female": {
+          "population": 346819,
+          "literate": 150722,
+          "rate_pct": 43.46,
+          "published_rate_pct": 43.46,
+          "rate_pct_from_counts": 43.458403375
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 123,
+        "literate": 25
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kech"
+    },
+    {
+      "id": "2023|Balochistan|Kharan",
+      "area": "Kharan",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 22,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 152476,
+          "literate": 62625,
+          "rate_pct": 41.07,
+          "published_rate_pct": 41.07,
+          "rate_pct_from_counts": 41.072037567
+        },
+        "male": {
+          "population": 79647,
+          "literate": 41242,
+          "rate_pct": 51.78,
+          "published_rate_pct": 51.78,
+          "rate_pct_from_counts": 51.78098359
+        },
+        "female": {
+          "population": 72818,
+          "literate": 21379,
+          "rate_pct": 29.36,
+          "published_rate_pct": 29.36,
+          "rate_pct_from_counts": 29.359499025
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 11,
+        "literate": 4
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kharan"
+    },
+    {
+      "id": "2023|Balochistan|Khuzdar",
+      "area": "Khuzdar",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 23,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 621603,
+          "literate": 239864,
+          "rate_pct": 38.59,
+          "published_rate_pct": 38.59,
+          "rate_pct_from_counts": 38.587973353
+        },
+        "male": {
+          "population": 330382,
+          "literate": 148359,
+          "rate_pct": 44.91,
+          "published_rate_pct": 44.91,
+          "rate_pct_from_counts": 44.905291451
+        },
+        "female": {
+          "population": 291187,
+          "literate": 91498,
+          "rate_pct": 31.42,
+          "published_rate_pct": 31.42,
+          "rate_pct_from_counts": 31.42241927
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 34,
+        "literate": 7
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Khuzdar"
+    },
+    {
+      "id": "2023|Balochistan|Killa Abdullah",
+      "area": "Killa Abdullah",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 26,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 228328,
+          "literate": 83117,
+          "rate_pct": 36.4,
+          "published_rate_pct": 36.4,
+          "rate_pct_from_counts": 36.402456116
+        },
+        "male": {
+          "population": 118340,
+          "literate": 55954,
+          "rate_pct": 47.28,
+          "published_rate_pct": 47.28,
+          "rate_pct_from_counts": 47.282406625
+        },
+        "female": {
+          "population": 109972,
+          "literate": 27160,
+          "rate_pct": 24.7,
+          "published_rate_pct": 24.7,
+          "rate_pct_from_counts": 24.69719565
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 16,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Killa Abdullah"
+    },
+    {
+      "id": "2023|Balochistan|Killa Saifullah",
+      "area": "Killa Saifullah",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 28,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 226581,
+          "literate": 74678,
+          "rate_pct": 32.96,
+          "published_rate_pct": 32.96,
+          "rate_pct_from_counts": 32.958632895
+        },
+        "male": {
+          "population": 117032,
+          "literate": 51409,
+          "rate_pct": 43.93,
+          "published_rate_pct": 43.93,
+          "rate_pct_from_counts": 43.927301935
+        },
+        "female": {
+          "population": 109548,
+          "literate": 23269,
+          "rate_pct": 21.24,
+          "published_rate_pct": 21.24,
+          "rate_pct_from_counts": 21.240917224
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 1,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Killa Saifullah"
+    },
+    {
+      "id": "2023|Balochistan|Kohlu",
+      "area": "Kohlu",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 30,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 163542,
+          "literate": 46661,
+          "rate_pct": 28.53,
+          "published_rate_pct": 28.53,
+          "rate_pct_from_counts": 28.531508726
+        },
+        "male": {
+          "population": 86352,
+          "literate": 28190,
+          "rate_pct": 32.65,
+          "published_rate_pct": 32.65,
+          "rate_pct_from_counts": 32.645451177
+        },
+        "female": {
+          "population": 77174,
+          "literate": 18468,
+          "rate_pct": 23.93,
+          "published_rate_pct": 23.93,
+          "rate_pct_from_counts": 23.930339233
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 16,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kohlu"
+    },
+    {
+      "id": "2023|Balochistan|Lasbela",
+      "area": "Lasbela",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 31,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 471778,
+          "literate": 172052,
+          "rate_pct": 36.47,
+          "published_rate_pct": 36.47,
+          "rate_pct_from_counts": 36.468847636
+        },
+        "male": {
+          "population": 243095,
+          "literate": 111493,
+          "rate_pct": 45.86,
+          "published_rate_pct": 45.86,
+          "rate_pct_from_counts": 45.863962648
+        },
+        "female": {
+          "population": 228658,
+          "literate": 60553,
+          "rate_pct": 26.48,
+          "published_rate_pct": 26.48,
+          "rate_pct_from_counts": 26.481907478
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 25,
+        "literate": 6
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Lasbela"
+    },
+    {
+      "id": "2023|Balochistan|Loralai",
+      "area": "Loralai",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 34,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 167957,
+          "literate": 72498,
+          "rate_pct": 43.16,
+          "published_rate_pct": 43.16,
+          "rate_pct_from_counts": 43.164619516
+        },
+        "male": {
+          "population": 88447,
+          "literate": 48002,
+          "rate_pct": 54.27,
+          "published_rate_pct": 54.27,
+          "rate_pct_from_counts": 54.272049928
+        },
+        "female": {
+          "population": 79493,
+          "literate": 24494,
+          "rate_pct": 30.81,
+          "published_rate_pct": 30.81,
+          "rate_pct_from_counts": 30.812775968
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 17,
+        "literate": 2
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Loralai"
+    },
+    {
+      "id": "2023|Balochistan|Mastung",
+      "area": "Mastung",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 35,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 202839,
+          "literate": 93253,
+          "rate_pct": 45.97,
+          "published_rate_pct": 45.97,
+          "rate_pct_from_counts": 45.973900483
+        },
+        "male": {
+          "population": 107383,
+          "literate": 61492,
+          "rate_pct": 57.26,
+          "published_rate_pct": 57.26,
+          "rate_pct_from_counts": 57.264185206
+        },
+        "female": {
+          "population": 95453,
+          "literate": 31761,
+          "rate_pct": 33.27,
+          "published_rate_pct": 33.27,
+          "rate_pct_from_counts": 33.273967293
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 3,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Mastung"
+    },
+    {
+      "id": "2023|Balochistan|Musakhel",
+      "area": "Musakhel",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 37,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 107604,
+          "literate": 39383,
+          "rate_pct": 36.6,
+          "published_rate_pct": 36.6,
+          "rate_pct_from_counts": 36.599940523
+        },
+        "male": {
+          "population": 56114,
+          "literate": 26655,
+          "rate_pct": 47.5,
+          "published_rate_pct": 47.5,
+          "rate_pct_from_counts": 47.501514773
+        },
+        "female": {
+          "population": 51487,
+          "literate": 12728,
+          "rate_pct": 24.72,
+          "published_rate_pct": 24.72,
+          "rate_pct_from_counts": 24.72080331
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 3,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Musakhel"
+    },
+    {
+      "id": "2023|Balochistan|Nasirabad",
+      "area": "Nasirabad",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 39,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 346468,
+          "literate": 100345,
+          "rate_pct": 28.96,
+          "published_rate_pct": 28.96,
+          "rate_pct_from_counts": 28.962270686
+        },
+        "male": {
+          "population": 176834,
+          "literate": 64421,
+          "rate_pct": 36.43,
+          "published_rate_pct": 36.43,
+          "rate_pct_from_counts": 36.430211385
+        },
+        "female": {
+          "population": 169616,
+          "literate": 35920,
+          "rate_pct": 21.18,
+          "published_rate_pct": 21.18,
+          "rate_pct_from_counts": 21.177247429
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 18,
+        "literate": 4
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Nasirabad"
+    },
+    {
+      "id": "2023|Balochistan|Nushki",
+      "area": "Nushki",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 41,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 133949,
+          "literate": 76506,
+          "rate_pct": 57.12,
+          "published_rate_pct": 57.12,
+          "rate_pct_from_counts": 57.115767942
+        },
+        "male": {
+          "population": 69190,
+          "literate": 47909,
+          "rate_pct": 69.24,
+          "published_rate_pct": 69.24,
+          "rate_pct_from_counts": 69.242665125
+        },
+        "female": {
+          "population": 64754,
+          "literate": 28595,
+          "rate_pct": 44.16,
+          "published_rate_pct": 44.16,
+          "rate_pct_from_counts": 44.159434166
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 5,
+        "literate": 2
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Nushki"
+    },
+    {
+      "id": "2023|Balochistan|Panjgur",
+      "area": "Panjgur",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 42,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 354229,
+          "literate": 149007,
+          "rate_pct": 42.07,
+          "published_rate_pct": 42.07,
+          "rate_pct_from_counts": 42.065161238
+        },
+        "male": {
+          "population": 189123,
+          "literate": 86621,
+          "rate_pct": 45.8,
+          "published_rate_pct": 45.8,
+          "rate_pct_from_counts": 45.801409665
+        },
+        "female": {
+          "population": 165011,
+          "literate": 62370,
+          "rate_pct": 37.8,
+          "published_rate_pct": 37.8,
+          "rate_pct_from_counts": 37.797480168
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 95,
+        "literate": 16
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Panjgur"
+    },
+    {
+      "id": "2023|Balochistan|Pishin",
+      "area": "Pishin",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 44,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 517451,
+          "literate": 264249,
+          "rate_pct": 51.07,
+          "published_rate_pct": 51.07,
+          "rate_pct_from_counts": 51.067444067
+        },
+        "male": {
+          "population": 260740,
+          "literate": 171695,
+          "rate_pct": 65.85,
+          "published_rate_pct": 65.85,
+          "rate_pct_from_counts": 65.84912173
+        },
+        "female": {
+          "population": 256688,
+          "literate": 92545,
+          "rate_pct": 36.05,
+          "published_rate_pct": 36.05,
+          "rate_pct_from_counts": 36.053496852
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 23,
+        "literate": 9
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Pishin"
+    },
+    {
+      "id": "2023|Balochistan|Quetta",
+      "area": "Quetta",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 46,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1550356,
+          "literate": 872669,
+          "rate_pct": 56.29,
+          "published_rate_pct": 56.29,
+          "rate_pct_from_counts": 56.288297656
+        },
+        "male": {
+          "population": 799022,
+          "literate": 519859,
+          "rate_pct": 65.06,
+          "published_rate_pct": 65.06,
+          "rate_pct_from_counts": 65.061913189
+        },
+        "female": {
+          "population": 751223,
+          "literate": 352763,
+          "rate_pct": 46.96,
+          "published_rate_pct": 46.96,
+          "rate_pct_from_counts": 46.958493017
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 111,
+        "literate": 47
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Quetta"
+    },
+    {
+      "id": "2023|Balochistan|Sherani",
+      "area": "Sherani",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 48,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 116273,
+          "literate": 27747,
+          "rate_pct": 23.86,
+          "published_rate_pct": 23.86,
+          "rate_pct_from_counts": 23.863665683
+        },
+        "male": {
+          "population": 62255,
+          "literate": 19632,
+          "rate_pct": 31.53,
+          "published_rate_pct": 31.53,
+          "rate_pct_from_counts": 31.534816481
+        },
+        "female": {
+          "population": 54012,
+          "literate": 8114,
+          "rate_pct": 15.02,
+          "published_rate_pct": 15.02,
+          "rate_pct_from_counts": 15.022587573
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 6,
+        "literate": 1
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Sherani"
+    },
+    {
+      "id": "2023|Balochistan|Sibi",
+      "area": "Sibi",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 49,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 144535,
+          "literate": 68529,
+          "rate_pct": 47.41,
+          "published_rate_pct": 47.41,
+          "rate_pct_from_counts": 47.413429273
+        },
+        "male": {
+          "population": 74281,
+          "literate": 41389,
+          "rate_pct": 55.72,
+          "published_rate_pct": 55.72,
+          "rate_pct_from_counts": 55.719497584
+        },
+        "female": {
+          "population": 70249,
+          "literate": 27139,
+          "rate_pct": 38.63,
+          "published_rate_pct": 38.63,
+          "rate_pct_from_counts": 38.6325784
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 5,
+        "literate": 1
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Sibi"
+    },
+    {
+      "id": "2023|Balochistan|Sohbatpur",
+      "area": "Sohbatpur",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 50,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 136881,
+          "literate": 56153,
+          "rate_pct": 41.02,
+          "published_rate_pct": 41.02,
+          "rate_pct_from_counts": 41.023224553
+        },
+        "male": {
+          "population": 69431,
+          "literate": 36982,
+          "rate_pct": 53.26,
+          "published_rate_pct": 53.26,
+          "rate_pct_from_counts": 53.264391986
+        },
+        "female": {
+          "population": 67448,
+          "literate": 19171,
+          "rate_pct": 28.42,
+          "published_rate_pct": 28.42,
+          "rate_pct_from_counts": 28.42337801
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 2,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Sohbatpur"
+    },
+    {
+      "id": "2023|Balochistan|Surab",
+      "area": "Surab",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 52,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 164423,
+          "literate": 61559,
+          "rate_pct": 37.44,
+          "published_rate_pct": 37.44,
+          "rate_pct_from_counts": 37.439409328
+        },
+        "male": {
+          "population": 82901,
+          "literate": 37440,
+          "rate_pct": 45.16,
+          "published_rate_pct": 45.16,
+          "rate_pct_from_counts": 45.162302023
+        },
+        "female": {
+          "population": 81504,
+          "literate": 24109,
+          "rate_pct": 29.58,
+          "published_rate_pct": 29.58,
+          "rate_pct_from_counts": 29.580143306
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 18,
+        "literate": 10
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Surab"
+    },
+    {
+      "id": "2023|Balochistan|Washuk",
+      "area": "Washuk",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 54,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 179601,
+          "literate": 38756,
+          "rate_pct": 21.58,
+          "published_rate_pct": 21.58,
+          "rate_pct_from_counts": 21.578944438
+        },
+        "male": {
+          "population": 95006,
+          "literate": 25425,
+          "rate_pct": 26.76,
+          "published_rate_pct": 26.76,
+          "rate_pct_from_counts": 26.761467697
+        },
+        "female": {
+          "population": 84570,
+          "literate": 13328,
+          "rate_pct": 15.76,
+          "published_rate_pct": 15.76,
+          "rate_pct_from_counts": 15.759725671
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 25,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Washuk"
+    },
+    {
+      "id": "2023|Balochistan|Zhob",
+      "area": "Zhob",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 55,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 196456,
+          "literate": 71952,
+          "rate_pct": 36.62,
+          "published_rate_pct": 36.62,
+          "rate_pct_from_counts": 36.62499491
+        },
+        "male": {
+          "population": 104612,
+          "literate": 47328,
+          "rate_pct": 45.24,
+          "published_rate_pct": 45.24,
+          "rate_pct_from_counts": 45.241463694
+        },
+        "female": {
+          "population": 91839,
+          "literate": 24621,
+          "rate_pct": 26.81,
+          "published_rate_pct": 26.81,
+          "rate_pct_from_counts": 26.808872048
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 5,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Zhob"
+    },
+    {
+      "id": "2023|Balochistan|Ziarat",
+      "area": "Ziarat",
+      "province": "Balochistan",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "balochistan_2023",
+      "source_pdf_page_1based": 57,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 110630,
+          "literate": 47976,
+          "rate_pct": 43.37,
+          "published_rate_pct": 43.37,
+          "rate_pct_from_counts": 43.36617554
+        },
+        "male": {
+          "population": 55832,
+          "literate": 29624,
+          "rate_pct": 53.06,
+          "published_rate_pct": 53.06,
+          "rate_pct_from_counts": 53.059177533
+        },
+        "female": {
+          "population": 54790,
+          "literate": 18350,
+          "rate_pct": 33.49,
+          "published_rate_pct": 33.49,
+          "rate_pct_from_counts": 33.49151305
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 8,
+        "literate": 2
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Ziarat"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Abbottabad",
+      "area": "Abbottabad",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 1,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1063313,
+          "literate": 822410,
+          "rate_pct": 77.34,
+          "published_rate_pct": 77.34,
+          "rate_pct_from_counts": 77.344112223
+        },
+        "male": {
+          "population": 533862,
+          "literate": 460172,
+          "rate_pct": 86.2,
+          "published_rate_pct": 86.2,
+          "rate_pct_from_counts": 86.196807415
+        },
+        "female": {
+          "population": 529347,
+          "literate": 362194,
+          "rate_pct": 68.42,
+          "published_rate_pct": 68.42,
+          "rate_pct_from_counts": 68.422792611
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 104,
+        "literate": 44
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Abbottabad"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Bajaur",
+      "area": "Bajaur",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 2,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 817059,
+          "literate": 214570,
+          "rate_pct": 26.26,
+          "published_rate_pct": 26.26,
+          "rate_pct_from_counts": 26.261261427
+        },
+        "male": {
+          "population": 413623,
+          "literate": 164976,
+          "rate_pct": 39.89,
+          "published_rate_pct": 39.89,
+          "rate_pct_from_counts": 39.885596304
+        },
+        "female": {
+          "population": 403421,
+          "literate": 49592,
+          "rate_pct": 12.29,
+          "published_rate_pct": 12.29,
+          "rate_pct_from_counts": 12.29286527
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 15,
+        "literate": 2
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Bajaur"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Bannu",
+      "area": "Bannu",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 4,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 909367,
+          "literate": 379617,
+          "rate_pct": 41.75,
+          "published_rate_pct": 41.75,
+          "rate_pct_from_counts": 41.745191985
+        },
+        "male": {
+          "population": 470138,
+          "literate": 274897,
+          "rate_pct": 58.47,
+          "published_rate_pct": 58.47,
+          "rate_pct_from_counts": 58.47155516
+        },
+        "female": {
+          "population": 439210,
+          "literate": 104710,
+          "rate_pct": 23.84,
+          "published_rate_pct": 23.84,
+          "rate_pct_from_counts": 23.840531864
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 19,
+        "literate": 10
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Bannu"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Batagram",
+      "area": "Batagram",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 6,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 376570,
+          "literate": 147203,
+          "rate_pct": 39.09,
+          "published_rate_pct": 39.09,
+          "rate_pct_from_counts": 39.090474547
+        },
+        "male": {
+          "population": 189227,
+          "literate": 103480,
+          "rate_pct": 54.69,
+          "published_rate_pct": 54.69,
+          "rate_pct_from_counts": 54.685642112
+        },
+        "female": {
+          "population": 187333,
+          "literate": 43721,
+          "rate_pct": 23.34,
+          "published_rate_pct": 23.34,
+          "rate_pct_from_counts": 23.338653627
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 10,
+        "literate": 2
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Batagram"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Buner",
+      "area": "Buner",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 7,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 706190,
+          "literate": 308960,
+          "rate_pct": 43.75,
+          "published_rate_pct": 43.75,
+          "rate_pct_from_counts": 43.750265509
+        },
+        "male": {
+          "population": 347681,
+          "literate": 210723,
+          "rate_pct": 60.61,
+          "published_rate_pct": 60.61,
+          "rate_pct_from_counts": 60.608143672
+        },
+        "female": {
+          "population": 358481,
+          "literate": 98225,
+          "rate_pct": 27.4,
+          "published_rate_pct": 27.4,
+          "rate_pct_from_counts": 27.40033642
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 28,
+        "literate": 12
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Buner"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Charsadda",
+      "area": "Charsadda",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 9,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1292257,
+          "literate": 697011,
+          "rate_pct": 53.94,
+          "published_rate_pct": 53.94,
+          "rate_pct_from_counts": 53.937490762
+        },
+        "male": {
+          "population": 669965,
+          "literate": 445862,
+          "rate_pct": 66.55,
+          "published_rate_pct": 66.55,
+          "rate_pct_from_counts": 66.550043659
+        },
+        "female": {
+          "population": 622273,
+          "literate": 251140,
+          "rate_pct": 40.36,
+          "published_rate_pct": 40.36,
+          "rate_pct_from_counts": 40.358492173
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 19,
+        "literate": 9
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Charsadda"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Dera Ismail Khan",
+      "area": "Dera Ismail Khan",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 10,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1263515,
+          "literate": 588508,
+          "rate_pct": 46.58,
+          "published_rate_pct": 46.58,
+          "rate_pct_from_counts": 46.577048947
+        },
+        "male": {
+          "population": 665557,
+          "literate": 386944,
+          "rate_pct": 58.14,
+          "published_rate_pct": 58.14,
+          "rate_pct_from_counts": 58.138371319
+        },
+        "female": {
+          "population": 597807,
+          "literate": 201504,
+          "rate_pct": 33.71,
+          "published_rate_pct": 33.71,
+          "rate_pct_from_counts": 33.707199815
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 151,
+        "literate": 60
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Dera Ismail Khan"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Hangu",
+      "area": "Hangu",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 12,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 373119,
+          "literate": 161002,
+          "rate_pct": 43.15,
+          "published_rate_pct": 43.15,
+          "rate_pct_from_counts": 43.150308615
+        },
+        "male": {
+          "population": 179091,
+          "literate": 118273,
+          "rate_pct": 66.04,
+          "published_rate_pct": 66.04,
+          "rate_pct_from_counts": 66.040727898
+        },
+        "female": {
+          "population": 194020,
+          "literate": 42728,
+          "rate_pct": 22.02,
+          "published_rate_pct": 22.02,
+          "rate_pct_from_counts": 22.02247191
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 8,
+        "literate": 1
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Hangu"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Haripur",
+      "area": "Haripur",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 13,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 890826,
+          "literate": 667053,
+          "rate_pct": 74.88,
+          "published_rate_pct": 74.88,
+          "rate_pct_from_counts": 74.880279651
+        },
+        "male": {
+          "population": 445904,
+          "literate": 375155,
+          "rate_pct": 84.13,
+          "published_rate_pct": 84.13,
+          "rate_pct_from_counts": 84.133580322
+        },
+        "female": {
+          "population": 444877,
+          "literate": 291867,
+          "rate_pct": 65.61,
+          "published_rate_pct": 65.61,
+          "rate_pct_from_counts": 65.606223743
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 45,
+        "literate": 31
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Haripur"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Karak",
+      "area": "Karak",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 14,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 573227,
+          "literate": 374674,
+          "rate_pct": 65.36,
+          "published_rate_pct": 65.36,
+          "rate_pct_from_counts": 65.362238694
+        },
+        "male": {
+          "population": 294055,
+          "literate": 247364,
+          "rate_pct": 84.12,
+          "published_rate_pct": 84.12,
+          "rate_pct_from_counts": 84.121677917
+        },
+        "female": {
+          "population": 279161,
+          "literate": 127304,
+          "rate_pct": 45.6,
+          "published_rate_pct": 45.6,
+          "rate_pct_from_counts": 45.602358496
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 11,
+        "literate": 6
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Karak"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Khyber",
+      "area": "Khyber",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 15,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 750674,
+          "literate": 288669,
+          "rate_pct": 38.45,
+          "published_rate_pct": 38.45,
+          "rate_pct_from_counts": 38.454642095
+        },
+        "male": {
+          "population": 390583,
+          "literate": 226863,
+          "rate_pct": 58.08,
+          "published_rate_pct": 58.08,
+          "rate_pct_from_counts": 58.083173103
+        },
+        "female": {
+          "population": 360081,
+          "literate": 61802,
+          "rate_pct": 17.16,
+          "published_rate_pct": 17.16,
+          "rate_pct_from_counts": 17.163360466
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 10,
+        "literate": 4
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Khyber"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Kohat",
+      "area": "Kohat",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 17,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 900401,
+          "literate": 527155,
+          "rate_pct": 58.55,
+          "published_rate_pct": 58.55,
+          "rate_pct_from_counts": 58.546691974
+        },
+        "male": {
+          "population": 455583,
+          "literate": 347959,
+          "rate_pct": 76.38,
+          "published_rate_pct": 76.38,
+          "rate_pct_from_counts": 76.376642675
+        },
+        "female": {
+          "population": 444789,
+          "literate": 179182,
+          "rate_pct": 40.28,
+          "published_rate_pct": 40.28,
+          "rate_pct_from_counts": 40.284719271
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 29,
+        "literate": 14
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kohat"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Kolai Palas Kohistan",
+      "area": "Kolai Palas Kohistan",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 18,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 134084,
+          "literate": 25209,
+          "rate_pct": 18.8,
+          "published_rate_pct": 18.8,
+          "rate_pct_from_counts": 18.800900928
+        },
+        "male": {
+          "population": 68376,
+          "literate": 16577,
+          "rate_pct": 24.24,
+          "published_rate_pct": 24.24,
+          "rate_pct_from_counts": 24.243886744
+        },
+        "female": {
+          "population": 65706,
+          "literate": 8632,
+          "rate_pct": 13.14,
+          "published_rate_pct": 13.14,
+          "rate_pct_from_counts": 13.137308617
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 2,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kolai Palas Kohistan"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Kurram",
+      "area": "Kurram",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 19,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 509976,
+          "literate": 179598,
+          "rate_pct": 35.22,
+          "published_rate_pct": 35.22,
+          "rate_pct_from_counts": 35.216951386
+        },
+        "male": {
+          "population": 258510,
+          "literate": 127677,
+          "rate_pct": 49.39,
+          "published_rate_pct": 49.39,
+          "rate_pct_from_counts": 49.38957874
+        },
+        "female": {
+          "population": 251451,
+          "literate": 51916,
+          "rate_pct": 20.65,
+          "published_rate_pct": 20.65,
+          "rate_pct_from_counts": 20.646567323
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 15,
+        "literate": 5
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kurram"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Lakki Marwat",
+      "area": "Lakki Marwat",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 20,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 692004,
+          "literate": 335435,
+          "rate_pct": 48.47,
+          "published_rate_pct": 48.47,
+          "rate_pct_from_counts": 48.472985705
+        },
+        "male": {
+          "population": 351763,
+          "literate": 236936,
+          "rate_pct": 67.36,
+          "published_rate_pct": 67.36,
+          "rate_pct_from_counts": 67.356714606
+        },
+        "female": {
+          "population": 340228,
+          "literate": 98496,
+          "rate_pct": 28.95,
+          "published_rate_pct": 28.95,
+          "rate_pct_from_counts": 28.949998236
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 13,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Lakki Marwat"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Lower Chitral",
+      "area": "Lower Chitral",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 22,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 230856,
+          "literate": 152589,
+          "rate_pct": 66.1,
+          "published_rate_pct": 66.1,
+          "rate_pct_from_counts": 66.09704751
+        },
+        "male": {
+          "population": 118616,
+          "literate": 91114,
+          "rate_pct": 76.81,
+          "published_rate_pct": 76.81,
+          "rate_pct_from_counts": 76.814257773
+        },
+        "female": {
+          "population": 112240,
+          "literate": 61475,
+          "rate_pct": 54.77,
+          "published_rate_pct": 54.77,
+          "rate_pct_from_counts": 54.771026372
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 0,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Lower Chitral"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Lower Dir",
+      "area": "Lower Dir",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 23,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1106546,
+          "literate": 634720,
+          "rate_pct": 57.36,
+          "published_rate_pct": 57.36,
+          "rate_pct_from_counts": 57.360471232
+        },
+        "male": {
+          "population": 534201,
+          "literate": 387686,
+          "rate_pct": 72.57,
+          "published_rate_pct": 72.57,
+          "rate_pct_from_counts": 72.573057707
+        },
+        "female": {
+          "population": 572318,
+          "literate": 247022,
+          "rate_pct": 43.16,
+          "published_rate_pct": 43.16,
+          "rate_pct_from_counts": 43.161668862
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 27,
+        "literate": 12
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Lower Dir"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Lower Kohistan",
+      "area": "Lower Kohistan",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 24,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 167582,
+          "literate": 36945,
+          "rate_pct": 22.05,
+          "published_rate_pct": 22.05,
+          "rate_pct_from_counts": 22.045923787
+        },
+        "male": {
+          "population": 85434,
+          "literate": 28465,
+          "rate_pct": 33.32,
+          "published_rate_pct": 33.32,
+          "rate_pct_from_counts": 33.318116909
+        },
+        "female": {
+          "population": 82137,
+          "literate": 8479,
+          "rate_pct": 10.32,
+          "published_rate_pct": 10.32,
+          "rate_pct_from_counts": 10.322996944
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 11,
+        "literate": 1
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Lower Kohistan"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Malakand Protected Area",
+      "area": "Malakand Protected Area",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 25,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 580753,
+          "literate": 358119,
+          "rate_pct": 61.66,
+          "published_rate_pct": 61.66,
+          "rate_pct_from_counts": 61.664597514
+        },
+        "male": {
+          "population": 295496,
+          "literate": 212500,
+          "rate_pct": 71.91,
+          "published_rate_pct": 71.91,
+          "rate_pct_from_counts": 71.912986978
+        },
+        "female": {
+          "population": 285245,
+          "literate": 145611,
+          "rate_pct": 51.05,
+          "published_rate_pct": 51.05,
+          "rate_pct_from_counts": 51.04769584
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 12,
+        "literate": 8
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Malakand Protected Area"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Mansehra",
+      "area": "Mansehra",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 26,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1310639,
+          "literate": 836108,
+          "rate_pct": 63.79,
+          "published_rate_pct": 63.79,
+          "rate_pct_from_counts": 63.79392037
+        },
+        "male": {
+          "population": 661954,
+          "literate": 498642,
+          "rate_pct": 75.33,
+          "published_rate_pct": 75.33,
+          "rate_pct_from_counts": 75.328799282
+        },
+        "female": {
+          "population": 648578,
+          "literate": 337408,
+          "rate_pct": 52.02,
+          "published_rate_pct": 52.02,
+          "rate_pct_from_counts": 52.022732809
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 107,
+        "literate": 58
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Mansehra"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Mardan",
+      "area": "Mardan",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 27,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1954332,
+          "literate": 1090251,
+          "rate_pct": 55.79,
+          "published_rate_pct": 55.79,
+          "rate_pct_from_counts": 55.786376112
+        },
+        "male": {
+          "population": 999836,
+          "literate": 683025,
+          "rate_pct": 68.31,
+          "published_rate_pct": 68.31,
+          "rate_pct_from_counts": 68.313703447
+        },
+        "female": {
+          "population": 954443,
+          "literate": 407192,
+          "rate_pct": 42.66,
+          "published_rate_pct": 42.66,
+          "rate_pct_from_counts": 42.662788663
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 53,
+        "literate": 34
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Mardan"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Mohmand",
+      "area": "Mohmand",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 29,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 362180,
+          "literate": 113307,
+          "rate_pct": 31.28,
+          "published_rate_pct": 31.28,
+          "rate_pct_from_counts": 31.284720305
+        },
+        "male": {
+          "population": 184649,
+          "literate": 86501,
+          "rate_pct": 46.85,
+          "published_rate_pct": 46.85,
+          "rate_pct_from_counts": 46.846178425
+        },
+        "female": {
+          "population": 177525,
+          "literate": 26802,
+          "rate_pct": 15.1,
+          "published_rate_pct": 15.1,
+          "rate_pct_from_counts": 15.097591888
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 6,
+        "literate": 4
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Mohmand"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|North Waziristan",
+      "area": "North Waziristan",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 31,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 438878,
+          "literate": 144051,
+          "rate_pct": 32.82,
+          "published_rate_pct": 32.82,
+          "rate_pct_from_counts": 32.822561167
+        },
+        "male": {
+          "population": 224570,
+          "literate": 105412,
+          "rate_pct": 46.94,
+          "published_rate_pct": 46.94,
+          "rate_pct_from_counts": 46.939484348
+        },
+        "female": {
+          "population": 214293,
+          "literate": 38637,
+          "rate_pct": 18.03,
+          "published_rate_pct": 18.03,
+          "rate_pct_from_counts": 18.02998698
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 15,
+        "literate": 2
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "North Waziristan"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Nowshera",
+      "area": "Nowshera",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 34,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1256704,
+          "literate": 713608,
+          "rate_pct": 56.78,
+          "published_rate_pct": 56.78,
+          "rate_pct_from_counts": 56.784095539
+        },
+        "male": {
+          "population": 642791,
+          "literate": 440507,
+          "rate_pct": 68.53,
+          "published_rate_pct": 68.53,
+          "rate_pct_from_counts": 68.530362124
+        },
+        "female": {
+          "population": 613863,
+          "literate": 273077,
+          "rate_pct": 44.49,
+          "published_rate_pct": 44.49,
+          "rate_pct_from_counts": 44.485007241
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 50,
+        "literate": 24
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Nowshera"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Orakzai",
+      "area": "Orakzai",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 35,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 249296,
+          "literate": 83690,
+          "rate_pct": 33.57,
+          "published_rate_pct": 33.57,
+          "rate_pct_from_counts": 33.570534626
+        },
+        "male": {
+          "population": 129779,
+          "literate": 65792,
+          "rate_pct": 50.7,
+          "published_rate_pct": 50.7,
+          "rate_pct_from_counts": 50.695412971
+        },
+        "female": {
+          "population": 119510,
+          "literate": 17896,
+          "rate_pct": 14.97,
+          "published_rate_pct": 14.97,
+          "rate_pct_from_counts": 14.974479123
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 7,
+        "literate": 2
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Orakzai"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Peshawar",
+      "area": "Peshawar",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 37,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 3394763,
+          "literate": 1808869,
+          "rate_pct": 53.28,
+          "published_rate_pct": 53.28,
+          "rate_pct_from_counts": 53.284102602
+        },
+        "male": {
+          "population": 1738321,
+          "literate": 1128289,
+          "rate_pct": 64.91,
+          "published_rate_pct": 64.91,
+          "rate_pct_from_counts": 64.90682676
+        },
+        "female": {
+          "population": 1656255,
+          "literate": 680497,
+          "rate_pct": 41.09,
+          "published_rate_pct": 41.09,
+          "rate_pct_from_counts": 41.086487286
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 187,
+        "literate": 83
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Peshawar"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Shangla",
+      "area": "Shangla",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 39,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 583402,
+          "literate": 196832,
+          "rate_pct": 33.74,
+          "published_rate_pct": 33.74,
+          "rate_pct_from_counts": 33.73865705
+        },
+        "male": {
+          "population": 299519,
+          "literate": 146230,
+          "rate_pct": 48.82,
+          "published_rate_pct": 48.82,
+          "rate_pct_from_counts": 48.821610649
+        },
+        "female": {
+          "population": 283877,
+          "literate": 50601,
+          "rate_pct": 17.82,
+          "published_rate_pct": 17.82,
+          "rate_pct_from_counts": 17.824973492
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 6,
+        "literate": 1
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Shangla"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|South Waziristan",
+      "area": "South Waziristan",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 41,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 593064,
+          "literate": 189570,
+          "rate_pct": 31.96,
+          "published_rate_pct": 31.96,
+          "rate_pct_from_counts": 31.964509733
+        },
+        "male": {
+          "population": 308785,
+          "literate": 131645,
+          "rate_pct": 42.63,
+          "published_rate_pct": 42.63,
+          "rate_pct_from_counts": 42.633223764
+        },
+        "female": {
+          "population": 284265,
+          "literate": 57922,
+          "rate_pct": 20.38,
+          "published_rate_pct": 20.38,
+          "rate_pct_from_counts": 20.376057552
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 14,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "South Waziristan"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Swabi",
+      "area": "Swabi",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 43,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1370367,
+          "literate": 801359,
+          "rate_pct": 58.48,
+          "published_rate_pct": 58.48,
+          "rate_pct_from_counts": 58.477692472
+        },
+        "male": {
+          "population": 687914,
+          "literate": 497656,
+          "rate_pct": 72.34,
+          "published_rate_pct": 72.34,
+          "rate_pct_from_counts": 72.342763776
+        },
+        "female": {
+          "population": 682418,
+          "literate": 303682,
+          "rate_pct": 44.5,
+          "published_rate_pct": 44.5,
+          "rate_pct_from_counts": 44.500877761
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 35,
+        "literate": 21
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Swabi"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Swat",
+      "area": "Swat",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 45,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1877188,
+          "literate": 903484,
+          "rate_pct": 48.13,
+          "published_rate_pct": 48.13,
+          "rate_pct_from_counts": 48.129649241
+        },
+        "male": {
+          "population": 954711,
+          "literate": 590274,
+          "rate_pct": 61.83,
+          "published_rate_pct": 61.83,
+          "rate_pct_from_counts": 61.827505915
+        },
+        "female": {
+          "population": 922390,
+          "literate": 313175,
+          "rate_pct": 33.95,
+          "published_rate_pct": 33.95,
+          "rate_pct_from_counts": 33.952558029
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 87,
+        "literate": 35
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Swat"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Tank",
+      "area": "Tank",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 47,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 307532,
+          "literate": 125071,
+          "rate_pct": 40.67,
+          "published_rate_pct": 40.67,
+          "rate_pct_from_counts": 40.669263686
+        },
+        "male": {
+          "population": 159512,
+          "literate": 90753,
+          "rate_pct": 56.89,
+          "published_rate_pct": 56.89,
+          "rate_pct_from_counts": 56.894152164
+        },
+        "female": {
+          "population": 148019,
+          "literate": 34318,
+          "rate_pct": 23.18,
+          "published_rate_pct": 23.18,
+          "rate_pct_from_counts": 23.184861403
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 1,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Tank"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Torghar",
+      "area": "Torghar",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 48,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 132971,
+          "literate": 39552,
+          "rate_pct": 29.74,
+          "published_rate_pct": 29.74,
+          "rate_pct_from_counts": 29.74483158
+        },
+        "male": {
+          "population": 67370,
+          "literate": 31379,
+          "rate_pct": 46.58,
+          "published_rate_pct": 46.58,
+          "rate_pct_from_counts": 46.577111474
+        },
+        "female": {
+          "population": 65597,
+          "literate": 8173,
+          "rate_pct": 12.46,
+          "published_rate_pct": 12.46,
+          "rate_pct_from_counts": 12.459411254
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 4,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Torghar"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Upper Chitral",
+      "area": "Upper Chitral",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 49,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 150810,
+          "literate": 111343,
+          "rate_pct": 73.83,
+          "published_rate_pct": 73.83,
+          "rate_pct_from_counts": 73.829984749
+        },
+        "male": {
+          "population": 77662,
+          "literate": 65913,
+          "rate_pct": 84.87,
+          "published_rate_pct": 84.87,
+          "rate_pct_from_counts": 84.871623188
+        },
+        "female": {
+          "population": 73148,
+          "literate": 45430,
+          "rate_pct": 62.11,
+          "published_rate_pct": 62.11,
+          "rate_pct_from_counts": 62.106961229
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 0,
+        "literate": 0
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Upper Chitral"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Upper Dir",
+      "area": "Upper Dir",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 49,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 690202,
+          "literate": 322810,
+          "rate_pct": 46.77,
+          "published_rate_pct": 46.77,
+          "rate_pct_from_counts": 46.770365777
+        },
+        "male": {
+          "population": 335178,
+          "literate": 210362,
+          "rate_pct": 62.76,
+          "published_rate_pct": 62.76,
+          "rate_pct_from_counts": 62.761279082
+        },
+        "female": {
+          "population": 355012,
+          "literate": 112441,
+          "rate_pct": 31.67,
+          "published_rate_pct": 31.67,
+          "rate_pct_from_counts": 31.672450509
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 12,
+        "literate": 7
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Upper Dir"
+    },
+    {
+      "id": "2023|Khyber Pakhtunkhwa|Upper Kohistan",
+      "area": "Upper Kohistan",
+      "province": "Khyber Pakhtunkhwa",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "kp_2023",
+      "source_pdf_page_1based": 51,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 214826,
+          "literate": 40933,
+          "rate_pct": 19.05,
+          "published_rate_pct": 19.05,
+          "rate_pct_from_counts": 19.054025118
+        },
+        "male": {
+          "population": 109721,
+          "literate": 30128,
+          "rate_pct": 27.46,
+          "published_rate_pct": 27.46,
+          "rate_pct_from_counts": 27.458736249
+        },
+        "female": {
+          "population": 105101,
+          "literate": 10804,
+          "rate_pct": 10.28,
+          "published_rate_pct": 10.28,
+          "rate_pct_from_counts": 10.279635779
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 4,
+        "literate": 1
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Upper Kohistan"
+    },
+    {
+      "id": "2023|Sindh|Badin",
+      "area": "Badin",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 1,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1319868,
+          "literate": 483693,
+          "rate_pct": 36.65,
+          "published_rate_pct": 36.65,
+          "rate_pct_from_counts": 36.647073798
+        },
+        "male": {
+          "population": 686776,
+          "literate": 319073,
+          "rate_pct": 46.46,
+          "published_rate_pct": 46.46,
+          "rate_pct_from_counts": 46.459544306
+        },
+        "female": {
+          "population": 633018,
+          "literate": 164601,
+          "rate_pct": 26.0,
+          "published_rate_pct": 26.0,
+          "rate_pct_from_counts": 26.002578126
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 74,
+        "literate": 19
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Badin"
+    },
+    {
+      "id": "2023|Sindh|Dadu",
+      "area": "Dadu",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 2,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1199047,
+          "literate": 565078,
+          "rate_pct": 47.13,
+          "published_rate_pct": 47.13,
+          "rate_pct_from_counts": 47.127260233
+        },
+        "male": {
+          "population": 610243,
+          "literate": 337219,
+          "rate_pct": 55.26,
+          "published_rate_pct": 55.26,
+          "rate_pct_from_counts": 55.259789953
+        },
+        "female": {
+          "population": 588718,
+          "literate": 227827,
+          "rate_pct": 38.7,
+          "published_rate_pct": 38.7,
+          "rate_pct_from_counts": 38.698833737
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 86,
+        "literate": 32
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Dadu"
+    },
+    {
+      "id": "2023|Sindh|Ghotki",
+      "area": "Ghotki",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 4,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1196515,
+          "literate": 495061,
+          "rate_pct": 41.38,
+          "published_rate_pct": 41.38,
+          "rate_pct_from_counts": 41.375243938
+        },
+        "male": {
+          "population": 622175,
+          "literate": 344176,
+          "rate_pct": 55.32,
+          "published_rate_pct": 55.32,
+          "rate_pct_from_counts": 55.318198256
+        },
+        "female": {
+          "population": 574293,
+          "literate": 150871,
+          "rate_pct": 26.27,
+          "published_rate_pct": 26.27,
+          "rate_pct_from_counts": 26.270736366
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 47,
+        "literate": 14
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Ghotki"
+    },
+    {
+      "id": "2023|Sindh|Hyderabad",
+      "area": "Hyderabad",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 5,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1773727,
+          "literate": 1192087,
+          "rate_pct": 67.21,
+          "published_rate_pct": 67.21,
+          "rate_pct_from_counts": 67.20803145
+        },
+        "male": {
+          "population": 942439,
+          "literate": 667776,
+          "rate_pct": 70.86,
+          "published_rate_pct": 70.86,
+          "rate_pct_from_counts": 70.856150902
+        },
+        "female": {
+          "population": 831117,
+          "literate": 524246,
+          "rate_pct": 63.08,
+          "published_rate_pct": 63.08,
+          "rate_pct_from_counts": 63.077280335
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 171,
+        "literate": 65
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Hyderabad"
+    },
+    {
+      "id": "2023|Sindh|Jacobabad",
+      "area": "Jacobabad",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 7,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 727254,
+          "literate": 307946,
+          "rate_pct": 42.34,
+          "published_rate_pct": 42.34,
+          "rate_pct_from_counts": 42.343665349
+        },
+        "male": {
+          "population": 368814,
+          "literate": 190922,
+          "rate_pct": 51.77,
+          "published_rate_pct": 51.77,
+          "rate_pct_from_counts": 51.766473073
+        },
+        "female": {
+          "population": 358331,
+          "literate": 116984,
+          "rate_pct": 32.65,
+          "published_rate_pct": 32.65,
+          "rate_pct_from_counts": 32.646910259
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 109,
+        "literate": 40
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Jacobabad"
+    },
+    {
+      "id": "2023|Sindh|Jamshoro",
+      "area": "Jamshoro",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 8,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 785657,
+          "literate": 389886,
+          "rate_pct": 49.63,
+          "published_rate_pct": 49.63,
+          "rate_pct_from_counts": 49.625472694
+        },
+        "male": {
+          "population": 408666,
+          "literate": 232968,
+          "rate_pct": 57.01,
+          "published_rate_pct": 57.01,
+          "rate_pct_from_counts": 57.006944546
+        },
+        "female": {
+          "population": 376924,
+          "literate": 156895,
+          "rate_pct": 41.63,
+          "published_rate_pct": 41.63,
+          "rate_pct_from_counts": 41.625102143
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 67,
+        "literate": 23
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Jamshoro"
+    },
+    {
+      "id": "2023|Sindh|Kambar Shahdad Kot",
+      "area": "Kambar Shahdad Kot",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 9,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 987214,
+          "literate": 395091,
+          "rate_pct": 40.02,
+          "published_rate_pct": 40.02,
+          "rate_pct_from_counts": 40.020806026
+        },
+        "male": {
+          "population": 513589,
+          "literate": 251351,
+          "rate_pct": 48.94,
+          "published_rate_pct": 48.94,
+          "rate_pct_from_counts": 48.940105804
+        },
+        "female": {
+          "population": 473582,
+          "literate": 143727,
+          "rate_pct": 30.35,
+          "published_rate_pct": 30.35,
+          "rate_pct_from_counts": 30.348915288
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 43,
+        "literate": 13
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kambar Shahdad Kot"
+    },
+    {
+      "id": "2023|Sindh|Karachi Central",
+      "area": "Karachi Central",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 12,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2922005,
+          "literate": 2441433,
+          "rate_pct": 83.55,
+          "published_rate_pct": 83.55,
+          "rate_pct_from_counts": 83.553347787
+        },
+        "male": {
+          "population": 1548209,
+          "literate": 1297711,
+          "rate_pct": 83.82,
+          "published_rate_pct": 83.82,
+          "rate_pct_from_counts": 83.820143146
+        },
+        "female": {
+          "population": 1373233,
+          "literate": 1143494,
+          "rate_pct": 83.27,
+          "published_rate_pct": 83.27,
+          "rate_pct_from_counts": 83.27020979
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 563,
+        "literate": 228
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Karachi Central"
+    },
+    {
+      "id": "2023|Sindh|Karachi East",
+      "area": "Karachi East",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 13,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2980142,
+          "literate": 2386145,
+          "rate_pct": 80.07,
+          "published_rate_pct": 80.07,
+          "rate_pct_from_counts": 80.068164537
+        },
+        "male": {
+          "population": 1590691,
+          "literate": 1293452,
+          "rate_pct": 81.31,
+          "published_rate_pct": 81.31,
+          "rate_pct_from_counts": 81.313844109
+        },
+        "female": {
+          "population": 1389025,
+          "literate": 1092466,
+          "rate_pct": 78.65,
+          "published_rate_pct": 78.65,
+          "rate_pct_from_counts": 78.649844315
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 426,
+        "literate": 227
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Karachi East"
+    },
+    {
+      "id": "2023|Sindh|Karachi South",
+      "area": "Karachi South",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 15,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1842717,
+          "literate": 1447743,
+          "rate_pct": 78.57,
+          "published_rate_pct": 78.57,
+          "rate_pct_from_counts": 78.56567232
+        },
+        "male": {
+          "population": 987696,
+          "literate": 797663,
+          "rate_pct": 80.76,
+          "published_rate_pct": 80.76,
+          "rate_pct_from_counts": 80.759970679
+        },
+        "female": {
+          "population": 854637,
+          "literate": 649923,
+          "rate_pct": 76.05,
+          "published_rate_pct": 76.05,
+          "rate_pct_from_counts": 76.046672447
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 384,
+        "literate": 157
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Karachi South"
+    },
+    {
+      "id": "2023|Sindh|Karachi West",
+      "area": "Karachi West",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 16,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2005821,
+          "literate": 1352477,
+          "rate_pct": 67.43,
+          "published_rate_pct": 67.43,
+          "rate_pct_from_counts": 67.427601964
+        },
+        "male": {
+          "population": 1066611,
+          "literate": 743994,
+          "rate_pct": 69.75,
+          "published_rate_pct": 69.75,
+          "rate_pct_from_counts": 69.753077739
+        },
+        "female": {
+          "population": 939013,
+          "literate": 608389,
+          "rate_pct": 64.79,
+          "published_rate_pct": 64.79,
+          "rate_pct_from_counts": 64.79026382
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 197,
+        "literate": 94
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Karachi West"
+    },
+    {
+      "id": "2023|Sindh|Kashmore",
+      "area": "Kashmore",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 18,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 748032,
+          "literate": 266194,
+          "rate_pct": 35.59,
+          "published_rate_pct": 35.59,
+          "rate_pct_from_counts": 35.585910763
+        },
+        "male": {
+          "population": 381356,
+          "literate": 171906,
+          "rate_pct": 45.08,
+          "published_rate_pct": 45.08,
+          "rate_pct_from_counts": 45.07756532
+        },
+        "female": {
+          "population": 366630,
+          "literate": 94281,
+          "rate_pct": 25.72,
+          "published_rate_pct": 25.72,
+          "rate_pct_from_counts": 25.715571557
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 46,
+        "literate": 7
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Kashmore"
+    },
+    {
+      "id": "2023|Sindh|Keamari",
+      "area": "Keamari",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 19,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1521192,
+          "literate": 944213,
+          "rate_pct": 62.07,
+          "published_rate_pct": 62.07,
+          "rate_pct_from_counts": 62.070599898
+        },
+        "male": {
+          "population": 817419,
+          "literate": 546545,
+          "rate_pct": 66.86,
+          "published_rate_pct": 66.86,
+          "rate_pct_from_counts": 66.862282379
+        },
+        "female": {
+          "population": 703561,
+          "literate": 397607,
+          "rate_pct": 56.51,
+          "published_rate_pct": 56.51,
+          "rate_pct_from_counts": 56.513507713
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 212,
+        "literate": 61
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Keamari"
+    },
+    {
+      "id": "2023|Sindh|Khairpur",
+      "area": "Khairpur",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 20,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1706188,
+          "literate": 855550,
+          "rate_pct": 50.14,
+          "published_rate_pct": 50.14,
+          "rate_pct_from_counts": 50.143946623
+        },
+        "male": {
+          "population": 865626,
+          "literate": 535309,
+          "rate_pct": 61.84,
+          "published_rate_pct": 61.84,
+          "rate_pct_from_counts": 61.840679462
+        },
+        "female": {
+          "population": 840424,
+          "literate": 320202,
+          "rate_pct": 38.1,
+          "published_rate_pct": 38.1,
+          "rate_pct_from_counts": 38.100054258
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 138,
+        "literate": 39
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Khairpur"
+    },
+    {
+      "id": "2023|Sindh|Korangi",
+      "area": "Korangi",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 23,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 2312200,
+          "literate": 1846470,
+          "rate_pct": 79.86,
+          "published_rate_pct": 79.86,
+          "rate_pct_from_counts": 79.857711271
+        },
+        "male": {
+          "population": 1228444,
+          "literate": 998315,
+          "rate_pct": 81.27,
+          "published_rate_pct": 81.27,
+          "rate_pct_from_counts": 81.266626725
+        },
+        "female": {
+          "population": 1083090,
+          "literate": 847916,
+          "rate_pct": 78.29,
+          "published_rate_pct": 78.29,
+          "rate_pct_from_counts": 78.28675364
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 666,
+        "literate": 239
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Korangi"
+    },
+    {
+      "id": "2023|Sindh|Larkana",
+      "area": "Larkana",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 24,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1215006,
+          "literate": 675353,
+          "rate_pct": 55.58,
+          "published_rate_pct": 55.58,
+          "rate_pct_from_counts": 55.584334563
+        },
+        "male": {
+          "population": 633489,
+          "literate": 413918,
+          "rate_pct": 65.34,
+          "published_rate_pct": 65.34,
+          "rate_pct_from_counts": 65.339413944
+        },
+        "female": {
+          "population": 581400,
+          "literate": 261401,
+          "rate_pct": 44.96,
+          "published_rate_pct": 44.96,
+          "rate_pct_from_counts": 44.960612315
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 117,
+        "literate": 34
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Larkana"
+    },
+    {
+      "id": "2023|Sindh|Malir",
+      "area": "Malir",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 26,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1795564,
+          "literate": 1133717,
+          "rate_pct": 63.14,
+          "published_rate_pct": 63.14,
+          "rate_pct_from_counts": 63.13988251
+        },
+        "male": {
+          "population": 961923,
+          "literate": 651570,
+          "rate_pct": 67.74,
+          "published_rate_pct": 67.74,
+          "rate_pct_from_counts": 67.736190943
+        },
+        "female": {
+          "population": 833416,
+          "literate": 482065,
+          "rate_pct": 57.84,
+          "published_rate_pct": 57.84,
+          "rate_pct_from_counts": 57.842062067
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 225,
+        "literate": 82
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Malir"
+    },
+    {
+      "id": "2023|Sindh|Matiari",
+      "area": "Matiari",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 28,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 582611,
+          "literate": 267295,
+          "rate_pct": 45.88,
+          "published_rate_pct": 45.88,
+          "rate_pct_from_counts": 45.878811076
+        },
+        "male": {
+          "population": 295460,
+          "literate": 166462,
+          "rate_pct": 56.34,
+          "published_rate_pct": 56.34,
+          "rate_pct_from_counts": 56.339944493
+        },
+        "female": {
+          "population": 287126,
+          "literate": 100825,
+          "rate_pct": 35.12,
+          "published_rate_pct": 35.12,
+          "rate_pct_from_counts": 35.115245572
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 25,
+        "literate": 8
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Matiari"
+    },
+    {
+      "id": "2023|Sindh|Mirpur Khas",
+      "area": "Mirpur Khas",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 29,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1143427,
+          "literate": 518786,
+          "rate_pct": 45.37,
+          "published_rate_pct": 45.37,
+          "rate_pct_from_counts": 45.371151809
+        },
+        "male": {
+          "population": 598439,
+          "literate": 329388,
+          "rate_pct": 55.04,
+          "published_rate_pct": 55.04,
+          "rate_pct_from_counts": 55.041198852
+        },
+        "female": {
+          "population": 544909,
+          "literate": 189380,
+          "rate_pct": 34.75,
+          "published_rate_pct": 34.75,
+          "rate_pct_from_counts": 34.754426886
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 79,
+        "literate": 18
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Mirpur Khas"
+    },
+    {
+      "id": "2023|Sindh|Naushahro Feroze",
+      "area": "Naushahro Feroze",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 31,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1196467,
+          "literate": 683795,
+          "rate_pct": 57.15,
+          "published_rate_pct": 57.15,
+          "rate_pct_from_counts": 57.151179264
+        },
+        "male": {
+          "population": 608482,
+          "literate": 411198,
+          "rate_pct": 67.58,
+          "published_rate_pct": 67.58,
+          "rate_pct_from_counts": 67.577676907
+        },
+        "female": {
+          "population": 587910,
+          "literate": 272568,
+          "rate_pct": 46.36,
+          "published_rate_pct": 46.36,
+          "rate_pct_from_counts": 46.362198296
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 75,
+        "literate": 29
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Naushahro Feroze"
+    },
+    {
+      "id": "2023|Sindh|Sanghar",
+      "area": "Sanghar",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 33,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1573709,
+          "literate": 687063,
+          "rate_pct": 43.66,
+          "published_rate_pct": 43.66,
+          "rate_pct_from_counts": 43.658834003
+        },
+        "male": {
+          "population": 801532,
+          "literate": 425659,
+          "rate_pct": 53.11,
+          "published_rate_pct": 53.11,
+          "rate_pct_from_counts": 53.105677627
+        },
+        "female": {
+          "population": 772067,
+          "literate": 261372,
+          "rate_pct": 33.85,
+          "published_rate_pct": 33.85,
+          "rate_pct_from_counts": 33.853538618
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 110,
+        "literate": 32
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Sanghar"
+    },
+    {
+      "id": "2023|Sindh|Shaheed Benazirabad",
+      "area": "Shaheed Benazirabad",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 35,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1238322,
+          "literate": 629794,
+          "rate_pct": 50.86,
+          "published_rate_pct": 50.86,
+          "rate_pct_from_counts": 50.858661964
+        },
+        "male": {
+          "population": 630036,
+          "literate": 384736,
+          "rate_pct": 61.07,
+          "published_rate_pct": 61.07,
+          "rate_pct_from_counts": 61.06571688
+        },
+        "female": {
+          "population": 608219,
+          "literate": 245031,
+          "rate_pct": 40.29,
+          "published_rate_pct": 40.29,
+          "rate_pct_from_counts": 40.286640174
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 67,
+        "literate": 27
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Shaheed Benazirabad"
+    },
+    {
+      "id": "2023|Sindh|Shikarpur",
+      "area": "Shikarpur",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 36,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 872141,
+          "literate": 381153,
+          "rate_pct": 43.7,
+          "published_rate_pct": 43.7,
+          "rate_pct_from_counts": 43.703139745
+        },
+        "male": {
+          "population": 440178,
+          "literate": 231483,
+          "rate_pct": 52.59,
+          "published_rate_pct": 52.59,
+          "rate_pct_from_counts": 52.588498289
+        },
+        "female": {
+          "population": 431918,
+          "literate": 149648,
+          "rate_pct": 34.65,
+          "published_rate_pct": 34.65,
+          "rate_pct_from_counts": 34.647317315
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 45,
+        "literate": 22
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Shikarpur"
+    },
+    {
+      "id": "2023|Sindh|Sujawal",
+      "area": "Sujawal",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 37,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 551765,
+          "literate": 149071,
+          "rate_pct": 27.02,
+          "published_rate_pct": 27.02,
+          "rate_pct_from_counts": 27.017117795
+        },
+        "male": {
+          "population": 289150,
+          "literate": 97430,
+          "rate_pct": 33.7,
+          "published_rate_pct": 33.7,
+          "rate_pct_from_counts": 33.695313851
+        },
+        "female": {
+          "population": 262583,
+          "literate": 51633,
+          "rate_pct": 19.66,
+          "published_rate_pct": 19.66,
+          "rate_pct_from_counts": 19.663496875
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 32,
+        "literate": 8
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Sujawal"
+    },
+    {
+      "id": "2023|Sindh|Sukkur",
+      "area": "Sukkur",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 39,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1086116,
+          "literate": 632719,
+          "rate_pct": 58.26,
+          "published_rate_pct": 58.26,
+          "rate_pct_from_counts": 58.255195578
+        },
+        "male": {
+          "population": 574494,
+          "literate": 391238,
+          "rate_pct": 68.1,
+          "published_rate_pct": 68.1,
+          "rate_pct_from_counts": 68.101320466
+        },
+        "female": {
+          "population": 511548,
+          "literate": 241447,
+          "rate_pct": 47.2,
+          "published_rate_pct": 47.2,
+          "rate_pct_from_counts": 47.199285307
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 74,
+        "literate": 34
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Sukkur"
+    },
+    {
+      "id": "2023|Sindh|Tando Allahyar",
+      "area": "Tando Allahyar",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 41,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 621796,
+          "literate": 247486,
+          "rate_pct": 39.8,
+          "published_rate_pct": 39.8,
+          "rate_pct_from_counts": 39.801799947
+        },
+        "male": {
+          "population": 316628,
+          "literate": 151412,
+          "rate_pct": 47.82,
+          "published_rate_pct": 47.82,
+          "rate_pct_from_counts": 47.820154882
+        },
+        "female": {
+          "population": 305147,
+          "literate": 96064,
+          "rate_pct": 31.48,
+          "published_rate_pct": 31.48,
+          "rate_pct_from_counts": 31.481220527
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 21,
+        "literate": 10
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Tando Allahyar"
+    },
+    {
+      "id": "2023|Sindh|Tando Muhammad Khan",
+      "area": "Tando Muhammad Khan",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 42,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 502611,
+          "literate": 171013,
+          "rate_pct": 34.02,
+          "published_rate_pct": 34.02,
+          "rate_pct_from_counts": 34.024921858
+        },
+        "male": {
+          "population": 261263,
+          "literate": 110621,
+          "rate_pct": 42.34,
+          "published_rate_pct": 42.34,
+          "rate_pct_from_counts": 42.340859594
+        },
+        "female": {
+          "population": 241327,
+          "literate": 60386,
+          "rate_pct": 25.02,
+          "published_rate_pct": 25.02,
+          "rate_pct_from_counts": 25.022479872
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 21,
+        "literate": 6
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Tando Muhammad Khan"
+    },
+    {
+      "id": "2023|Sindh|Tharparkar",
+      "area": "Tharparkar",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 43,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1088975,
+          "literate": 396323,
+          "rate_pct": 36.39,
+          "published_rate_pct": 36.39,
+          "rate_pct_from_counts": 36.394132097
+        },
+        "male": {
+          "population": 561892,
+          "literate": 272515,
+          "rate_pct": 48.5,
+          "published_rate_pct": 48.5,
+          "rate_pct_from_counts": 48.499533718
+        },
+        "female": {
+          "population": 527050,
+          "literate": 123804,
+          "rate_pct": 23.49,
+          "published_rate_pct": 23.49,
+          "rate_pct_from_counts": 23.489991462
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 33,
+        "literate": 4
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Tharparkar"
+    },
+    {
+      "id": "2023|Sindh|Thatta",
+      "area": "Thatta",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 45,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 736470,
+          "literate": 197949,
+          "rate_pct": 26.88,
+          "published_rate_pct": 26.88,
+          "rate_pct_from_counts": 26.878080574
+        },
+        "male": {
+          "population": 379662,
+          "literate": 126151,
+          "rate_pct": 33.23,
+          "published_rate_pct": 33.23,
+          "rate_pct_from_counts": 33.227186287
+        },
+        "female": {
+          "population": 356764,
+          "literate": 71795,
+          "rate_pct": 20.12,
+          "published_rate_pct": 20.12,
+          "rate_pct_from_counts": 20.123947483
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 44,
+        "literate": 3
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Thatta"
+    },
+    {
+      "id": "2023|Sindh|Umer Kot",
+      "area": "Umer Kot",
+      "province": "Sindh",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "sindh_2023",
+      "source_pdf_page_1based": 47,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 751699,
+          "literate": 290808,
+          "rate_pct": 38.69,
+          "published_rate_pct": 38.69,
+          "rate_pct_from_counts": 38.686761589
+        },
+        "male": {
+          "population": 391625,
+          "literate": 200403,
+          "rate_pct": 51.17,
+          "published_rate_pct": 51.17,
+          "rate_pct_from_counts": 51.172167252
+        },
+        "female": {
+          "population": 360049,
+          "literate": 90399,
+          "rate_pct": 25.11,
+          "published_rate_pct": 25.11,
+          "rate_pct_from_counts": 25.107415935
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 25,
+        "literate": 6
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Umer Kot"
+    },
+    {
+      "id": "2023|Islamabad Capital Territory|Islamabad",
+      "area": "Islamabad",
+      "province": "Islamabad Capital Territory",
+      "census_year": 2023,
+      "age_basis": "10+",
+      "source_id": "islamabad_2023",
+      "source_pdf_page_1based": 1,
+      "source_printed_page": null,
+      "verification": "Official PDF extraction; reported percentages and sex totals reconciled to counts.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1797000,
+          "literate": 1508916,
+          "rate_pct": 83.97,
+          "published_rate_pct": 83.97,
+          "rate_pct_from_counts": 83.968614357
+        },
+        "male": {
+          "population": 957253,
+          "literate": 844545,
+          "rate_pct": 88.23,
+          "published_rate_pct": 88.23,
+          "rate_pct_from_counts": 88.225892214
+        },
+        "female": {
+          "population": 839477,
+          "literate": 664244,
+          "rate_pct": 79.13,
+          "published_rate_pct": 79.13,
+          "rate_pct_from_counts": 79.125931979
+        }
+      },
+      "other_sex_counts": {
+        "category": "Transgender",
+        "population": 270,
+        "literate": 127
+      },
+      "record_kind": "published_district",
+      "source_unit_type": "DISTRICT",
+      "parent_census_district": "Islamabad"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "punjab_1931": {
+      "title": "Census of India 1931, Punjab, Part II, Table XIII",
+      "printed_page": 244,
+      "pdf_page_1based": 238,
+      "pdf_path": "../../Punjab.pdf",
+      "evidence_image": "sources/Punjab_1931_Table_XIII_p244.png",
+      "url": "https://raw.githubusercontent.com/javaid-codes/saaradata/118a0fbcf248dfe118d686d22b46e238a84a9c30/Census%20931/Punjab.pdf",
+      "verification": "All-religions Mianwali age rows checked against the original page image."
+    },
+    "baluchistan_1931": {
+      "title": "Census of India 1931, Volume IV, Baluchistan, Part II, Table XIII",
+      "printed_page": 76,
+      "archive_leaf_0based": 373,
+      "pdf_path": "sources/Baluchistan_1931.pdf",
+      "evidence_image": "sources/Baluchistan_1931_Table_XIII_p76.jpg",
+      "url": "https://raw.githubusercontent.com/javaid-codes/saaradata/118a0fbcf248dfe118d686d22b46e238a84a9c30/Census%20931/outputs/literacy_1931_2023/sources/Baluchistan_1931.pdf",
+      "download_url": "https://archive.org/download/in.gov.ignca.31103/31103.pdf",
+      "verification": "Kalat all-religions total and unspecified-age rows read visually from the original scan."
+    },
+    "punjab_2023": {
+      "title": "Pakistan Census 2023, Punjab, Table 12: Literacy rate and out of school population",
+      "pdf_path": "sources/Punjab_2023_Table_12.pdf",
+      "text_path": "sources/Punjab_2023_Table_12.txt",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_12_punjab_districts.pdf",
+      "verification": "District-level total-localities row extracted from the official PDF; reported percentages checked against counts."
+    },
+    "balochistan_2023": {
+      "title": "Pakistan Census 2023, Balochistan, Table 12: Literacy rate and out of school population",
+      "pdf_path": "sources/Balochistan_2023_Table_12.pdf",
+      "text_path": "sources/Balochistan_2023_Table_12.txt",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_12_balochistan_districts.pdf",
+      "verification": "District-level total-localities row extracted from the official PDF; reported percentages checked against counts."
+    }
+  }
+}

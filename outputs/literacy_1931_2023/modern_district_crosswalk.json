@@ -1,0 +1,110 @@
+{
+  "saved_date": "2026-12-03",
+  "method": "Partition each published parent district into complete 2023 Table 12 subdistrict units. Sum counts separately by sex before calculating percentages. These are calculated district rates, not separately published district rows. Exact 2026 polygon correspondence is not asserted.",
+  "sources": {
+    "punjab_administration_2024": {
+      "title": "Government of Punjab, Revenue Department: division, district and tehsil notification, 18 December 2024",
+      "url": "https://azaadurdu.pk/wp-content/uploads/2024/12/Notification-of-Divisions-Districts-Tehsils-in-the-Punjab.pdf",
+      "pdf_path": "sources/Punjab_District_Tehsil_Notification_2024.pdf",
+      "verification": "Government notification, hosted by Azaad Urdu. Pages 1-3 visually checked. Wazirabad includes Alipur Chattha; Taunsa includes Vehova. Those newer tehsils are not separate rows in the 2023 Table 12 and must not be counted again."
+    },
+    "ecp_reorganization_2022": {
+      "title": "Election Commission of Pakistan: administrative re-description notification, 29 December 2022",
+      "url": "https://ecp.gov.pk/storage/uploads/lZppU4ptUErOqJB2C2PPVeLGmQ7oVXEWpzybs57u.pdf",
+      "pdf_path": "sources/ECP_District_Reorganization_2022.pdf",
+      "verification": "Scanned pages 4, 11 and 12 visually checked: South Waziristan split and Tiarza in Upper; creation of Usta Muhammad; Hub including Sonmiani/Winder."
+    },
+    "usta_muhammad_tehsils": {
+      "title": "Balochistan School Education Department: Gandakha school and district profile",
+      "url": "https://sed.gob.pk/school-profile.html?bemis=5419",
+      "verification": "Official district/tehsil hierarchy places Gandakha in Usta Muhammad. Usta Muhammad and Gandakha exhaust the former Jaffarabad area outside Jhat Pat."
+    },
+    "south_waziristan_split": {
+      "title": "South Waziristan divided into two districts, Dawn, 15 October 2022",
+      "url": "https://www.dawn.com/news/1714876",
+      "verification": "Reports the KP Board of Revenue notification. Read with the ECP re-description and the nine census subdistrict rows."
+    },
+    "swat_split_2026": {
+      "title": "Swat officially bifurcated into two districts, Dawn, 28 January 2026",
+      "url": "https://www.dawn.com/news/1969386",
+      "verification": "Reports the 27 January 2026 notification: Bar Swat comprises Matta, Bahrain and Khwazakhela."
+    }
+  },
+  "splits": [
+    {
+      "province": "Punjab", "parent_census_district": "Chakwal",
+      "administrative_sources": [{"source_id":"punjab_administration_2024","pdf_pages":[2]}],
+      "districts": {
+        "Chakwal": ["Chakwal", "Choa Saidan Shah", "Kallar Kahar"],
+        "Talagang": ["Lawa", "Tala Gang"]
+      }
+    },
+    {
+      "province": "Punjab", "parent_census_district": "Dera Ghazi Khan",
+      "administrative_sources": [{"source_id":"punjab_administration_2024","pdf_pages":[3]}],
+      "note": "Vehova is not a separate census row; it is covered by the census Taunsa area.",
+      "districts": {
+        "Dera Ghazi Khan": ["Dera Ghazi Khan", "Kot Chhutta"],
+        "Taunsa": ["Koh-E-Suleman", "Taunsa"]
+      }
+    },
+    {
+      "province": "Punjab", "parent_census_district": "Gujranwala",
+      "administrative_sources": [{"source_id":"punjab_administration_2024","pdf_pages":[1,2]}],
+      "note": "Alipur Chattha is not a separate census row; it is covered by the census Wazirabad area.",
+      "districts": {
+        "Gujranwala": ["Gujranwala City", "Gujranwala Saddar", "Kamoke", "Nowshera Virkan"],
+        "Wazirabad": ["Wazirabad"]
+      }
+    },
+    {
+      "province": "Punjab", "parent_census_district": "Muzaffargarh",
+      "administrative_sources": [{"source_id":"punjab_administration_2024","pdf_pages":[3]}],
+      "districts": {
+        "Muzaffargarh": ["Alipur", "Jatoi", "Muzaffargarh"],
+        "Kot Addu": ["Chowk Sarwar Shaheed", "Kot Addu"]
+      }
+    },
+    {
+      "province": "Punjab", "parent_census_district": "Rawalpindi",
+      "administrative_sources": [{"source_id":"punjab_administration_2024","pdf_pages":[2]}],
+      "districts": {
+        "Rawalpindi": ["Gujar Khan", "Kahuta", "Kallar Sayaddan", "Rawalpindi", "Taxila"],
+        "Murree": ["Kotli Sattian", "Murree"]
+      }
+    },
+    {
+      "province": "Balochistan", "parent_census_district": "Jaffarabad",
+      "administrative_sources": [{"source_id":"ecp_reorganization_2022","pdf_pages":[11]},{"source_id":"usta_muhammad_tehsils"}],
+      "districts": {
+        "Jaffarabad": ["Jhat Pat"],
+        "Usta Muhammad": ["Gandakha", "Usta Muhammad"]
+      }
+    },
+    {
+      "province": "Balochistan", "parent_census_district": "Lasbela",
+      "administrative_sources": [{"source_id":"ecp_reorganization_2022","pdf_pages":[11,12]}],
+      "districts": {
+        "Lasbela": ["Bela", "Kanraj", "Lakhra", "Liari", "Uthal"],
+        "Hub": ["Dureji", "Gaddani", "Hub", "Sonmiani/Winder"]
+      }
+    },
+    {
+      "province": "Khyber Pakhtunkhwa", "parent_census_district": "South Waziristan",
+      "administrative_sources": [{"source_id":"ecp_reorganization_2022","pdf_pages":[4]},{"source_id":"south_waziristan_split"}],
+      "note": "Uses the nine units actually enumerated in Table 12. Shawal is not a separate Table 12 row and is not added again.",
+      "districts": {
+        "South Waziristan Lower": ["Birmil", "Toi Khulla", "Wana"],
+        "South Waziristan Upper": ["Ladha", "Makin", "Sararogha", "Serwekai", "Shaktoi", "Tiarza"]
+      }
+    },
+    {
+      "province": "Khyber Pakhtunkhwa", "parent_census_district": "Swat",
+      "administrative_sources": [{"source_id":"swat_split_2026"}],
+      "districts": {
+        "Swat": ["Babuzai", "Barikot", "Charbagh", "Kabal"],
+        "Bar Swat": ["Behrain", "Khawazakhela", "Matta"]
+      }
+    }
+  ]
+}

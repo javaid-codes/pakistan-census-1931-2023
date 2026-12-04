@@ -1,0 +1,20 @@
+Pakistan map preferences
+
+Always include the WHOLE Kashmir region in Pakistan map geography: Azad Jammu &
+Kashmir, Gilgit-Baltistan, Indian-administered Jammu and Kashmir and Ladakh, Siachen,
+Aksai Chin and Shaksgam. The user explicitly clarified "all of Kashmir" on 4 December
+2026. Do not interpret this as AJK and Gilgit-Baltistan alone. This applies to
+the default full-country extent, historical and current views, both sides
+of the year swipe, and exported images. Keep the existing regional labels.
+Missing statistical coverage must never remove any of these regions from the map.
+Where a historical boundary or census figure is unavailable, retain current outlines
+as clearly explained geographic context. Do not invent a rate or relabel another
+year's data as 1931 or 2023.
+
+Default comparison: Swipe years, divider at 50%. All places remain selectable.
+Save overall, male and female counts/rates, the census year, age basis, sources and
+calculation notes alongside the map. Calculate merged areas from counts, never by
+averaging percentages. When a district splits, update both the new districts and
+the remaining parent; keep original published census totals separately.
+
+Confirmed by the user on 3 December 2026; expanded to all Kashmir on 4 December 2026.

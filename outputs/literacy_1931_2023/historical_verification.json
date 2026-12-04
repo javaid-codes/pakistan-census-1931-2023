@@ -1,0 +1,475 @@
+{
+  "mapped_historical_areas": 75,
+  "available": 68,
+  "previously_included": 30,
+  "added": 38,
+  "remaining": 7,
+  "source_count_rows": 442,
+  "checks": [
+    {
+      "source_unit": "Bannu",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Dera Ismail Khan",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Hazara",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Kohat",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Peshawar district",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Ambala",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Amritsar",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Attock",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Dera Ghazi Khan",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Ferozepore",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Gujranwala",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Gujrat",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Gurdaspur",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Gurgaon",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Hissar",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Hoshiarpur",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Jhang",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Jhelum",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Jullundur",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Kangra",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Karnal",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Lahore",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Ludhiana",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Lyallpur",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Mianwali",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Montgomery",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Multan",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Muzaffargarh",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Rawalpindi",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Rohtak",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Shahpur",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Sheikhupura",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Sialkot",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Simla",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Bahawalpur",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Bilaspur",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Chamba",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Dujana",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Faridkot",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Jind",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Kalsia",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Kapurthala",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Loharu",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Malerkotla",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Mandi",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Nabha",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Pataudi",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Patiala",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Bashahr",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Nalagarh",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Keonthal",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Baghal",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Jubbal",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Other Simla Hill States",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Sirmoor",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Suket",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Hyderabad",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Karachi",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Larkana",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Nawabshah",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Sukkur",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Thar and Parkar",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Upper Sind Frontier",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Khairpur",
+      "rows": 6,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Quetta-Pishin",
+      "rows": 7,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Loralai",
+      "rows": 7,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Zhob",
+      "rows": 7,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Bolan",
+      "rows": 7,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Chagai",
+      "rows": 7,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Sibi",
+      "rows": 7,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Kalat",
+      "rows": 7,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Las Bela",
+      "rows": 7,
+      "row_identities": "passed",
+      "age_sums": "passed"
+    },
+    {
+      "source_unit": "Baluchistan province",
+      "cross_level_totals": "All 12 columns equal printed p.72"
+    },
+    {
+      "source_unit": "Amb",
+      "rows": 1,
+      "row_identities": "passed",
+      "age_sums": "Not applicable: only all-age totals used"
+    },
+    {
+      "source_unit": "Phulra",
+      "rows": 1,
+      "row_identities": "passed",
+      "age_sums": "Not applicable: only all-age totals used"
+    },
+    {
+      "source_unit": "Punjab States",
+      "cross_level_totals": "All 12 columns equal printed p.231"
+    }
+  ],
+  "source_workbook_sha256": {
+    "Census_1931_Punjab_Part_II.xlsx": "2ca8e76809d96a414382475a22efef009c1e5766d2e9ecd2c82f019c6aa0228a",
+    "Census_1931_NWFP_Part_II.xlsx": "411b2efa4f7e70d2ce0e79f94efcb446622edaf4c16ea56ccc9bbffa4428fbad",
+    "Census_1931_Bombay_Sindh_Part_II.xlsx": "400c02ca797248ebaca6cfbd27a3e38aca64885cb5d52252ccd7684ce5a0ddca"
+  },
+  "existing_1931_values_unchanged": true,
+  "notes": [
+    "Previously verified workbook transcriptions were reused, with row and age checks rerun.",
+    "Baluchistan all-religions age rows were read visually for this audit and reconciled to the province.",
+    "Seven NWFP tribal polygons remain without a separate whole-area literacy rate.",
+    "All-age figures are explicitly labelled. Historical map geometries remain approximate.",
+    "Hazara includes Feudal Tanawal in the census. Do not sum overlapping map records."
+  ]
+}

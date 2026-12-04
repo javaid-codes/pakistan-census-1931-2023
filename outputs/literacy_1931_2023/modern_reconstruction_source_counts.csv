@@ -1,0 +1,217 @@
+﻿province,parent_census_district,map_district,census_unit,unit_type,sex,population,literate,rate_pct,published_rate_pct,rate_pct_from_counts,source_id,pdf_page
+Punjab,Chakwal,Chakwal,Chakwal,TEHSIL,overall,584433,465378,79.63,79.63,79.628973723,punjab_2023,7
+Punjab,Chakwal,Chakwal,Chakwal,TEHSIL,male,286749,246353,85.91,85.91,85.912418178,punjab_2023,7
+Punjab,Chakwal,Chakwal,Chakwal,TEHSIL,female,297624,218992,73.58,73.58,73.580087627,punjab_2023,7
+Punjab,Chakwal,Chakwal,Chakwal,TEHSIL,transgender,60,33,,,,punjab_2023,7
+Punjab,Chakwal,Chakwal,Choa Saidan Shah,TEHSIL,overall,124385,98613,79.28,79.28,79.280459863,punjab_2023,8
+Punjab,Chakwal,Chakwal,Choa Saidan Shah,TEHSIL,male,63364,54629,86.21,86.21,86.214569787,punjab_2023,8
+Punjab,Chakwal,Chakwal,Choa Saidan Shah,TEHSIL,female,61005,43973,72.08,72.08,72.080976969,punjab_2023,8
+Punjab,Chakwal,Chakwal,Choa Saidan Shah,TEHSIL,transgender,16,11,,,,punjab_2023,8
+Punjab,Chakwal,Chakwal,Kallar Kahar,TEHSIL,overall,153821,121869,79.23,79.23,79.227803746,punjab_2023,8
+Punjab,Chakwal,Chakwal,Kallar Kahar,TEHSIL,male,79427,68423,86.15,86.15,86.145769071,punjab_2023,8
+Punjab,Chakwal,Chakwal,Kallar Kahar,TEHSIL,female,74392,53444,71.84,71.84,71.841058178,punjab_2023,8
+Punjab,Chakwal,Chakwal,Kallar Kahar,TEHSIL,transgender,2,2,,,,punjab_2023,8
+Punjab,Chakwal,Talagang,Lawa,TEHSIL,overall,109628,78238,71.37,71.37,71.366804101,punjab_2023,8
+Punjab,Chakwal,Talagang,Lawa,TEHSIL,male,54975,47222,85.9,85.9,85.897226012,punjab_2023,8
+Punjab,Chakwal,Talagang,Lawa,TEHSIL,female,54653,31016,56.75,56.75,56.750773059,punjab_2023,8
+Punjab,Chakwal,Talagang,Lawa,TEHSIL,transgender,0,0,,,,punjab_2023,8
+Punjab,Chakwal,Talagang,Tala Gang,TEHSIL,overall,361021,273028,75.63,75.63,75.626625598,punjab_2023,9
+Punjab,Chakwal,Talagang,Tala Gang,TEHSIL,male,179463,155192,86.48,86.48,86.475763806,punjab_2023,9
+Punjab,Chakwal,Talagang,Tala Gang,TEHSIL,female,181547,117835,64.91,64.91,64.906057385,punjab_2023,9
+Punjab,Chakwal,Talagang,Tala Gang,TEHSIL,transgender,11,1,,,,punjab_2023,9
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Dera Ghazi Khan,TEHSIL,overall,959325,453240,47.25,47.25,47.245719647,punjab_2023,10
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Dera Ghazi Khan,TEHSIL,male,482049,263434,54.65,54.65,54.648801263,punjab_2023,10
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Dera Ghazi Khan,TEHSIL,female,477222,189785,39.77,39.77,39.768703035,punjab_2023,10
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Dera Ghazi Khan,TEHSIL,transgender,54,21,,,,punjab_2023,10
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Kot Chhutta,TEHSIL,overall,584679,225753,38.61,38.61,38.611443202,punjab_2023,11
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Kot Chhutta,TEHSIL,male,290927,140783,48.39,48.39,48.391177168,punjab_2023,11
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Kot Chhutta,TEHSIL,female,293711,84944,28.92,28.92,28.9209461,punjab_2023,11
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Kot Chhutta,TEHSIL,transgender,41,26,,,,punjab_2023,11
+Punjab,Dera Ghazi Khan,Taunsa,Koh-E-Suleman,TEHSIL,overall,154940,55837,36.04,36.04,36.037821092,punjab_2023,10
+Punjab,Dera Ghazi Khan,Taunsa,Koh-E-Suleman,TEHSIL,male,80114,41280,51.53,51.53,51.526574631,punjab_2023,10
+Punjab,Dera Ghazi Khan,Taunsa,Koh-E-Suleman,TEHSIL,female,74819,14556,19.45,19.45,19.454951282,punjab_2023,10
+Punjab,Dera Ghazi Khan,Taunsa,Koh-E-Suleman,TEHSIL,transgender,7,1,,,,punjab_2023,10
+Punjab,Dera Ghazi Khan,Taunsa,Taunsa,TEHSIL,overall,536509,310984,57.96,57.96,57.964358473,punjab_2023,11
+Punjab,Dera Ghazi Khan,Taunsa,Taunsa,TEHSIL,male,275865,188643,68.38,68.38,68.382360937,punjab_2023,11
+Punjab,Dera Ghazi Khan,Taunsa,Taunsa,TEHSIL,female,260625,122338,46.94,46.94,46.940239808,punjab_2023,11
+Punjab,Dera Ghazi Khan,Taunsa,Taunsa,TEHSIL,transgender,19,3,,,,punjab_2023,11
+Punjab,Gujranwala,Gujranwala,Gujranwala City,TEHSIL,overall,1840237,1460947,79.39,79.39,79.389067821,punjab_2023,13
+Punjab,Gujranwala,Gujranwala,Gujranwala City,TEHSIL,male,950334,759104,79.88,79.88,79.877600928,punjab_2023,13
+Punjab,Gujranwala,Gujranwala,Gujranwala City,TEHSIL,female,889693,701749,78.88,78.88,78.875409832,punjab_2023,13
+Punjab,Gujranwala,Gujranwala,Gujranwala City,TEHSIL,transgender,210,94,,,,punjab_2023,13
+Punjab,Gujranwala,Gujranwala,Gujranwala Saddar,TEHSIL,overall,822396,622645,75.71,75.71,75.711092953,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Gujranwala Saddar,TEHSIL,male,416728,321484,77.14,77.14,77.144804285,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Gujranwala Saddar,TEHSIL,female,405627,301134,74.24,74.24,74.239140886,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Gujranwala Saddar,TEHSIL,transgender,41,27,,,,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Kamoke,TEHSIL,overall,491629,359091,73.04,73.04,73.041053315,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Kamoke,TEHSIL,male,249601,187364,75.07,75.07,75.065404385,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Kamoke,TEHSIL,female,241985,171711,70.96,70.96,70.959356985,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Kamoke,TEHSIL,transgender,43,16,,,,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Nowshera Virkan,TEHSIL,overall,470092,335476,71.36,71.36,71.363903236,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Nowshera Virkan,TEHSIL,male,238830,178238,74.63,74.63,74.629652891,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Nowshera Virkan,TEHSIL,female,231199,157213,68.0,68.0,67.998996535,punjab_2023,14
+Punjab,Gujranwala,Gujranwala,Nowshera Virkan,TEHSIL,transgender,63,25,,,,punjab_2023,14
+Punjab,Gujranwala,Wazirabad,Wazirabad,TEHSIL,overall,721544,558392,77.39,77.39,77.388489129,punjab_2023,14
+Punjab,Gujranwala,Wazirabad,Wazirabad,TEHSIL,male,359620,284735,79.18,79.18,79.176630888,punjab_2023,14
+Punjab,Gujranwala,Wazirabad,Wazirabad,TEHSIL,female,361744,273556,75.62,75.62,75.621433942,punjab_2023,14
+Punjab,Gujranwala,Wazirabad,Wazirabad,TEHSIL,transgender,180,101,,,,punjab_2023,14
+Punjab,Muzaffargarh,Muzaffargarh,Alipur,TEHSIL,overall,492232,192692,39.15,39.15,39.146581287,punjab_2023,31
+Punjab,Muzaffargarh,Muzaffargarh,Alipur,TEHSIL,male,251562,118818,47.23,47.23,47.232093877,punjab_2023,31
+Punjab,Muzaffargarh,Muzaffargarh,Alipur,TEHSIL,female,240657,73868,30.69,30.69,30.694307666,punjab_2023,31
+Punjab,Muzaffargarh,Muzaffargarh,Alipur,TEHSIL,transgender,13,6,,,,punjab_2023,31
+Punjab,Muzaffargarh,Muzaffargarh,Jatoi,TEHSIL,overall,562764,228885,40.67,40.67,40.671578139,punjab_2023,31
+Punjab,Muzaffargarh,Muzaffargarh,Jatoi,TEHSIL,male,286598,139999,48.85,48.85,48.8485614,punjab_2023,31
+Punjab,Muzaffargarh,Muzaffargarh,Jatoi,TEHSIL,female,276126,88882,32.19,32.19,32.188928243,punjab_2023,31
+Punjab,Muzaffargarh,Muzaffargarh,Jatoi,TEHSIL,transgender,40,4,,,,punjab_2023,31
+Punjab,Muzaffargarh,Muzaffargarh,Muzaffargarh,TEHSIL,overall,1286582,602607,46.84,46.84,46.837823007,punjab_2023,32
+Punjab,Muzaffargarh,Muzaffargarh,Muzaffargarh,TEHSIL,male,659402,356547,54.07,54.07,54.07126457,punjab_2023,32
+Punjab,Muzaffargarh,Muzaffargarh,Muzaffargarh,TEHSIL,female,627151,246051,39.23,39.23,39.233135242,punjab_2023,32
+Punjab,Muzaffargarh,Muzaffargarh,Muzaffargarh,TEHSIL,transgender,29,9,,,,punjab_2023,32
+Punjab,Muzaffargarh,Kot Addu,Chowk Sarwar Shaheed,TEHSIL,overall,294216,163299,55.5,55.5,55.503099763,punjab_2023,31
+Punjab,Muzaffargarh,Kot Addu,Chowk Sarwar Shaheed,TEHSIL,male,148088,96625,65.25,65.25,65.248365837,punjab_2023,31
+Punjab,Muzaffargarh,Kot Addu,Chowk Sarwar Shaheed,TEHSIL,female,146123,66673,45.63,45.63,45.62799833,punjab_2023,31
+Punjab,Muzaffargarh,Kot Addu,Chowk Sarwar Shaheed,TEHSIL,transgender,5,1,,,,punjab_2023,31
+Punjab,Muzaffargarh,Kot Addu,Kot Addu,TEHSIL,overall,758682,441460,58.19,58.19,58.187751917,punjab_2023,31
+Punjab,Muzaffargarh,Kot Addu,Kot Addu,TEHSIL,male,383550,255462,66.6,66.6,66.604614783,punjab_2023,31
+Punjab,Muzaffargarh,Kot Addu,Kot Addu,TEHSIL,female,375110,185986,49.58,49.58,49.581722695,punjab_2023,31
+Punjab,Muzaffargarh,Kot Addu,Kot Addu,TEHSIL,transgender,22,12,,,,punjab_2023,31
+Punjab,Rawalpindi,Rawalpindi,Gujar Khan,TEHSIL,overall,611135,487212,79.72,79.72,79.722483576,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Gujar Khan,TEHSIL,male,298940,258399,86.44,86.44,86.438415736,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Gujar Khan,TEHSIL,female,312088,228725,73.29,73.29,73.288623722,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Gujar Khan,TEHSIL,transgender,107,88,,,,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Kahuta,TEHSIL,overall,187533,157624,84.05,84.05,84.051340297,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Kahuta,TEHSIL,male,90017,82817,92.0,92.0,92.001510826,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Kahuta,TEHSIL,female,97514,74806,76.71,76.71,76.713087352,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Kahuta,TEHSIL,transgender,2,1,,,,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Kallar Sayaddan,TEHSIL,overall,191719,157650,82.23,82.23,82.229721624,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Kallar Sayaddan,TEHSIL,male,91098,82423,90.48,90.48,90.477288195,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Kallar Sayaddan,TEHSIL,female,100605,75221,74.77,74.77,74.768649669,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Kallar Sayaddan,TEHSIL,transgender,16,6,,,,punjab_2023,39
+Punjab,Rawalpindi,Rawalpindi,Rawalpindi,TEHSIL,overall,2846240,2389965,83.97,83.97,83.969201473,punjab_2023,40
+Punjab,Rawalpindi,Rawalpindi,Rawalpindi,TEHSIL,male,1482306,1297217,87.51,87.51,87.513441894,punjab_2023,40
+Punjab,Rawalpindi,Rawalpindi,Rawalpindi,TEHSIL,female,1362758,1092100,80.14,80.14,80.138953505,punjab_2023,40
+Punjab,Rawalpindi,Rawalpindi,Rawalpindi,TEHSIL,transgender,1176,648,,,,punjab_2023,40
+Punjab,Rawalpindi,Rawalpindi,Taxila,TEHSIL,overall,572546,469376,81.98,81.98,81.980487157,punjab_2023,41
+Punjab,Rawalpindi,Rawalpindi,Taxila,TEHSIL,male,291197,253884,87.19,87.19,87.186337771,punjab_2023,41
+Punjab,Rawalpindi,Rawalpindi,Taxila,TEHSIL,female,281307,215473,76.6,76.6,76.597098544,punjab_2023,41
+Punjab,Rawalpindi,Rawalpindi,Taxila,TEHSIL,transgender,42,19,,,,punjab_2023,41
+Punjab,Rawalpindi,Murree,Kotli Sattian,TEHSIL,overall,93300,82294,88.2,88.2,88.203644159,punjab_2023,40
+Punjab,Rawalpindi,Murree,Kotli Sattian,TEHSIL,male,47401,44892,94.71,94.71,94.706862724,punjab_2023,40
+Punjab,Rawalpindi,Murree,Kotli Sattian,TEHSIL,female,45899,37402,81.49,81.49,81.487614109,punjab_2023,40
+Punjab,Rawalpindi,Murree,Kotli Sattian,TEHSIL,transgender,0,0,,,,punjab_2023,40
+Punjab,Rawalpindi,Murree,Murree,TEHSIL,overall,194468,164886,84.79,84.79,84.788242796,punjab_2023,40
+Punjab,Rawalpindi,Murree,Murree,TEHSIL,male,98100,89153,90.88,90.88,90.879714577,punjab_2023,40
+Punjab,Rawalpindi,Murree,Murree,TEHSIL,female,96367,75732,78.59,78.59,78.587068187,punjab_2023,40
+Punjab,Rawalpindi,Murree,Murree,TEHSIL,transgender,1,1,,,,punjab_2023,40
+Balochistan,Jaffarabad,Jaffarabad,Jhat Pat,SUB-DIVISION,overall,188833,69300,36.7,36.7,36.699093908,balochistan_2023,13
+Balochistan,Jaffarabad,Jaffarabad,Jhat Pat,SUB-DIVISION,male,96501,44629,46.25,46.25,46.247189148,balochistan_2023,13
+Balochistan,Jaffarabad,Jaffarabad,Jhat Pat,SUB-DIVISION,female,92327,24670,26.72,26.72,26.720244349,balochistan_2023,13
+Balochistan,Jaffarabad,Jaffarabad,Jhat Pat,SUB-DIVISION,transgender,5,1,,,,balochistan_2023,13
+Balochistan,Jaffarabad,Usta Muhammad,Gandakha,TEHSIL,overall,51532,12670,24.59,24.59,24.586664597,balochistan_2023,13
+Balochistan,Jaffarabad,Usta Muhammad,Gandakha,TEHSIL,male,25881,8752,33.82,33.82,33.816313125,balochistan_2023,13
+Balochistan,Jaffarabad,Usta Muhammad,Gandakha,TEHSIL,female,25651,3918,15.27,15.27,15.274258314,balochistan_2023,13
+Balochistan,Jaffarabad,Usta Muhammad,Gandakha,TEHSIL,transgender,0,0,,,,balochistan_2023,13
+Balochistan,Jaffarabad,Usta Muhammad,Usta Muhammad,SUB-DIVISION,overall,129282,49348,38.17,38.17,38.170820377,balochistan_2023,14
+Balochistan,Jaffarabad,Usta Muhammad,Usta Muhammad,SUB-DIVISION,male,65032,29881,45.95,45.95,45.948148604,balochistan_2023,14
+Balochistan,Jaffarabad,Usta Muhammad,Usta Muhammad,SUB-DIVISION,female,64244,19465,30.3,30.3,30.298549281,balochistan_2023,14
+Balochistan,Jaffarabad,Usta Muhammad,Usta Muhammad,SUB-DIVISION,transgender,6,2,,,,balochistan_2023,14
+Balochistan,Lasbela,Lasbela,Bela,SUB-DIVISION,overall,86996,35647,40.98,40.98,40.975447147,balochistan_2023,32
+Balochistan,Lasbela,Lasbela,Bela,SUB-DIVISION,male,45233,23463,51.87,51.87,51.871421307,balochistan_2023,32
+Balochistan,Lasbela,Lasbela,Bela,SUB-DIVISION,female,41754,12181,29.17,29.17,29.173252862,balochistan_2023,32
+Balochistan,Lasbela,Lasbela,Bela,SUB-DIVISION,transgender,9,3,,,,balochistan_2023,32
+Balochistan,Lasbela,Lasbela,Kanraj,SUB-DIVISION,overall,9370,1904,20.32,20.32,20.320170758,balochistan_2023,33
+Balochistan,Lasbela,Lasbela,Kanraj,SUB-DIVISION,male,4880,1503,30.8,30.8,30.799180328,balochistan_2023,33
+Balochistan,Lasbela,Lasbela,Kanraj,SUB-DIVISION,female,4489,401,8.93,8.93,8.932947204,balochistan_2023,33
+Balochistan,Lasbela,Lasbela,Kanraj,SUB-DIVISION,transgender,1,0,,,,balochistan_2023,33
+Balochistan,Lasbela,Lasbela,Lakhra,TEHSIL,overall,30092,4607,15.31,15.31,15.309716868,balochistan_2023,33
+Balochistan,Lasbela,Lasbela,Lakhra,TEHSIL,male,15288,3497,22.87,22.87,22.87414966,balochistan_2023,33
+Balochistan,Lasbela,Lasbela,Lakhra,TEHSIL,female,14803,1110,7.5,7.5,7.498480038,balochistan_2023,33
+Balochistan,Lasbela,Lasbela,Lakhra,TEHSIL,transgender,1,0,,,,balochistan_2023,33
+Balochistan,Lasbela,Lasbela,Liari,SUB-TEHSIL,overall,11456,1843,16.09,16.09,16.087639665,balochistan_2023,34
+Balochistan,Lasbela,Lasbela,Liari,SUB-TEHSIL,male,5949,1267,21.3,21.3,21.297697092,balochistan_2023,34
+Balochistan,Lasbela,Lasbela,Liari,SUB-TEHSIL,female,5506,576,10.46,10.46,10.461314929,balochistan_2023,34
+Balochistan,Lasbela,Lasbela,Liari,SUB-TEHSIL,transgender,1,0,,,,balochistan_2023,34
+Balochistan,Lasbela,Lasbela,Uthal,SUB-DIVISION,overall,62514,21225,33.95,33.95,33.952394664,balochistan_2023,34
+Balochistan,Lasbela,Lasbela,Uthal,SUB-DIVISION,male,33259,14207,42.72,42.72,42.716257254,balochistan_2023,34
+Balochistan,Lasbela,Lasbela,Uthal,SUB-DIVISION,female,29254,7018,23.99,23.99,23.989881726,balochistan_2023,34
+Balochistan,Lasbela,Lasbela,Uthal,SUB-DIVISION,transgender,1,0,,,,balochistan_2023,34
+Balochistan,Lasbela,Hub,Dureji,SUB-DIVISION,overall,35425,5519,15.58,15.58,15.579393084,balochistan_2023,32
+Balochistan,Lasbela,Hub,Dureji,SUB-DIVISION,male,18239,4196,23.01,23.01,23.005647239,balochistan_2023,32
+Balochistan,Lasbela,Hub,Dureji,SUB-DIVISION,female,17182,1323,7.7,7.7,7.699918519,balochistan_2023,32
+Balochistan,Lasbela,Hub,Dureji,SUB-DIVISION,transgender,4,0,,,,balochistan_2023,32
+Balochistan,Lasbela,Hub,Gaddani,TEHSIL,overall,22265,10813,48.57,48.57,48.565012351,balochistan_2023,32
+Balochistan,Lasbela,Hub,Gaddani,TEHSIL,male,11178,6690,59.85,59.85,59.849704777,balochistan_2023,32
+Balochistan,Lasbela,Hub,Gaddani,TEHSIL,female,11087,4123,37.19,37.19,37.187697303,balochistan_2023,32
+Balochistan,Lasbela,Hub,Gaddani,TEHSIL,transgender,0,0,,,,balochistan_2023,32
+Balochistan,Lasbela,Hub,Hub,SUB-DIVISION,overall,163749,72624,44.35,44.35,44.350805196,balochistan_2023,33
+Balochistan,Lasbela,Hub,Hub,SUB-DIVISION,male,83945,45218,53.87,53.87,53.866221931,balochistan_2023,33
+Balochistan,Lasbela,Hub,Hub,SUB-DIVISION,female,79797,27403,34.34,34.34,34.340890008,balochistan_2023,33
+Balochistan,Lasbela,Hub,Hub,SUB-DIVISION,transgender,7,3,,,,balochistan_2023,33
+Balochistan,Lasbela,Hub,Sonmiani/Winder,TEHSIL,overall,49911,17870,35.8,35.8,35.803730641,balochistan_2023,34
+Balochistan,Lasbela,Hub,Sonmiani/Winder,TEHSIL,male,25124,11452,45.58,45.58,45.581913708,balochistan_2023,34
+Balochistan,Lasbela,Hub,Sonmiani/Winder,TEHSIL,female,24786,6418,25.89,25.89,25.893649641,balochistan_2023,34
+Balochistan,Lasbela,Hub,Sonmiani/Winder,TEHSIL,transgender,1,0,,,,balochistan_2023,34
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Birmil,TEHSIL,overall,68920,15893,23.06,23.06,23.060069646,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Birmil,TEHSIL,male,34930,11479,32.86,32.86,32.862868594,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Birmil,TEHSIL,female,33989,4414,12.99,12.99,12.986554474,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Birmil,TEHSIL,transgender,1,0,,,,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Toi Khulla,TEHSIL,overall,67112,5242,7.81,7.81,7.810823698,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Toi Khulla,TEHSIL,male,35181,3743,10.64,10.64,10.639265513,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Toi Khulla,TEHSIL,female,31929,1499,4.69,4.69,4.694791569,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Toi Khulla,TEHSIL,transgender,2,0,,,,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Wana,TEHSIL,overall,122151,38219,31.29,31.29,31.288323468,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Wana,TEHSIL,male,61771,26193,42.4,42.4,42.403393178,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Wana,TEHSIL,female,60377,12026,19.92,19.92,19.918180764,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Lower,Wana,TEHSIL,transgender,3,0,,,,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Ladha,TEHSIL,overall,77233,37035,47.95,47.95,47.952300183,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Ladha,TEHSIL,male,40725,24997,61.38,61.38,61.379987723,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Ladha,TEHSIL,female,36505,12035,32.97,32.97,32.968086563,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Ladha,TEHSIL,transgender,3,3,,,,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Makin,TEHSIL,overall,44005,21436,48.71,48.71,48.71264629,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Makin,TEHSIL,male,23774,14139,59.47,59.47,59.472533019,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Makin,TEHSIL,female,20229,7297,36.07,36.07,36.071975876,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Makin,TEHSIL,transgender,2,0,,,,kp_2023,41
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Sararogha,TEHSIL,overall,100251,35154,35.07,35.07,35.065984379,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Sararogha,TEHSIL,male,53142,25205,47.43,47.43,47.429528433,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Sararogha,TEHSIL,female,47107,9949,21.12,21.12,21.120003397,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Sararogha,TEHSIL,transgender,2,0,,,,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Serwekai,TEHSIL,overall,38688,14572,37.67,37.67,37.665425972,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Serwekai,TEHSIL,male,19904,10402,52.26,52.26,52.26085209,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Serwekai,TEHSIL,female,18783,4170,22.2,22.2,22.20092637,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Serwekai,TEHSIL,transgender,1,0,,,,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Shaktoi,TEHSIL,overall,28767,9473,32.93,32.93,32.93009351,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Shaktoi,TEHSIL,male,14953,6704,44.83,44.83,44.833812613,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Shaktoi,TEHSIL,female,13814,2769,20.04,20.04,20.044882004,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Shaktoi,TEHSIL,transgender,0,0,,,,kp_2023,42
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Tiarza,TEHSIL,overall,45937,12546,27.31,27.31,27.311317674,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Tiarza,TEHSIL,male,24405,8783,35.99,35.99,35.988526941,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Tiarza,TEHSIL,female,21532,3763,17.48,17.48,17.476314323,kp_2023,43
+Khyber Pakhtunkhwa,South Waziristan,South Waziristan Upper,Tiarza,TEHSIL,transgender,0,0,,,,kp_2023,43
+Khyber Pakhtunkhwa,Swat,Swat,Babuzai,TEHSIL,overall,496055,278064,56.06,56.06,56.055074538,kp_2023,45
+Khyber Pakhtunkhwa,Swat,Swat,Babuzai,TEHSIL,male,258985,175398,67.73,67.73,67.725157828,kp_2023,45
+Khyber Pakhtunkhwa,Swat,Swat,Babuzai,TEHSIL,female,237023,102642,43.3,43.3,43.304658198,kp_2023,45
+Khyber Pakhtunkhwa,Swat,Swat,Babuzai,TEHSIL,transgender,47,24,,,,kp_2023,45
+Khyber Pakhtunkhwa,Swat,Swat,Barikot,TEHSIL,overall,154095,78382,50.87,50.87,50.866024206,kp_2023,45
+Khyber Pakhtunkhwa,Swat,Swat,Barikot,TEHSIL,male,76925,49788,64.72,64.72,64.72278193,kp_2023,45
+Khyber Pakhtunkhwa,Swat,Swat,Barikot,TEHSIL,female,77168,28594,37.05,37.05,37.054219366,kp_2023,45
+Khyber Pakhtunkhwa,Swat,Swat,Barikot,TEHSIL,transgender,2,0,,,,kp_2023,45
+Khyber Pakhtunkhwa,Swat,Swat,Charbagh,TEHSIL,overall,108590,54310,50.01,50.01,50.013813427,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Swat,Charbagh,TEHSIL,male,56097,36908,65.79,65.79,65.793179671,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Swat,Charbagh,TEHSIL,female,52492,17401,33.15,33.15,33.149813305,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Swat,Charbagh,TEHSIL,transgender,1,1,,,,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Swat,Kabal,TEHSIL,overall,340227,167581,49.26,49.26,49.255644026,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Swat,Kabal,TEHSIL,male,172380,108190,62.76,62.76,62.76250145,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Swat,Kabal,TEHSIL,female,167840,59390,35.38,35.38,35.384890372,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Swat,Kabal,TEHSIL,transgender,7,1,,,,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Bar Swat,Behrain,TEHSIL,overall,185551,72840,39.26,39.26,39.256053592,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Bar Swat,Behrain,TEHSIL,male,95428,52151,54.65,54.65,54.64957874,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Bar Swat,Behrain,TEHSIL,female,90117,20688,22.96,22.96,22.956822797,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Bar Swat,Behrain,TEHSIL,transgender,6,1,,,,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Bar Swat,Khawazakhela,TEHSIL,overall,211670,90241,42.63,42.63,42.632871923,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Bar Swat,Khawazakhela,TEHSIL,male,104950,58952,56.17,56.17,56.171510243,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Bar Swat,Khawazakhela,TEHSIL,female,106703,31282,29.32,29.32,29.316888935,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Bar Swat,Khawazakhela,TEHSIL,transgender,17,7,,,,kp_2023,46
+Khyber Pakhtunkhwa,Swat,Bar Swat,Matta,TEHSIL,overall,381000,162066,42.54,42.54,42.537007874,kp_2023,47
+Khyber Pakhtunkhwa,Swat,Bar Swat,Matta,TEHSIL,male,189946,108887,57.33,57.33,57.325239805,kp_2023,47
+Khyber Pakhtunkhwa,Swat,Bar Swat,Matta,TEHSIL,female,191047,53178,27.84,27.84,27.835035358,kp_2023,47
+Khyber Pakhtunkhwa,Swat,Bar Swat,Matta,TEHSIL,transgender,7,1,,,,kp_2023,47

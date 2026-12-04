@@ -1,0 +1,3385 @@
+{
+  "saved_date": "2026-12-01",
+  "sources": {
+    "punjab_1931": {
+      "title": "Census of India 1931, Volume XVII, Punjab, Part II, Table XIII",
+      "url": "https://raw.githubusercontent.com/javaid-codes/saaradata/118a0fbcf248dfe118d686d22b46e238a84a9c30/Census%20931/Punjab.pdf",
+      "pdf_path": "../../Punjab.pdf",
+      "method": "Age 10+ from the saved, visually verified Table XIII transcription. Age, sex and literacy identities rerun in the coverage audit. Simla Hill States is a population-weighted sum of the six published state groups."
+    },
+    "nwfp_1931": {
+      "title": "Census of India 1931, Volume XV, NWFP, Part II, Table XIII and Provincial Tables I–II",
+      "url": "https://raw.githubusercontent.com/javaid-codes/saaradata/118a0fbcf248dfe118d686d22b46e238a84a9c30/Census%20931/outputs/literacy_1931_2023/sources/NWFP_1931_Literacy_source_pages.pdf",
+      "pdf_path": "sources/NWFP_1931_Literacy_source_pages.pdf",
+      "original_pdf": "NWFP.pdf",
+      "extract_original_pages": [
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        393,
+        395,
+        396,
+        397
+      ],
+      "method": "Five settled-district rates use ages 10+. Feudal Tanawal combines Amb and Phulra using Provincial Tables I–II, all ages. Table XIII reports Trans-Frontier Posts collectively, not the entire populations of the seven mapped tribal areas."
+    },
+    "sindh_1931": {
+      "title": "Census of India 1931, Bombay Presidency, Part II, Table XIII (Sindh districts and Khairpur State)",
+      "url": "https://raw.githubusercontent.com/javaid-codes/saaradata/118a0fbcf248dfe118d686d22b46e238a84a9c30/Census%20931/outputs/literacy_1931_2023/sources/Sindh_1931_Literacy_source_pages.pdf",
+      "pdf_path": "sources/Sindh_1931_Literacy_source_pages.pdf",
+      "original_pdf": "Sindh.pdf",
+      "extract_original_pages": [
+        326,
+        332,
+        333,
+        338
+      ],
+      "method": "Age 10+ calculated from the saved, visually verified transcription of Table XIII. Age, sex and literacy totals reconciled for all eight mapped units."
+    },
+    "baluchistan_1931": {
+      "title": "Census of India 1931, Volume IV, Baluchistan, Part II, Table XIII",
+      "url": "https://raw.githubusercontent.com/javaid-codes/saaradata/118a0fbcf248dfe118d686d22b46e238a84a9c30/Census%20931/outputs/literacy_1931_2023/sources/Baluchistan_1931.pdf",
+      "pdf_path": "sources/Baluchistan_1931.pdf",
+      "method": "All-religions age rows read visually from printed pp.73–77. All-age rates are used because unspecified ages prevent a complete age-10+ denominator. All eight district/state totals reconcile to the provincial summary on printed p.72."
+    }
+  },
+  "records": [
+    {
+      "id": "1931|NWFP|Bannu",
+      "area": "Bannu",
+      "map_area": "Bannu",
+      "province": "NWFP",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 7,
+      "source_original_pdf_page_1based": 350,
+      "source_printed_page": "107",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 184767,
+          "literate": 9255,
+          "rate_pct": 5.009011349,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.009011349
+        },
+        "male": {
+          "population": 101057,
+          "literate": 8459,
+          "rate_pct": 8.370523566,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.370523566
+        },
+        "female": {
+          "population": 83710,
+          "literate": 796,
+          "rate_pct": 0.950901923,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.950901923
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Bannu"
+      ],
+      "transcription_provenance": [
+        "Total population calculated as literate + illiterate; component figures read from scan. "
+      ],
+      "source_original_pdf_pages_1based": [
+        350
+      ],
+      "existing_map_note": "Outer perimeter of the mapped settled tahsils in the 1931 district."
+    },
+    {
+      "id": "1931|NWFP|Dera Ismail Khan",
+      "area": "Dera Ismail Khan",
+      "map_area": "Dera Ismail Khan",
+      "province": "NWFP",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 8,
+      "source_original_pdf_page_1based": 351,
+      "source_printed_page": "108",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 192874,
+          "literate": 14587,
+          "rate_pct": 7.56296857,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.56296857
+        },
+        "male": {
+          "population": 105452,
+          "literate": 12719,
+          "rate_pct": 12.061411827,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 12.061411827
+        },
+        "female": {
+          "population": 87422,
+          "literate": 1868,
+          "rate_pct": 2.136761913,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.136761913
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Dera Ismail Khan"
+      ],
+      "transcription_provenance": [
+        "Total population calculated as literate + illiterate; component figures read from scan. "
+      ],
+      "source_original_pdf_pages_1based": [
+        351
+      ],
+      "existing_map_note": "Outer perimeter of the mapped settled tahsils in the 1931 district."
+    },
+    {
+      "id": "1931|NWFP|Hazara",
+      "area": "Hazara",
+      "map_area": "Hazara",
+      "province": "NWFP",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 5,
+      "source_original_pdf_page_1based": 348,
+      "source_printed_page": "105",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 463897,
+          "literate": 17044,
+          "rate_pct": 3.674091447,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.674091447
+        },
+        "male": {
+          "population": 250213,
+          "literate": 15885,
+          "rate_pct": 6.348591,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.348591
+        },
+        "female": {
+          "population": 213684,
+          "literate": 1159,
+          "rate_pct": 0.542389697,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.542389697
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands. The census district includes Amb and Phulra (Feudal Tanawal), which the map draws separately. These overlapping census totals must not be added together.",
+      "source_units": [
+        "Hazara"
+      ],
+      "transcription_provenance": [
+        "Total population calculated as literate + illiterate; component figures read from scan.  District detail prints main religions only; minority religions are included in All religions but not separately tabulated here (flyleaf PDF344)."
+      ],
+      "source_original_pdf_pages_1based": [
+        348
+      ],
+      "existing_map_note": "Settled area comprising Abbottabad, Haripur and Mansehra tahsils. The printed census groups Feudal Tanawal under Hazara. Amb and Phulra appear separately here as Feudal Tanawal."
+    },
+    {
+      "id": "1931|NWFP|Kohat",
+      "area": "Kohat",
+      "map_area": "Kohat",
+      "province": "NWFP",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 7,
+      "source_original_pdf_page_1based": 350,
+      "source_printed_page": "107",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 161719,
+          "literate": 9641,
+          "rate_pct": 5.961575325,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.961575325
+        },
+        "male": {
+          "population": 87556,
+          "literate": 8780,
+          "rate_pct": 10.027867879,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 10.027867879
+        },
+        "female": {
+          "population": 74163,
+          "literate": 861,
+          "rate_pct": 1.160956272,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.160956272
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Kohat"
+      ],
+      "transcription_provenance": [
+        "Total population calculated as literate + illiterate; component figures read from scan. "
+      ],
+      "source_original_pdf_pages_1based": [
+        350
+      ],
+      "existing_map_note": "Outer perimeter of the mapped settled tahsils in the 1931 district."
+    },
+    {
+      "id": "1931|NWFP|Peshawar",
+      "area": "Peshawar",
+      "map_area": "Peshawar",
+      "province": "NWFP",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 6,
+      "source_original_pdf_page_1based": 349,
+      "source_printed_page": "106",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 700394,
+          "literate": 44572,
+          "rate_pct": 6.363846635,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.363846635
+        },
+        "male": {
+          "population": 392199,
+          "literate": 39113,
+          "rate_pct": 9.972743429,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 9.972743429
+        },
+        "female": {
+          "population": 308195,
+          "literate": 5459,
+          "rate_pct": 1.771281169,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.771281169
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Peshawar district"
+      ],
+      "transcription_provenance": [
+        "Total population calculated as literate + illiterate; component figures read from scan.  District detail prints main religions only; minority religions are included in All religions but not separately tabulated here (flyleaf PDF344)."
+      ],
+      "source_original_pdf_pages_1based": [
+        349
+      ],
+      "existing_map_note": "Outer perimeter of the mapped settled tahsils in the 1931 district."
+    },
+    {
+      "id": "1931|Punjab|Ambala",
+      "area": "Ambala",
+      "map_area": "Ambala",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 229,
+      "source_original_pdf_page_1based": 229,
+      "source_printed_page": "235",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 544423,
+          "literate": 47291,
+          "rate_pct": 8.68644418,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.68644418
+        },
+        "male": {
+          "population": 311860,
+          "literate": 41651,
+          "rate_pct": 13.355672417,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 13.355672417
+        },
+        "female": {
+          "population": 232563,
+          "literate": 5640,
+          "rate_pct": 2.425149314,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.425149314
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Ambala"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 242; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        229
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Amritsar",
+      "area": "Amritsar",
+      "map_area": "Amritsar",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 233,
+      "source_original_pdf_page_1based": 233,
+      "source_printed_page": "239",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 800226,
+          "literate": 71125,
+          "rate_pct": 8.888114108,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.888114108
+        },
+        "male": {
+          "population": 454618,
+          "literate": 61029,
+          "rate_pct": 13.424237492,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 13.424237492
+        },
+        "female": {
+          "population": 345608,
+          "literate": 10096,
+          "rate_pct": 2.921228675,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.921228675
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Amritsar"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 246; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        233
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Attock",
+      "area": "Attock",
+      "map_area": "Attock",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 237,
+      "source_original_pdf_page_1based": 237,
+      "source_printed_page": "243",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 408801,
+          "literate": 21876,
+          "rate_pct": 5.351258925,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.351258925
+        },
+        "male": {
+          "population": 214958,
+          "literate": 18725,
+          "rate_pct": 8.71100401,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.71100401
+        },
+        "female": {
+          "population": 193843,
+          "literate": 3151,
+          "rate_pct": 1.62554232,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.62554232
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Attock"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 250; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        237
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Dera Ghazi Khan",
+      "area": "Dera Ghazi Khan",
+      "map_area": "Dera Ghazi Khan",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 241,
+      "source_original_pdf_page_1based": 241,
+      "source_printed_page": "247",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 368548,
+          "literate": 15587,
+          "rate_pct": 4.229299847,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.229299847
+        },
+        "male": {
+          "population": 204984,
+          "literate": 14629,
+          "rate_pct": 7.136654568,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.136654568
+        },
+        "female": {
+          "population": 163564,
+          "literate": 958,
+          "rate_pct": 0.585703456,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.585703456
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands. The census literacy unit includes the Baloch trans-frontier tract.",
+      "source_units": [
+        "Dera Ghazi Khan"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 254; checked against supplied scan where needed. This literacy unit includes the Baloch trans-frontier tract; Table XVI lists that tract separately."
+      ],
+      "source_original_pdf_pages_1based": [
+        241
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary. Biloch Trans-frontier Tract is not split into a separate feature."
+    },
+    {
+      "id": "1931|Punjab|Ferozepore",
+      "area": "Ferozepore",
+      "map_area": "Ferozepore",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 232,
+      "source_original_pdf_page_1based": 232,
+      "source_printed_page": "238",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 825702,
+          "literate": 53785,
+          "rate_pct": 6.513851244,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.513851244
+        },
+        "male": {
+          "population": 463932,
+          "literate": 47962,
+          "rate_pct": 10.338153005,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 10.338153005
+        },
+        "female": {
+          "population": 361770,
+          "literate": 5823,
+          "rate_pct": 1.609586201,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.609586201
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Ferozepore"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 245; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        232
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Gujranwala",
+      "area": "Gujranwala",
+      "map_area": "Gujranwala",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 234,
+      "source_original_pdf_page_1based": 234,
+      "source_printed_page": "240",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 520935,
+          "literate": 37102,
+          "rate_pct": 7.122193748,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.122193748
+        },
+        "male": {
+          "population": 296353,
+          "literate": 31005,
+          "rate_pct": 10.462185299,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 10.462185299
+        },
+        "female": {
+          "population": 224582,
+          "literate": 6097,
+          "rate_pct": 2.714821312,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.714821312
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Gujranwala"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 247; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        234
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Gujrat",
+      "area": "Gujrat",
+      "map_area": "Gujrat",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 235,
+      "source_original_pdf_page_1based": 235,
+      "source_printed_page": "241",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 647635,
+          "literate": 42493,
+          "rate_pct": 6.561257498,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.561257498
+        },
+        "male": {
+          "population": 354897,
+          "literate": 37728,
+          "rate_pct": 10.630690031,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 10.630690031
+        },
+        "female": {
+          "population": 292738,
+          "literate": 4765,
+          "rate_pct": 1.627735381,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.627735381
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Gujrat"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 248; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        235
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Gurdaspur",
+      "area": "Gurdaspur",
+      "map_area": "Gurdaspur",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 233,
+      "source_original_pdf_page_1based": 233,
+      "source_printed_page": "239",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 676860,
+          "literate": 39084,
+          "rate_pct": 5.774310788,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.774310788
+        },
+        "male": {
+          "population": 378846,
+          "literate": 34907,
+          "rate_pct": 9.214034199,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 9.214034199
+        },
+        "female": {
+          "population": 298014,
+          "literate": 4177,
+          "rate_pct": 1.401612005,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.401612005
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Gurdaspur"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 246; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        233
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Gurgaon",
+      "area": "Gurgaon",
+      "map_area": "Gurgaon",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 228,
+      "source_original_pdf_page_1based": 228,
+      "source_printed_page": "234",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 521982,
+          "literate": 23355,
+          "rate_pct": 4.474292217,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.474292217
+        },
+        "male": {
+          "population": 284106,
+          "literate": 21819,
+          "rate_pct": 7.679880045,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.679880045
+        },
+        "female": {
+          "population": 237876,
+          "literate": 1536,
+          "rate_pct": 0.645714574,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.645714574
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Gurgaon"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 241; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        228
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Hissar",
+      "area": "Hissar",
+      "map_area": "Hissar",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 227,
+      "source_original_pdf_page_1based": 227,
+      "source_printed_page": "233",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 637138,
+          "literate": 28797,
+          "rate_pct": 4.519742976,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.519742976
+        },
+        "male": {
+          "population": 350396,
+          "literate": 27236,
+          "rate_pct": 7.772919782,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.772919782
+        },
+        "female": {
+          "population": 286742,
+          "literate": 1561,
+          "rate_pct": 0.544391823,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.544391823
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Hissar"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 240; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        227
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Hoshiarpur",
+      "area": "Hoshiarpur",
+      "map_area": "Hoshiarpur",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 230,
+      "source_original_pdf_page_1based": 230,
+      "source_printed_page": "236",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 746436,
+          "literate": 55757,
+          "rate_pct": 7.46976298,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.46976298
+        },
+        "male": {
+          "population": 403618,
+          "literate": 51165,
+          "rate_pct": 12.676590241,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 12.676590241
+        },
+        "female": {
+          "population": 342818,
+          "literate": 4592,
+          "rate_pct": 1.339486258,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.339486258
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Hoshiarpur"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 243; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        230
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Jhang",
+      "area": "Jhang",
+      "map_area": "Jhang",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 239,
+      "source_original_pdf_page_1based": 239,
+      "source_printed_page": "245",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 458864,
+          "literate": 28708,
+          "rate_pct": 6.256319955,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.256319955
+        },
+        "male": {
+          "population": 248406,
+          "literate": 24033,
+          "rate_pct": 9.67488708,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 9.67488708
+        },
+        "female": {
+          "population": 210458,
+          "literate": 4675,
+          "rate_pct": 2.221345827,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.221345827
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Jhang"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 252; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        239
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Jhelum",
+      "area": "Jhelum",
+      "map_area": "Jhelum",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 236,
+      "source_original_pdf_page_1based": 236,
+      "source_printed_page": "242",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 387789,
+          "literate": 32008,
+          "rate_pct": 8.253973166,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.253973166
+        },
+        "male": {
+          "population": 202241,
+          "literate": 27905,
+          "rate_pct": 13.797894591,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 13.797894591
+        },
+        "female": {
+          "population": 185548,
+          "literate": 4103,
+          "rate_pct": 2.211287645,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.211287645
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Jhelum"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 249; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        236
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Jullundur",
+      "area": "Jullundur",
+      "map_area": "Jullundur",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 231,
+      "source_original_pdf_page_1based": 231,
+      "source_printed_page": "237",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 681614,
+          "literate": 49416,
+          "rate_pct": 7.249851089,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.249851089
+        },
+        "male": {
+          "population": 374415,
+          "literate": 43529,
+          "rate_pct": 11.62586969,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 11.62586969
+        },
+        "female": {
+          "population": 307199,
+          "literate": 5887,
+          "rate_pct": 1.916347384,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.916347384
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Jullundur"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 244; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        231
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Kangra",
+      "area": "Kangra",
+      "map_area": "Kangra",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 230,
+      "source_original_pdf_page_1based": 230,
+      "source_printed_page": "236",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 585296,
+          "literate": 38270,
+          "rate_pct": 6.538571936,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.538571936
+        },
+        "male": {
+          "population": 306718,
+          "literate": 35669,
+          "rate_pct": 11.629249017,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 11.629249017
+        },
+        "female": {
+          "population": 278578,
+          "literate": 2601,
+          "rate_pct": 0.933670283,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.933670283
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Kangra"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 243; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        230
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary. Atlas/census outline discrepancies remain along parts of the eastern edge."
+    },
+    {
+      "id": "1931|Punjab|Karnal",
+      "area": "Karnal",
+      "map_area": "Karnal",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 228,
+      "source_original_pdf_page_1based": 228,
+      "source_printed_page": "234",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 614235,
+          "literate": 26778,
+          "rate_pct": 4.35956922,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.35956922
+        },
+        "male": {
+          "population": 344269,
+          "literate": 24923,
+          "rate_pct": 7.239397099,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.239397099
+        },
+        "female": {
+          "population": 269966,
+          "literate": 1855,
+          "rate_pct": 0.687123564,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.687123564
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Karnal"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 241; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        228
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Lahore",
+      "area": "Lahore",
+      "map_area": "Lahore",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 232,
+      "source_original_pdf_page_1based": 232,
+      "source_printed_page": "238",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 996524,
+          "literate": 126080,
+          "rate_pct": 12.651978276,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 12.651978276
+        },
+        "male": {
+          "population": 593068,
+          "literate": 105411,
+          "rate_pct": 17.773847181,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 17.773847181
+        },
+        "female": {
+          "population": 403456,
+          "literate": 20669,
+          "rate_pct": 5.122987389,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.122987389
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Lahore"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 245; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        232
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Ludhiana",
+      "area": "Ludhiana",
+      "map_area": "Ludhiana",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 231,
+      "source_original_pdf_page_1based": 231,
+      "source_printed_page": "237",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 492740,
+          "literate": 62864,
+          "rate_pct": 12.75804684,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 12.75804684
+        },
+        "male": {
+          "population": 279994,
+          "literate": 55856,
+          "rate_pct": 19.948998907,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 19.948998907
+        },
+        "female": {
+          "population": 212746,
+          "literate": 7008,
+          "rate_pct": 3.294068984,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.294068984
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Ludhiana"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 244; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        231
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Lyallpur",
+      "area": "Lyallpur",
+      "map_area": "Lyallpur",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 239,
+      "source_original_pdf_page_1based": 239,
+      "source_printed_page": "245",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 784589,
+          "literate": 60608,
+          "rate_pct": 7.724808785,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.724808785
+        },
+        "male": {
+          "population": 439003,
+          "literate": 53093,
+          "rate_pct": 12.093994802,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 12.093994802
+        },
+        "female": {
+          "population": 345586,
+          "literate": 7515,
+          "rate_pct": 2.174567257,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.174567257
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Lyallpur"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 252; checked against supplied scan where needed.",
+        "Read alternate archive page 252; checked against supplied scan where needed. REVIEW: printed all-religions value below sum of listed religions: ['English persons', -2]. REVIEW: printed all-religions value below sum of listed religions: ['English males', -2]."
+      ],
+      "source_original_pdf_pages_1based": [
+        239
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Mianwali",
+      "area": "Mianwali",
+      "map_area": "Mianwali",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 238,
+      "source_original_pdf_page_1based": 238,
+      "source_printed_page": "244",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 283212,
+          "literate": 14816,
+          "rate_pct": 5.231416748,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.231416748
+        },
+        "male": {
+          "population": 149944,
+          "literate": 13769,
+          "rate_pct": 9.182761564,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 9.182761564
+        },
+        "female": {
+          "population": 133268,
+          "literate": 1047,
+          "rate_pct": 0.785634961,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.785634961
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Mianwali"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 251; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        238
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Montgomery",
+      "area": "Montgomery",
+      "map_area": "Montgomery",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 238,
+      "source_original_pdf_page_1based": 238,
+      "source_printed_page": "244",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 683498,
+          "literate": 38700,
+          "rate_pct": 5.662050218,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.662050218
+        },
+        "male": {
+          "population": 387738,
+          "literate": 34651,
+          "rate_pct": 8.936704682,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.936704682
+        },
+        "female": {
+          "population": 295760,
+          "literate": 4049,
+          "rate_pct": 1.369015418,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.369015418
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Montgomery"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 251; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        238
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Multan",
+      "area": "Multan",
+      "map_area": "Multan",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 240,
+      "source_original_pdf_page_1based": 240,
+      "source_printed_page": "246",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 809958,
+          "literate": 55055,
+          "rate_pct": 6.797266031,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.797266031
+        },
+        "male": {
+          "population": 453917,
+          "literate": 51205,
+          "rate_pct": 11.280696691,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 11.280696691
+        },
+        "female": {
+          "population": 356041,
+          "literate": 3850,
+          "rate_pct": 1.081336138,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.081336138
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Multan"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 253; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        240
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Muzaffargarh",
+      "area": "Muzaffargarh",
+      "map_area": "Muzaffargarh",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 240,
+      "source_original_pdf_page_1based": 240,
+      "source_printed_page": "246",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 419755,
+          "literate": 17669,
+          "rate_pct": 4.209360222,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.209360222
+        },
+        "male": {
+          "population": 229238,
+          "literate": 16809,
+          "rate_pct": 7.33255394,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.33255394
+        },
+        "female": {
+          "population": 190517,
+          "literate": 860,
+          "rate_pct": 0.451403287,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.451403287
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Muzaffargarh"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 253; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        240
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Rawalpindi",
+      "area": "Rawalpindi",
+      "map_area": "Rawalpindi",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 237,
+      "source_original_pdf_page_1based": 237,
+      "source_printed_page": "243",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 454322,
+          "literate": 57445,
+          "rate_pct": 12.644115847,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 12.644115847
+        },
+        "male": {
+          "population": 248433,
+          "literate": 49310,
+          "rate_pct": 19.848409833,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 19.848409833
+        },
+        "female": {
+          "population": 205889,
+          "literate": 8135,
+          "rate_pct": 3.951158148,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.951158148
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Rawalpindi"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 250; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        237
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Rohtak",
+      "area": "Rohtak",
+      "map_area": "Rohtak",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 227,
+      "source_original_pdf_page_1based": 227,
+      "source_printed_page": "233",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 573065,
+          "literate": 26627,
+          "rate_pct": 4.646418818,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.646418818
+        },
+        "male": {
+          "population": 311196,
+          "literate": 25429,
+          "rate_pct": 8.171377524,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.171377524
+        },
+        "female": {
+          "population": 261869,
+          "literate": 1198,
+          "rate_pct": 0.457480649,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.457480649
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Rohtak"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 240; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        227
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Shahpur",
+      "area": "Shahpur",
+      "map_area": "Shahpur",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 236,
+      "source_original_pdf_page_1based": 236,
+      "source_printed_page": "242",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 574961,
+          "literate": 42573,
+          "rate_pct": 7.404502218,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.404502218
+        },
+        "male": {
+          "population": 316738,
+          "literate": 35126,
+          "rate_pct": 11.089922902,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 11.089922902
+        },
+        "female": {
+          "population": 258223,
+          "literate": 7447,
+          "rate_pct": 2.883941399,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.883941399
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Shahpur"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 249; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        236
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Sheikhupura",
+      "area": "Sheikhupura",
+      "map_area": "Sheikhupura",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 235,
+      "source_original_pdf_page_1based": 235,
+      "source_printed_page": "241",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 477724,
+          "literate": 25509,
+          "rate_pct": 5.339694049,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.339694049
+        },
+        "male": {
+          "population": 269531,
+          "literate": 22941,
+          "rate_pct": 8.511451373,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.511451373
+        },
+        "female": {
+          "population": 208193,
+          "literate": 2568,
+          "rate_pct": 1.233470866,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.233470866
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Sheikhupura"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 248; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        235
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Sialkot",
+      "area": "Sialkot",
+      "map_area": "Sialkot",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 234,
+      "source_original_pdf_page_1based": 234,
+      "source_printed_page": "240",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 689620,
+          "literate": 37148,
+          "rate_pct": 5.386734723,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.386734723
+        },
+        "male": {
+          "population": 386509,
+          "literate": 32655,
+          "rate_pct": 8.448703652,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.448703652
+        },
+        "female": {
+          "population": 303111,
+          "literate": 4493,
+          "rate_pct": 1.482295265,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.482295265
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Sialkot"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 247; checked against supplied scan where needed.",
+        "Read alternate archive page 247; checked against supplied scan where needed. REVIEW: printed all-religions value below sum of listed religions: ['Illiterate males', -1]."
+      ],
+      "source_original_pdf_pages_1based": [
+        234
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Simla",
+      "area": "Simla",
+      "map_area": "Simla",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 229,
+      "source_original_pdf_page_1based": 229,
+      "source_printed_page": "235",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 30019,
+          "literate": 7180,
+          "rate_pct": 23.918185149,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 23.918185149
+        },
+        "male": {
+          "population": 20078,
+          "literate": 6064,
+          "rate_pct": 30.202211376,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 30.202211376
+        },
+        "female": {
+          "population": 9941,
+          "literate": 1116,
+          "rate_pct": 11.226234785,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 11.226234785
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Simla"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 242; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        229
+      ],
+      "existing_map_note": "Historical atlas geometry, checked against census map; generalized regional boundary."
+    },
+    {
+      "id": "1931|Punjab|Bahawalpur",
+      "area": "Bahawalpur",
+      "map_area": "Bahawalpur",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 252,
+      "source_original_pdf_page_1based": 252,
+      "source_printed_page": "258",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 685935,
+          "literate": 21100,
+          "rate_pct": 3.076093216,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.076093216
+        },
+        "male": {
+          "population": 386078,
+          "literate": 19955,
+          "rate_pct": 5.168644678,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.168644678
+        },
+        "female": {
+          "population": 299857,
+          "literate": 1145,
+          "rate_pct": 0.381848681,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.381848681
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands. Covers Bahawalpur State, not the smaller present-day Bahawalpur district.",
+      "source_units": [
+        "Bahawalpur"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 265; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        252
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Atlas/census outline discrepancies remain along parts of the eastern edge."
+    },
+    {
+      "id": "1931|Punjab|Bilaspur",
+      "area": "Bilaspur",
+      "map_area": "Bilaspur",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 247,
+      "source_original_pdf_page_1based": 247,
+      "source_printed_page": "253",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 76045,
+          "literate": 2465,
+          "rate_pct": 3.241501742,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.241501742
+        },
+        "male": {
+          "population": 40324,
+          "literate": 2367,
+          "rate_pct": 5.869953378,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.869953378
+        },
+        "female": {
+          "population": 35721,
+          "literate": 98,
+          "rate_pct": 0.274348422,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.274348422
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Bilaspur"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 260; checked against supplied scan where needed.",
+        "Read alternate archive page 260; checked against supplied scan where needed. REVIEW: printed all-religions value below sum of listed religions: ['Illiterate persons', -1]. REVIEW: printed all-religions value below sum of listed religions: ['Illiterate males', -1].",
+        "Read alternate archive page 260; checked against supplied scan where needed. REVIEW: printed all-religions value below sum of listed religions: ['Illiterate persons', -1]. REVIEW: printed all-religions value below sum of listed religions: ['Illiterate males', -1]. REVIEW: printed all-religions value below sum of listed religions: ['English persons', -1]. REVIEW: printed all-religions value below sum of listed religions: ['English males', -1].",
+        "Read alternate archive page 260; checked against supplied scan where needed. REVIEW: printed all-religions value below sum of listed religions: ['Illiterate persons', -1]. REVIEW: printed all-religions value below sum of listed religions: ['Illiterate females', -1].",
+        "Read alternate archive page 260; checked against supplied scan where needed. REVIEW: printed all-religions value below sum of listed religions: ['Literate persons', -3]. REVIEW: printed all-religions value below sum of listed religions: ['Literate males', -2]. REVIEW: printed all-religions value below sum of listed religions: ['Literate females', -1]. REVIEW: printed all-religions value below sum of listed religions: ['English persons', -1]. REVIEW: printed all-religions value below sum of listed religions: ['English males', -1]."
+      ],
+      "source_original_pdf_pages_1based": [
+        247
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Chamba",
+      "area": "Chamba",
+      "map_area": "Chamba",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 250,
+      "source_original_pdf_page_1based": 250,
+      "source_printed_page": "256",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 109189,
+          "literate": 4495,
+          "rate_pct": 4.116715054,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.116715054
+        },
+        "male": {
+          "population": 57332,
+          "literate": 4187,
+          "rate_pct": 7.303076816,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.303076816
+        },
+        "female": {
+          "population": 51857,
+          "literate": 308,
+          "rate_pct": 0.59394103,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.59394103
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Chamba"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 263; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        250
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations."
+    },
+    {
+      "id": "1931|Punjab|Dujana",
+      "area": "Dujana",
+      "map_area": "Dujana",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 241,
+      "source_original_pdf_page_1based": 241,
+      "source_printed_page": "247",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 19690,
+          "literate": 555,
+          "rate_pct": 2.81868969,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.81868969
+        },
+        "male": {
+          "population": 10130,
+          "literate": 536,
+          "rate_pct": 5.291214215,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.291214215
+        },
+        "female": {
+          "population": 9560,
+          "literate": 19,
+          "rate_pct": 0.19874477,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.19874477
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Dujana"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 254; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        241
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations."
+    },
+    {
+      "id": "1931|Punjab|Faridkot",
+      "area": "Faridkot",
+      "map_area": "Faridkot",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 249,
+      "source_original_pdf_page_1based": 249,
+      "source_printed_page": "255",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 118464,
+          "literate": 7744,
+          "rate_pct": 6.537007023,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.537007023
+        },
+        "male": {
+          "population": 66976,
+          "literate": 7282,
+          "rate_pct": 10.872551362,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 10.872551362
+        },
+        "female": {
+          "population": 51488,
+          "literate": 462,
+          "rate_pct": 0.897296457,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.897296457
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Faridkot"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 262; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        249
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Jind",
+      "area": "Jind",
+      "map_area": "Jind",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 251,
+      "source_original_pdf_page_1based": 251,
+      "source_printed_page": "257",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 229902,
+          "literate": 7648,
+          "rate_pct": 3.326634827,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.326634827
+        },
+        "male": {
+          "population": 127504,
+          "literate": 7071,
+          "rate_pct": 5.54570837,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.54570837
+        },
+        "female": {
+          "population": 102398,
+          "literate": 577,
+          "rate_pct": 0.563487568,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.563487568
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Jind"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 264; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        251
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Kalsia",
+      "area": "Kalsia",
+      "map_area": "Kalsia",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 242,
+      "source_original_pdf_page_1based": 242,
+      "source_printed_page": "248",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 43127,
+          "literate": 2217,
+          "rate_pct": 5.140631159,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.140631159
+        },
+        "male": {
+          "population": 24482,
+          "literate": 1977,
+          "rate_pct": 8.075320644,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.075320644
+        },
+        "female": {
+          "population": 18645,
+          "literate": 240,
+          "rate_pct": 1.287208367,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.287208367
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Kalsia"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 255; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        242
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Kapurthala",
+      "area": "Kapurthala",
+      "map_area": "Kapurthala",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 248,
+      "source_original_pdf_page_1based": 248,
+      "source_printed_page": "254",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 228885,
+          "literate": 10617,
+          "rate_pct": 4.638573956,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.638573956
+        },
+        "male": {
+          "population": 125591,
+          "literate": 9238,
+          "rate_pct": 7.355622616,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.355622616
+        },
+        "female": {
+          "population": 103294,
+          "literate": 1379,
+          "rate_pct": 1.3350243,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.3350243
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Kapurthala"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 261; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        248
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations."
+    },
+    {
+      "id": "1931|Punjab|Loharu",
+      "area": "Loharu",
+      "map_area": "Loharu",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 246,
+      "source_original_pdf_page_1based": 246,
+      "source_printed_page": "252",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 16231,
+          "literate": 344,
+          "rate_pct": 2.119401146,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.119401146
+        },
+        "male": {
+          "population": 8669,
+          "literate": 319,
+          "rate_pct": 3.679778521,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.679778521
+        },
+        "female": {
+          "population": 7562,
+          "literate": 25,
+          "rate_pct": 0.33060037,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.33060037
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Loharu"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 259; checked against supplied scan where needed.",
+        "Read alternate archive page 259; checked against supplied scan where needed. REVIEW: printed all-religions value below sum of listed religions: ['English persons', -1]. REVIEW: printed all-religions value below sum of listed religions: ['English females', -1]."
+      ],
+      "source_original_pdf_pages_1based": [
+        246
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Maler Kotla",
+      "area": "Maler Kotla",
+      "map_area": "Maler Kotla",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 249,
+      "source_original_pdf_page_1based": 249,
+      "source_printed_page": "255",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 60369,
+          "literate": 4455,
+          "rate_pct": 7.379615366,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.379615366
+        },
+        "male": {
+          "population": 34212,
+          "literate": 4157,
+          "rate_pct": 12.150707354,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 12.150707354
+        },
+        "female": {
+          "population": 26157,
+          "literate": 298,
+          "rate_pct": 1.139274382,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.139274382
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Malerkotla"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 262; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        249
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Mandi",
+      "area": "Mandi",
+      "map_area": "Mandi",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 247,
+      "source_original_pdf_page_1based": 247,
+      "source_printed_page": "253",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 153998,
+          "literate": 9527,
+          "rate_pct": 6.18644398,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.18644398
+        },
+        "male": {
+          "population": 81006,
+          "literate": 8958,
+          "rate_pct": 11.058440116,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 11.058440116
+        },
+        "female": {
+          "population": 72992,
+          "literate": 569,
+          "rate_pct": 0.779537484,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.779537484
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Mandi"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 260; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        247
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Nabha",
+      "area": "Nabha",
+      "map_area": "Nabha",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 251,
+      "source_original_pdf_page_1based": 251,
+      "source_printed_page": "257",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 207624,
+          "literate": 13161,
+          "rate_pct": 6.338862559,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.338862559
+        },
+        "male": {
+          "population": 116355,
+          "literate": 12008,
+          "rate_pct": 10.320140948,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 10.320140948
+        },
+        "female": {
+          "population": 91269,
+          "literate": 1153,
+          "rate_pct": 1.263298601,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.263298601
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Nabha"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 264; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        251
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Pataudi",
+      "area": "Pataudi",
+      "map_area": "Pataudi",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 242,
+      "source_original_pdf_page_1based": 242,
+      "source_printed_page": "248",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 13449,
+          "literate": 878,
+          "rate_pct": 6.528366421,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.528366421
+        },
+        "male": {
+          "population": 7125,
+          "literate": 826,
+          "rate_pct": 11.592982456,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 11.592982456
+        },
+        "female": {
+          "population": 6324,
+          "literate": 52,
+          "rate_pct": 0.82226439,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.82226439
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Pataudi"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 255; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        242
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations."
+    },
+    {
+      "id": "1931|Punjab|Patiala",
+      "area": "Patiala",
+      "map_area": "Patiala",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 250,
+      "source_original_pdf_page_1based": 250,
+      "source_printed_page": "256",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 1173859,
+          "literate": 65933,
+          "rate_pct": 5.616773394,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.616773394
+        },
+        "male": {
+          "population": 664623,
+          "literate": 61850,
+          "rate_pct": 9.306027628,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 9.306027628
+        },
+        "female": {
+          "population": 509236,
+          "literate": 4083,
+          "rate_pct": 0.801789347,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.801789347
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Patiala"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 263; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        250
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Simla Hill States",
+      "area": "Simla Hill States",
+      "map_area": "Simla Hill States",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 243,
+      "source_original_pdf_page_1based": 243,
+      "source_printed_page": "249–251",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 254039,
+          "literate": 11706,
+          "rate_pct": 4.607953897,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.607953897
+        },
+        "male": {
+          "population": 133397,
+          "literate": 11012,
+          "rate_pct": 8.25505821,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.25505821
+        },
+        "female": {
+          "population": 120642,
+          "literate": 694,
+          "rate_pct": 0.575255715,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.575255715
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands. Combines Bashahr, Nalagarh, Keonthal, Baghal, Jubbal and Other Simla Hill States. Combined population reconciles to Table I; the map remains an approximate composite outline.",
+      "source_units": [
+        "Bashahr",
+        "Nalagarh",
+        "Keonthal",
+        "Baghal",
+        "Jubbal",
+        "Other Simla Hill States"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 256; checked against supplied scan where needed.",
+        "Read alternate archive page 257; checked against supplied scan where needed.",
+        "Read alternate archive page 258; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        243,
+        244,
+        245
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Composite reporting unit for 27 smaller states; internal individual-state boundaries not provided. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Sirmoor",
+      "area": "Sirmoor",
+      "map_area": "Sirmoor",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 246,
+      "source_original_pdf_page_1based": 246,
+      "source_printed_page": "252",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 113365,
+          "literate": 4633,
+          "rate_pct": 4.086799277,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.086799277
+        },
+        "male": {
+          "population": 64098,
+          "literate": 4260,
+          "rate_pct": 6.6460732,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.6460732
+        },
+        "female": {
+          "population": 49267,
+          "literate": 373,
+          "rate_pct": 0.757099072,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.757099072
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Sirmoor"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 259; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        246
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Punjab|Suket",
+      "area": "Suket",
+      "map_area": "Suket",
+      "province": "Punjab",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "punjab_1931",
+      "source_pdf_page_1based": 248,
+      "source_original_pdf_page_1based": 248,
+      "source_printed_page": "254",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 44733,
+          "literate": 1137,
+          "rate_pct": 2.541747703,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.541747703
+        },
+        "male": {
+          "population": 23999,
+          "literate": 1088,
+          "rate_pct": 4.53352223,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.53352223
+        },
+        "female": {
+          "population": 20734,
+          "literate": 49,
+          "rate_pct": 0.236326806,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.236326806
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Suket"
+      ],
+      "transcription_provenance": [
+        "Read alternate archive page 261; checked against supplied scan where needed."
+      ],
+      "source_original_pdf_pages_1based": [
+        248
+      ],
+      "existing_map_note": "Named from 1931 census. Fragmented state boundary; verify before spatial allocation of census observations. Some borders are inferred beneath charts; these are not verified precise boundaries."
+    },
+    {
+      "id": "1931|Sindh|Hyderabad",
+      "area": "Hyderabad",
+      "map_area": "Hyderabad",
+      "province": "Sindh",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "sindh_1931",
+      "source_pdf_page_1based": 2,
+      "source_original_pdf_page_1based": 332,
+      "source_printed_page": "327",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 477169,
+          "literate": 36749,
+          "rate_pct": 7.701464261,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.701464261
+        },
+        "male": {
+          "population": 272716,
+          "literate": 30468,
+          "rate_pct": 11.172061779,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 11.172061779
+        },
+        "female": {
+          "population": 204453,
+          "literate": 6281,
+          "rate_pct": 3.0720997,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.0720997
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Hyderabad"
+      ],
+      "transcription_provenance": [
+        "Read visually from supplied scan at300dpi; nil dots=0. Unspecified age/literacy cells are blank where not returned."
+      ],
+      "source_original_pdf_pages_1based": [
+        332
+      ],
+      "existing_map_note": "The outline follows the outer limits of mapped 1931 talukas and mahals in Bombay Presidency. Coastal land uses a modern shoreline mask."
+    },
+    {
+      "id": "1931|Sindh|Karachi",
+      "area": "Karachi",
+      "map_area": "Karachi",
+      "province": "Sindh",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "sindh_1931",
+      "source_pdf_page_1based": 3,
+      "source_original_pdf_page_1based": 333,
+      "source_printed_page": "328",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 469632,
+          "literate": 65228,
+          "rate_pct": 13.889172799,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 13.889172799
+        },
+        "male": {
+          "population": 274947,
+          "literate": 53123,
+          "rate_pct": 19.321178263,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 19.321178263
+        },
+        "female": {
+          "population": 194685,
+          "literate": 12105,
+          "rate_pct": 6.217736343,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.217736343
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Karachi"
+      ],
+      "transcription_provenance": [
+        "Read visually from supplied scan at300dpi; nil dots=0. Unspecified age/literacy cells are blank where not returned."
+      ],
+      "source_original_pdf_pages_1based": [
+        333
+      ],
+      "existing_map_note": "The outline follows the outer limits of mapped 1931 talukas and mahals in Bombay Presidency. Coastal land uses a modern shoreline mask."
+    },
+    {
+      "id": "1931|Sindh|Larkana",
+      "area": "Larkana",
+      "map_area": "Larkana",
+      "province": "Sindh",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "sindh_1931",
+      "source_pdf_page_1based": 3,
+      "source_original_pdf_page_1based": 333,
+      "source_printed_page": "328",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 503398,
+          "literate": 26445,
+          "rate_pct": 5.253298583,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.253298583
+        },
+        "male": {
+          "population": 283060,
+          "literate": 24662,
+          "rate_pct": 8.71264043,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.71264043
+        },
+        "female": {
+          "population": 220338,
+          "literate": 1783,
+          "rate_pct": 0.809211303,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.809211303
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Larkana"
+      ],
+      "transcription_provenance": [
+        "Read visually from supplied scan at300dpi; nil dots=0. Unspecified age/literacy cells are blank where not returned."
+      ],
+      "source_original_pdf_pages_1based": [
+        333
+      ],
+      "existing_map_note": "The outline follows the outer limits of mapped 1931 talukas and mahals in Bombay Presidency."
+    },
+    {
+      "id": "1931|Sindh|Nawabshah",
+      "area": "Nawabshah",
+      "map_area": "Nawabshah",
+      "province": "Sindh",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "sindh_1931",
+      "source_pdf_page_1based": 3,
+      "source_original_pdf_page_1based": 333,
+      "source_printed_page": "328",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 351221,
+          "literate": 21420,
+          "rate_pct": 6.098724165,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.098724165
+        },
+        "male": {
+          "population": 200648,
+          "literate": 19687,
+          "rate_pct": 9.811710059,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 9.811710059
+        },
+        "female": {
+          "population": 150573,
+          "literate": 1733,
+          "rate_pct": 1.150936755,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.150936755
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Nawabshah"
+      ],
+      "transcription_provenance": [
+        "Read visually from supplied scan at300dpi; nil dots=0. Unspecified age/literacy cells are blank where not returned."
+      ],
+      "source_original_pdf_pages_1based": [
+        333
+      ],
+      "existing_map_note": "The outline follows the outer limits of mapped 1931 talukas and mahals in Bombay Presidency."
+    },
+    {
+      "id": "1931|Sindh|Sukkur",
+      "area": "Sukkur",
+      "map_area": "Sukkur",
+      "province": "Sindh",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "sindh_1931",
+      "source_pdf_page_1based": 3,
+      "source_original_pdf_page_1based": 333,
+      "source_printed_page": "328",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 449542,
+          "literate": 43623,
+          "rate_pct": 9.70387639,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 9.70387639
+        },
+        "male": {
+          "population": 256336,
+          "literate": 40650,
+          "rate_pct": 15.858092504,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 15.858092504
+        },
+        "female": {
+          "population": 193206,
+          "literate": 2973,
+          "rate_pct": 1.538772088,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.538772088
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Sukkur"
+      ],
+      "transcription_provenance": [
+        "Read visually from supplied scan at300dpi; nil dots=0. Unspecified age/literacy cells are blank where not returned."
+      ],
+      "source_original_pdf_pages_1based": [
+        333
+      ],
+      "existing_map_note": "The outline follows the outer limits of mapped 1931 talukas and mahals in Bombay Presidency."
+    },
+    {
+      "id": "1931|Sindh|Thar and Parkar",
+      "area": "Thar and Parkar",
+      "map_area": "Thar and Parkar",
+      "province": "Sindh",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "sindh_1931",
+      "source_pdf_page_1based": 3,
+      "source_original_pdf_page_1based": 333,
+      "source_printed_page": "328",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 331891,
+          "literate": 15110,
+          "rate_pct": 4.552699531,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 4.552699531
+        },
+        "male": {
+          "population": 189142,
+          "literate": 13958,
+          "rate_pct": 7.379640693,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 7.379640693
+        },
+        "female": {
+          "population": 142749,
+          "literate": 1152,
+          "rate_pct": 0.807010907,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.807010907
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Thar and Parkar"
+      ],
+      "transcription_provenance": [
+        "Read visually from supplied scan at300dpi; nil dots=0. Unspecified age/literacy cells are blank where not returned."
+      ],
+      "source_original_pdf_pages_1based": [
+        333
+      ],
+      "existing_map_note": "The outline follows the outer limits of mapped 1931 talukas and mahals in Bombay Presidency."
+    },
+    {
+      "id": "1931|Sindh|Upper Sind Frontier",
+      "area": "Upper Sind Frontier",
+      "map_area": "Upper Sind Frontier",
+      "province": "Sindh",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "sindh_1931",
+      "source_pdf_page_1based": 3,
+      "source_original_pdf_page_1based": 333,
+      "source_printed_page": "328",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 204150,
+          "literate": 6624,
+          "rate_pct": 3.244673035,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.244673035
+        },
+        "male": {
+          "population": 115521,
+          "literate": 6502,
+          "rate_pct": 5.628413881,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.628413881
+        },
+        "female": {
+          "population": 88629,
+          "literate": 122,
+          "rate_pct": 0.137652461,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.137652461
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Upper Sind Frontier"
+      ],
+      "transcription_provenance": [
+        "Read visually from supplied scan at300dpi; nil dots=0. Unspecified age/literacy cells are blank where not returned."
+      ],
+      "source_original_pdf_pages_1based": [
+        333
+      ],
+      "existing_map_note": "The outline follows the outer limits of mapped 1931 talukas and mahals in Bombay Presidency."
+    },
+    {
+      "id": "1931|Sindh|Khairpur",
+      "area": "Khairpur",
+      "map_area": "Khairpur",
+      "province": "Sindh",
+      "census_year": 1931,
+      "age_basis": "10+",
+      "source_id": "sindh_1931",
+      "source_pdf_page_1based": 4,
+      "source_original_pdf_page_1based": 338,
+      "source_printed_page": "333",
+      "verification": "Reused the saved visually verified census transcription. All age, sex, literate/illiterate and English-literate identities rerun and passed.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 157976,
+          "literate": 8146,
+          "rate_pct": 5.156479465,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.156479465
+        },
+        "male": {
+          "population": 88401,
+          "literate": 7714,
+          "rate_pct": 8.726145632,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 8.726145632
+        },
+        "female": {
+          "population": 69575,
+          "literate": 432,
+          "rate_pct": 0.620912684,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.620912684
+        }
+      },
+      "note": "Sum of the 10–15, 15–20 and 20-and-over age bands.",
+      "source_units": [
+        "Khairpur"
+      ],
+      "transcription_provenance": [
+        "Read visually from supplied scan at300dpi; nil dots=0. Unspecified age/literacy cells are blank where not returned."
+      ],
+      "source_original_pdf_pages_1based": [
+        338
+      ],
+      "existing_map_note": "Khairpur is shown as a state within the 1931 Sind census geography of Bombay Presidency."
+    },
+    {
+      "id": "1931|Balochistan|Quetta-Pishin",
+      "area": "Quetta-Pishin",
+      "map_area": "Quetta-Pishin",
+      "province": "Balochistan",
+      "census_year": 1931,
+      "age_basis": "All ages",
+      "source_id": "baluchistan_1931",
+      "source_pdf_page_1based": 371,
+      "source_original_pdf_page_1based": 371,
+      "source_printed_page": 73,
+      "verification": "All-religions age rows visually read from the original scan. Sex, age and literacy identities passed; district/state totals reconcile to the province.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 147541,
+          "literate": 25044,
+          "rate_pct": 16.974264781,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 16.974264781
+        },
+        "male": {
+          "population": 90302,
+          "literate": 21917,
+          "rate_pct": 24.270780271,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 24.270780271
+        },
+        "female": {
+          "population": 57239,
+          "literate": 3127,
+          "rate_pct": 5.463058404,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.463058404
+        }
+      },
+      "note": "Age unspecified for 76,242 of 147,541 people (51.68%). A complete age-10+ rate cannot be calculated. The displayed rate includes all ages.",
+      "source_units": [
+        "Quetta-Pishin"
+      ],
+      "age_unspecified_population": 76242,
+      "existing_map_note": "Outer perimeter of the mapped units grouped under this district in the 1931 census."
+    },
+    {
+      "id": "1931|Balochistan|Loralai",
+      "area": "Loralai",
+      "map_area": "Loralai",
+      "province": "Balochistan",
+      "census_year": 1931,
+      "age_basis": "All ages",
+      "source_id": "baluchistan_1931",
+      "source_pdf_page_1based": 371,
+      "source_original_pdf_page_1based": 371,
+      "source_printed_page": 73,
+      "verification": "All-religions age rows visually read from the original scan. Sex, age and literacy identities passed; district/state totals reconcile to the province.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 86087,
+          "literate": 2746,
+          "rate_pct": 3.189796369,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.189796369
+        },
+        "male": {
+          "population": 47936,
+          "literate": 2587,
+          "rate_pct": 5.396779039,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.396779039
+        },
+        "female": {
+          "population": 38151,
+          "literate": 159,
+          "rate_pct": 0.41676496,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.41676496
+        }
+      },
+      "note": "Age unspecified for 79,784 of 86,087 people (92.68%). A complete age-10+ rate cannot be calculated. The displayed rate includes all ages.",
+      "source_units": [
+        "Loralai"
+      ],
+      "age_unspecified_population": 79784,
+      "existing_map_note": "Outer perimeter of the mapped units grouped under this district in the 1931 census."
+    },
+    {
+      "id": "1931|Balochistan|Zhob",
+      "area": "Zhob",
+      "map_area": "Zhob",
+      "province": "Balochistan",
+      "census_year": 1931,
+      "age_basis": "All ages",
+      "source_id": "baluchistan_1931",
+      "source_pdf_page_1based": 372,
+      "source_original_pdf_page_1based": 372,
+      "source_printed_page": 74,
+      "verification": "All-religions age rows visually read from the original scan. Sex, age and literacy identities passed; district/state totals reconcile to the province.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 57963,
+          "literate": 3672,
+          "rate_pct": 6.335075824,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 6.335075824
+        },
+        "male": {
+          "population": 34596,
+          "literate": 3521,
+          "rate_pct": 10.177477165,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 10.177477165
+        },
+        "female": {
+          "population": 23367,
+          "literate": 151,
+          "rate_pct": 0.646210468,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.646210468
+        }
+      },
+      "note": "Age unspecified for 48,345 of 57,963 people (83.41%). A complete age-10+ rate cannot be calculated. The displayed rate includes all ages.",
+      "source_units": [
+        "Zhob"
+      ],
+      "age_unspecified_population": 48345,
+      "existing_map_note": "Outer perimeter of the mapped units grouped under this district in the 1931 census."
+    },
+    {
+      "id": "1931|Balochistan|Bolan",
+      "area": "Bolan",
+      "map_area": "Bolan",
+      "province": "Balochistan",
+      "census_year": 1931,
+      "age_basis": "All ages",
+      "source_id": "baluchistan_1931",
+      "source_pdf_page_1based": 372,
+      "source_original_pdf_page_1based": 372,
+      "source_printed_page": 74,
+      "verification": "All-religions age rows visually read from the original scan. Sex, age and literacy identities passed; district/state totals reconcile to the province.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 4688,
+          "literate": 717,
+          "rate_pct": 15.294368601,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 15.294368601
+        },
+        "male": {
+          "population": 3466,
+          "literate": 649,
+          "rate_pct": 18.724754761,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 18.724754761
+        },
+        "female": {
+          "population": 1222,
+          "literate": 68,
+          "rate_pct": 5.564648118,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.564648118
+        }
+      },
+      "note": "Age unspecified for 514 of 4,688 people (10.96%). A complete age-10+ rate cannot be calculated. The displayed rate includes all ages.",
+      "source_units": [
+        "Bolan"
+      ],
+      "age_unspecified_population": 514,
+      "existing_map_note": "British-administered district under Kalat Agency. The historical map exaggerates the width of the railway strips."
+    },
+    {
+      "id": "1931|Balochistan|Chagai",
+      "area": "Chagai",
+      "map_area": "Chagai",
+      "province": "Balochistan",
+      "census_year": 1931,
+      "age_basis": "All ages",
+      "source_id": "baluchistan_1931",
+      "source_pdf_page_1based": 373,
+      "source_original_pdf_page_1based": 373,
+      "source_printed_page": 75,
+      "verification": "All-religions age rows visually read from the original scan. Sex, age and literacy identities passed; district/state totals reconcile to the province.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 24224,
+          "literate": 801,
+          "rate_pct": 3.306638045,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.306638045
+        },
+        "male": {
+          "population": 13721,
+          "literate": 749,
+          "rate_pct": 5.458785803,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 5.458785803
+        },
+        "female": {
+          "population": 10503,
+          "literate": 52,
+          "rate_pct": 0.495096639,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.495096639
+        }
+      },
+      "note": "Age unspecified for 19,516 of 24,224 people (80.56%). A complete age-10+ rate cannot be calculated. The displayed rate includes all ages.",
+      "source_units": [
+        "Chagai"
+      ],
+      "age_unspecified_population": 19516,
+      "existing_map_note": "Outer perimeter of the mapped units grouped under this district in the 1931 census."
+    },
+    {
+      "id": "1931|Balochistan|Sibi",
+      "area": "Sibi",
+      "map_area": "Sibi",
+      "province": "Balochistan",
+      "census_year": 1931,
+      "age_basis": "All ages",
+      "source_id": "baluchistan_1931",
+      "source_pdf_page_1based": 373,
+      "source_original_pdf_page_1based": 373,
+      "source_printed_page": 75,
+      "verification": "All-religions age rows visually read from the original scan. Sex, age and literacy identities passed; district/state totals reconcile to the province.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 143005,
+          "literate": 2864,
+          "rate_pct": 2.002727177,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.002727177
+        },
+        "male": {
+          "population": 79983,
+          "literate": 2563,
+          "rate_pct": 3.204430942,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 3.204430942
+        },
+        "female": {
+          "population": 63022,
+          "literate": 301,
+          "rate_pct": 0.477610993,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.477610993
+        }
+      },
+      "note": "Age unspecified for 129,757 of 143,005 people (90.74%). A complete age-10+ rate cannot be calculated. The displayed rate includes all ages. The census district total includes Marri Bugti Country.",
+      "source_units": [
+        "Sibi"
+      ],
+      "age_unspecified_population": 129757,
+      "existing_map_note": "Includes Mari (Marri) and Bugti tribal country under the 1931 census district grouping."
+    },
+    {
+      "id": "1931|Balochistan|Kalat",
+      "area": "Kalat",
+      "map_area": "Kalat",
+      "province": "Balochistan",
+      "census_year": 1931,
+      "age_basis": "All ages",
+      "source_id": "baluchistan_1931",
+      "source_pdf_page_1based": 374,
+      "source_original_pdf_page_1based": 374,
+      "source_printed_page": 76,
+      "verification": "All-religions age rows visually read from the original scan. Sex, age and literacy identities passed; district/state totals reconcile to the province.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 342101,
+          "literate": 4101,
+          "rate_pct": 1.198768785,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.198768785
+        },
+        "male": {
+          "population": 184915,
+          "literate": 4045,
+          "rate_pct": 2.18749155,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.18749155
+        },
+        "female": {
+          "population": 157186,
+          "literate": 56,
+          "rate_pct": 0.035626583,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.035626583
+        }
+      },
+      "note": "Age unspecified for 340,602 of 342,101 people (99.56%). A complete age-10+ rate cannot be calculated. The displayed rate includes all ages. The census state grouping includes Kharan and Makran and excludes Gwadar enclave and Astola.",
+      "source_units": [
+        "Kalat"
+      ],
+      "age_unspecified_population": 340602,
+      "existing_map_note": "Includes Kharan and Makran under the 1931 census grouping. The census excluded Gwadar and Astola. Gwadar belonged to the Sultanate of Muscat until 1958. The map leaves the enclave’s inland boundary unresolved, so this Kalat outline includes Gwadar town."
+    },
+    {
+      "id": "1931|Balochistan|Las Bela",
+      "area": "Las Bela",
+      "map_area": "Las Bela",
+      "province": "Balochistan",
+      "census_year": 1931,
+      "age_basis": "All ages",
+      "source_id": "baluchistan_1931",
+      "source_pdf_page_1based": 375,
+      "source_original_pdf_page_1based": 375,
+      "source_printed_page": 77,
+      "verification": "All-religions age rows visually read from the original scan. Sex, age and literacy identities passed; district/state totals reconcile to the province.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 63008,
+          "literate": 830,
+          "rate_pct": 1.317293042,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.317293042
+        },
+        "male": {
+          "population": 33495,
+          "literate": 804,
+          "rate_pct": 2.400358262,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 2.400358262
+        },
+        "female": {
+          "population": 29513,
+          "literate": 26,
+          "rate_pct": 0.088096771,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.088096771
+        }
+      },
+      "note": "Age unspecified for 63,008 of 63,008 people (100.00%). A complete age-10+ rate cannot be calculated. The displayed rate includes all ages.",
+      "source_units": [
+        "Las Bela"
+      ],
+      "age_unspecified_population": 63008,
+      "existing_map_note": "The 1931 map shows Las Bela as a state. Coastal land follows a modern shoreline mask."
+    },
+    {
+      "id": "1931|NWFP|Feudal Tanawal",
+      "area": "Feudal Tanawal",
+      "map_area": "Feudal Tanawal",
+      "province": "NWFP",
+      "census_year": 1931,
+      "age_basis": "All ages",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 13,
+      "source_original_pdf_page_1based": 393,
+      "source_printed_page": "150, 152–154",
+      "verification": "Amb and Phulra population and literacy totals reconciled across Provincial Tables I–II and religion detail.",
+      "boundary_match_verified": false,
+      "measures": {
+        "overall": {
+          "population": 37943,
+          "literate": 223,
+          "rate_pct": 0.587723691,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.587723691
+        },
+        "male": {
+          "population": 20386,
+          "literate": 211,
+          "rate_pct": 1.035024036,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 1.035024036
+        },
+        "female": {
+          "population": 17557,
+          "literate": 12,
+          "rate_pct": 0.068348807,
+          "published_rate_pct": null,
+          "rate_pct_from_counts": 0.068348807
+        }
+      },
+      "note": "Combines Amb and Phulra. All-age population and literacy are available; a separate age-10+ population is not supplied by these tables. Both states are also included in the published Hazara district total.",
+      "source_units": [
+        "Amb",
+        "Phulra"
+      ],
+      "existing_map_note": "Amb and Phulra form one mapped area. The 1931 census groups both states under Hazara."
+    }
+  ],
+  "missing": [
+    {
+      "id": "1931|NWFP|Bannu Tribal Area (Bhittanni)",
+      "area": "Bannu Tribal Area (Bhittanni)",
+      "province": "NWFP",
+      "census_year": 1931,
+      "status": "not_separately_reported",
+      "label": "No separate census figure",
+      "reason": "The NWFP Table XIII flyleaf specifies five settled districts and Trans-Frontier Posts. It does not supply a literacy rate for the whole population of this mapped tribal area. The aggregate post figures cannot be assigned to this polygon.",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 1,
+      "source_original_pdf_page_1based": 344,
+      "source_printed_page": 101
+    },
+    {
+      "id": "1931|NWFP|Dera Ismail Khan Tribal Area (Mianni and Shirani)",
+      "area": "Dera Ismail Khan Tribal Area (Mianni and Shirani)",
+      "province": "NWFP",
+      "census_year": 1931,
+      "status": "not_separately_reported",
+      "label": "No separate census figure",
+      "reason": "The NWFP Table XIII flyleaf specifies five settled districts and Trans-Frontier Posts. It does not supply a literacy rate for the whole population of this mapped tribal area. The aggregate post figures cannot be assigned to this polygon.",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 1,
+      "source_original_pdf_page_1based": 344,
+      "source_printed_page": 101
+    },
+    {
+      "id": "1931|NWFP|Khyber / Kohat tribal (Orakzai) — combined, internal split unresolved",
+      "area": "Khyber / Kohat tribal (Orakzai) — combined, internal split unresolved",
+      "province": "NWFP",
+      "census_year": 1931,
+      "status": "not_separately_reported",
+      "label": "No separate census figure",
+      "reason": "The NWFP Table XIII flyleaf specifies five settled districts and Trans-Frontier Posts. It does not supply a literacy rate for the whole population of this mapped tribal area. The aggregate post figures cannot be assigned to this polygon. The combined map outline also has unresolved internal census membership.",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 1,
+      "source_original_pdf_page_1based": 344,
+      "source_printed_page": 101
+    },
+    {
+      "id": "1931|NWFP|Kurram Agency",
+      "area": "Kurram Agency",
+      "province": "NWFP",
+      "census_year": 1931,
+      "status": "not_separately_reported",
+      "label": "No separate census figure",
+      "reason": "The NWFP Table XIII flyleaf specifies five settled districts and Trans-Frontier Posts. It does not supply a literacy rate for the whole population of this mapped tribal area. The aggregate post figures cannot be assigned to this polygon.",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 1,
+      "source_original_pdf_page_1based": 344,
+      "source_printed_page": 101
+    },
+    {
+      "id": "1931|NWFP|North Waziristan Agency",
+      "area": "North Waziristan Agency",
+      "province": "NWFP",
+      "census_year": 1931,
+      "status": "not_separately_reported",
+      "label": "No separate census figure",
+      "reason": "The NWFP Table XIII flyleaf specifies five settled districts and Trans-Frontier Posts. It does not supply a literacy rate for the whole population of this mapped tribal area. The aggregate post figures cannot be assigned to this polygon.",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 1,
+      "source_original_pdf_page_1based": 344,
+      "source_printed_page": 101
+    },
+    {
+      "id": "1931|NWFP|Northern tribal territories — Malakand / Hazara / Peshawar (combined)",
+      "area": "Northern tribal territories — Malakand / Hazara / Peshawar (combined)",
+      "province": "NWFP",
+      "census_year": 1931,
+      "status": "not_separately_reported",
+      "label": "No separate census figure",
+      "reason": "The NWFP Table XIII flyleaf specifies five settled districts and Trans-Frontier Posts. It does not supply a literacy rate for the whole population of this mapped tribal area. The aggregate post figures cannot be assigned to this polygon. The combined map outline also has unresolved internal census membership.",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 1,
+      "source_original_pdf_page_1based": 344,
+      "source_printed_page": 101
+    },
+    {
+      "id": "1931|NWFP|South Waziristan Agency",
+      "area": "South Waziristan Agency",
+      "province": "NWFP",
+      "census_year": 1931,
+      "status": "not_separately_reported",
+      "label": "No separate census figure",
+      "reason": "The NWFP Table XIII flyleaf specifies five settled districts and Trans-Frontier Posts. It does not supply a literacy rate for the whole population of this mapped tribal area. The aggregate post figures cannot be assigned to this polygon.",
+      "source_id": "nwfp_1931",
+      "source_pdf_page_1based": 1,
+      "source_original_pdf_page_1based": 344,
+      "source_printed_page": 101
+    }
+  ]
+}

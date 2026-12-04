@@ -1,0 +1,212 @@
+{
+  "saved_date": "2026-12-03",
+  "published_districts": 136,
+  "map_districts": 145,
+  "sex_order": [
+    "overall",
+    "male",
+    "female",
+    "transgender"
+  ],
+  "parent_reconciliations": [
+    {
+      "province": "Punjab",
+      "parent_census_district": "Chakwal",
+      "units": 5,
+      "districts": [
+        "Chakwal",
+        "Talagang"
+      ],
+      "population_by_sex": [
+        1333288,
+        663978,
+        669221,
+        89
+      ],
+      "literate_by_sex": [
+        1037126,
+        571819,
+        465260,
+        47
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "province": "Punjab",
+      "parent_census_district": "Dera Ghazi Khan",
+      "units": 4,
+      "districts": [
+        "Dera Ghazi Khan",
+        "Taunsa"
+      ],
+      "population_by_sex": [
+        2235453,
+        1128955,
+        1106377,
+        121
+      ],
+      "literate_by_sex": [
+        1045814,
+        634140,
+        411623,
+        51
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "province": "Punjab",
+      "parent_census_district": "Gujranwala",
+      "units": 5,
+      "districts": [
+        "Gujranwala",
+        "Wazirabad"
+      ],
+      "population_by_sex": [
+        4345898,
+        2215113,
+        2130248,
+        537
+      ],
+      "literate_by_sex": [
+        3336551,
+        1730925,
+        1605363,
+        263
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "province": "Punjab",
+      "parent_census_district": "Muzaffargarh",
+      "units": 5,
+      "districts": [
+        "Muzaffargarh",
+        "Kot Addu"
+      ],
+      "population_by_sex": [
+        3394476,
+        1729200,
+        1665167,
+        109
+      ],
+      "literate_by_sex": [
+        1628943,
+        967451,
+        661460,
+        32
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "province": "Punjab",
+      "parent_census_district": "Rawalpindi",
+      "units": 7,
+      "districts": [
+        "Rawalpindi",
+        "Murree"
+      ],
+      "population_by_sex": [
+        4696941,
+        2399059,
+        2296538,
+        1344
+      ],
+      "literate_by_sex": [
+        3909007,
+        2108785,
+        1799459,
+        763
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "province": "Balochistan",
+      "parent_census_district": "Jaffarabad",
+      "units": 3,
+      "districts": [
+        "Jaffarabad",
+        "Usta Muhammad"
+      ],
+      "population_by_sex": [
+        369647,
+        187414,
+        182222,
+        11
+      ],
+      "literate_by_sex": [
+        131318,
+        83262,
+        48053,
+        3
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "province": "Balochistan",
+      "parent_census_district": "Lasbela",
+      "units": 9,
+      "districts": [
+        "Lasbela",
+        "Hub"
+      ],
+      "population_by_sex": [
+        471778,
+        243095,
+        228658,
+        25
+      ],
+      "literate_by_sex": [
+        172052,
+        111493,
+        60553,
+        6
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "province": "Khyber Pakhtunkhwa",
+      "parent_census_district": "South Waziristan",
+      "units": 9,
+      "districts": [
+        "South Waziristan Lower",
+        "South Waziristan Upper"
+      ],
+      "population_by_sex": [
+        593064,
+        308785,
+        284265,
+        14
+      ],
+      "literate_by_sex": [
+        189570,
+        131645,
+        57922,
+        3
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "province": "Khyber Pakhtunkhwa",
+      "parent_census_district": "Swat",
+      "units": 7,
+      "districts": [
+        "Swat",
+        "Bar Swat"
+      ],
+      "population_by_sex": [
+        1877188,
+        954711,
+        922390,
+        87
+      ],
+      "literate_by_sex": [
+        903484,
+        590274,
+        313175,
+        35
+      ],
+      "all_checks_passed": true
+    }
+  ],
+  "national_and_provincial_counts_preserved": true
+}
